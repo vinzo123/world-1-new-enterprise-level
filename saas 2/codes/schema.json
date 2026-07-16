@@ -1,0 +1,890 @@
+{
+  "world_id": "enterprise_saas_world_v2",
+  "schema_version": "2.0",
+  "baseline_world_id": "saas_world_v1",
+  "dialect_target": "MSSQL-compatible logical schema",
+  "note": "Enterprise B2B SaaS logical schema for synthetic data generation. This is schema design, not SQL DDL or generated data.",
+  "compatibility": {
+    "strategy": "All 15 SaaS v1 tables and their primary keys are preserved. Existing columns remain; enterprise columns and new tables are additive.",
+    "pipeline_contract": "tables remains an array; every table retains table_name, description, primary_key, foreign_keys, columns, relationships, and business_description.",
+    "breaking_changes": "None at the schema-container or v1 primary-key level. Generators may ignore additive v2 fields until upgraded."
+  },
+  "no_blank_policy": {
+    "rule": "Generated flat-file cells must be populated; empty strings and whitespace-only values are prohibited.",
+    "text_sentinel": "not_applicable",
+    "open_date_sentinel": "2099-12-31",
+    "unsurveyed_score_sentinel": 0,
+    "conditional_field_rule": "Conditional text uses not_applicable; logically open dates use 2099-12-31; unavailable scores use 0; conditional foreign keys must resolve to a documented system/root record or be represented by a status-reason column.",
+    "analytics_rule": "Sentinels are semantic missing-state markers and must be excluded or interpreted explicitly in analytical calculations."
+  },
+  "tables": [
+    {
+      "table_name": "legal_entities",
+      "description": "Company legal entities that employ staff, sign customer contracts, own offices, and transact with vendors.",
+      "primary_key": ["legal_entity_id"],
+      "foreign_keys": [],
+      "columns": [
+        {"name":"legal_entity_id","data_type":"string","nullable":false,"description":"Legal entity identifier."},
+        {"name":"legal_entity_name","data_type":"string","nullable":false,"description":"Registered legal name."},
+        {"name":"country","data_type":"string","nullable":false,"description":"Country of incorporation."},
+        {"name":"functional_currency","data_type":"string","nullable":false,"description":"ISO 4217 functional currency code."},
+        {"name":"tax_registration_number","data_type":"string","nullable":false,"description":"Synthetic tax registration identifier."},
+        {"name":"entity_status","data_type":"string","nullable":false,"description":"active, inactive, or liquidating."},
+        {"name":"incorporation_date","data_type":"date","nullable":false,"description":"Date the entity was incorporated."}
+      ],
+      "relationships": ["legal_entities 1-* office_locations", "legal_entities 1-* employees", "legal_entities 1-* contracts", "legal_entities 1-* vendor_contracts"],
+      "business_description": "Supports consolidated and entity-level reporting, employment, contracting, tax, and currency analysis.",
+      "change_type": "new",
+      "new_table_justification": "A multinational enterprise cannot reliably model employing entity, contracting entity, or statutory ownership with the v1 department structure."
+    },
+    {
+      "table_name": "office_locations",
+      "description": "Physical and virtual work locations used for workforce capacity, regional operations, and employing-entity assignment.",
+      "primary_key": ["office_id"],
+      "foreign_keys": [{"column":"legal_entity_id","references_table":"legal_entities","references_column":"legal_entity_id","nullable":false}],
+      "columns": [
+        {"name":"office_id","data_type":"string","nullable":false,"description":"Office or virtual location identifier."},
+        {"name":"legal_entity_id","data_type":"string","nullable":false,"description":"Legal entity operating the location."},
+        {"name":"office_name","data_type":"string","nullable":false,"description":"Location display name."},
+        {"name":"city","data_type":"string","nullable":false,"description":"City or Remote for virtual locations."},
+        {"name":"country","data_type":"string","nullable":false,"description":"Country or Global for virtual locations."},
+        {"name":"region","data_type":"string","nullable":false,"description":"NA, EMEA, APAC, or LATAM."},
+        {"name":"office_type","data_type":"string","nullable":false,"description":"headquarters, regional, satellite, or virtual."},
+        {"name":"capacity","data_type":"integer","nullable":false,"description":"Supported worker capacity; 0 for virtual locations."},
+        {"name":"office_status","data_type":"string","nullable":false,"description":"planned, active, or closed."}
+      ],
+      "relationships": ["office_locations *-1 legal_entities", "office_locations 1-* employees"],
+      "business_description": "Enables workforce, real-estate, regional capacity, and entity-location analysis.",
+      "change_type": "new",
+      "new_table_justification": "A free-text office_location on employees cannot support thousands of workers, entity ownership, location lifecycle, or capacity planning."
+    },
+    {
+      "table_name": "departments",
+      "description": "Enterprise organization units used for workforce, budget, procurement, product, and cost ownership.",
+      "primary_key": ["department_id"],
+      "foreign_keys": [
+        {"column":"parent_department_id","references_table":"departments","references_column":"department_id","nullable":true},
+        {"column":"budget_owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":true}
+      ],
+      "columns": [
+        {"name":"department_id","data_type":"string","nullable":false,"description":"Department identifier."},
+        {"name":"department_name","data_type":"string","nullable":false,"description":"Department display name."},
+        {"name":"department_group","data_type":"string","nullable":false,"description":"Executive grouping such as GTM, Product, Engineering, G&A, or Operations."},
+        {"name":"parent_department_id","data_type":"string","nullable":true,"description":"Parent department for the organization hierarchy."},
+        {"name":"cost_center_code","data_type":"string","nullable":false,"description":"Finance cost-center code."},
+        {"name":"budget_owner_employee_id","data_type":"string","nullable":true,"description":"Employee accountable for departmental spend."},
+        {"name":"annual_budget","data_type":"decimal","nullable":false,"description":"Approved annual operating budget in USD."},
+        {"name":"department_status","data_type":"string","nullable":false,"description":"planned, active, or inactive."},
+        {"name":"parent_department_status_reason","data_type":"string","nullable":false,"description":"Explains whether a parent department applies."},
+        {"name":"budget_owner_status_reason","data_type":"string","nullable":false,"description":"Explains whether a budget owner is assigned."}
+      ],
+      "relationships": ["departments 1-* departments", "departments 1-* employees", "departments 1-* headcount_requisitions", "departments 1-* vendor_bills", "departments 1-* purchase_orders", "departments 1-* software_licenses", "departments *-1 employees via budget_owner_employee_id"],
+      "business_description": "Supports hierarchical headcount, cost-center budgeting, spend ownership, and operating analysis.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "employees",
+      "description": "Enterprise employee master with entity, department, location, hierarchy, compensation, and workforce attributes.",
+      "primary_key": ["employee_id"],
+      "foreign_keys": [
+        {"column":"legal_entity_id","references_table":"legal_entities","references_column":"legal_entity_id","nullable":false},
+        {"column":"department_id","references_table":"departments","references_column":"department_id","nullable":false},
+        {"column":"office_id","references_table":"office_locations","references_column":"office_id","nullable":false},
+        {"column":"manager_employee_id","references_table":"employees","references_column":"employee_id","nullable":true}
+      ],
+      "columns": [
+        {"name":"employee_id","data_type":"string","nullable":false,"description":"Employee identifier."},
+        {"name":"full_name","data_type":"string","nullable":false,"description":"Employee name."},
+        {"name":"legal_entity_id","data_type":"string","nullable":false,"description":"Employing legal entity."},
+        {"name":"department_id","data_type":"string","nullable":false,"description":"Owning department."},
+        {"name":"office_id","data_type":"string","nullable":false,"description":"Primary work location."},
+        {"name":"role_title","data_type":"string","nullable":false,"description":"Job title."},
+        {"name":"job_family","data_type":"string","nullable":false,"description":"Standardized job family."},
+        {"name":"job_level","data_type":"string","nullable":false,"description":"Standard career level such as IC3, M2, Director, or VP."},
+        {"name":"office_location","data_type":"string","nullable":false,"description":"Backward-compatible v1 location label derived from office_id."},
+        {"name":"hire_date","data_type":"date","nullable":false,"description":"Employee start date."},
+        {"name":"termination_date","data_type":"date","nullable":true,"description":"Termination date or open-date sentinel for active workers."},
+        {"name":"employment_status","data_type":"string","nullable":false,"description":"active, leave, or terminated."},
+        {"name":"employment_type","data_type":"string","nullable":false,"description":"full_time, part_time, fixed_term, or intern."},
+        {"name":"manager_employee_id","data_type":"string","nullable":true,"description":"Direct manager."},
+        {"name":"annual_salary","data_type":"decimal","nullable":false,"description":"Annual base salary in local currency."},
+        {"name":"salary_currency","data_type":"string","nullable":false,"description":"ISO 4217 salary currency code."},
+        {"name":"is_quota_carrying","data_type":"boolean","nullable":false,"description":"True for employees carrying a revenue quota."},
+        {"name":"annual_quota","data_type":"decimal","nullable":false,"description":"Annual quota in USD; 0 for non-quota roles."},
+        {"name":"manager_status_reason","data_type":"string","nullable":false,"description":"Explains whether a manager reference applies."},
+        {"name":"termination_status_reason","data_type":"string","nullable":false,"description":"Explains whether termination_date is actual or the open-date sentinel."}
+      ],
+      "relationships": ["employees *-1 legal_entities", "employees *-1 departments", "employees *-1 office_locations", "employees 1-* employees as managers", "employees 1-* customers as account owners", "employees 1-* customers as CSMs", "employees 1-* sales_opportunities", "employees 1-* support_tickets"],
+      "business_description": "Source for global headcount, hierarchy, compensation, quota coverage, ownership, approvals, and workforce analytics.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "headcount_requisitions",
+      "description": "Approved and proposed hiring positions flowing through enterprise workforce planning and recruiting.",
+      "primary_key": ["requisition_id"],
+      "foreign_keys": [
+        {"column":"department_id","references_table":"departments","references_column":"department_id","nullable":false},
+        {"column":"hiring_manager_employee_id","references_table":"employees","references_column":"employee_id","nullable":false},
+        {"column":"office_id","references_table":"office_locations","references_column":"office_id","nullable":false},
+        {"column":"filled_by_employee_id","references_table":"employees","references_column":"employee_id","nullable":true}
+      ],
+      "columns": [
+        {"name":"requisition_id","data_type":"string","nullable":false,"description":"Headcount requisition identifier."},
+        {"name":"department_id","data_type":"string","nullable":false,"description":"Hiring department."},
+        {"name":"hiring_manager_employee_id","data_type":"string","nullable":false,"description":"Hiring manager."},
+        {"name":"office_id","data_type":"string","nullable":false,"description":"Planned work location."},
+        {"name":"role_title","data_type":"string","nullable":false,"description":"Approved role title."},
+        {"name":"job_level","data_type":"string","nullable":false,"description":"Approved job level."},
+        {"name":"requisition_status","data_type":"string","nullable":false,"description":"draft, pending_approval, approved, recruiting, filled, frozen, or cancelled."},
+        {"name":"open_date","data_type":"date","nullable":false,"description":"Date recruiting opened or open-date sentinel."},
+        {"name":"target_start_date","data_type":"date","nullable":false,"description":"Planned hire start date."},
+        {"name":"filled_by_employee_id","data_type":"string","nullable":true,"description":"Employee hired into the requisition."},
+        {"name":"budgeted_salary","data_type":"decimal","nullable":false,"description":"Budgeted annual base salary in USD."},
+        {"name":"filled_status_reason","data_type":"string","nullable":false,"description":"Explains whether filled_by_employee_id applies."}
+      ],
+      "relationships": ["headcount_requisitions *-1 departments", "headcount_requisitions *-1 employees as hiring managers", "headcount_requisitions *-1 office_locations", "headcount_requisitions 0..1-1 employees as hires"],
+      "business_description": "Supports approved-headcount, time-to-fill, hiring plan, and workforce-capacity analysis.",
+      "change_type": "new",
+      "new_table_justification": "The employee master records hires only after they exist; enterprise HR also requires a controlled pre-hire approval and recruiting workflow."
+    },
+    {
+      "table_name": "sales_territories",
+      "description": "Hierarchical go-to-market territories used to assign account coverage, quotas, and pipeline ownership.",
+      "primary_key": ["territory_id"],
+      "foreign_keys": [
+        {"column":"parent_territory_id","references_table":"sales_territories","references_column":"territory_id","nullable":true},
+        {"column":"territory_owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"territory_id","data_type":"string","nullable":false,"description":"Sales territory identifier."},
+        {"name":"territory_name","data_type":"string","nullable":false,"description":"Territory display name."},
+        {"name":"parent_territory_id","data_type":"string","nullable":true,"description":"Parent territory in the GTM hierarchy."},
+        {"name":"region","data_type":"string","nullable":false,"description":"NA, EMEA, APAC, LATAM, or Global."},
+        {"name":"segment","data_type":"string","nullable":false,"description":"Commercial, Mid-Market, Enterprise, Strategic, or Global."},
+        {"name":"territory_owner_employee_id","data_type":"string","nullable":false,"description":"Employee accountable for the territory."},
+        {"name":"annual_arr_quota","data_type":"decimal","nullable":false,"description":"Annual new and expansion ARR quota in USD."},
+        {"name":"territory_status","data_type":"string","nullable":false,"description":"planned, active, or retired."},
+        {"name":"parent_territory_status_reason","data_type":"string","nullable":false,"description":"Explains whether a parent territory applies."}
+      ],
+      "relationships": ["sales_territories 1-* sales_territories", "sales_territories *-1 employees", "sales_territories 1-* customers", "sales_territories 1-* sales_opportunities"],
+      "business_description": "Supports coverage, quota, capacity, geographic pipeline, and territory performance analysis.",
+      "change_type": "new",
+      "new_table_justification": "Employee ownership alone cannot represent enterprise territory hierarchy, quota assignment, or stable account coverage when sellers change."
+    },
+    {
+      "table_name": "products",
+      "description": "Enterprise product catalog defining separately sold SaaS products and platforms.",
+      "primary_key": ["product_id"],
+      "foreign_keys": [{"column":"product_owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}],
+      "columns": [
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Product identifier."},
+        {"name":"product_name","data_type":"string","nullable":false,"description":"Commercial product name."},
+        {"name":"product_family","data_type":"string","nullable":false,"description":"Portfolio family or platform grouping."},
+        {"name":"product_owner_employee_id","data_type":"string","nullable":false,"description":"Executive or product owner."},
+        {"name":"launch_date","data_type":"date","nullable":false,"description":"General availability date."},
+        {"name":"lifecycle_status","data_type":"string","nullable":false,"description":"planned, beta, active, maintenance, or retired."},
+        {"name":"deployment_model","data_type":"string","nullable":false,"description":"multi_tenant_cloud, single_tenant_cloud, hybrid, or on_prem_connector."},
+        {"name":"data_classification","data_type":"string","nullable":false,"description":"internal, confidential, restricted, or regulated."}
+      ],
+      "relationships": ["products *-1 employees", "products 1-* subscription_plans", "products 1-* product_features", "products 1-* subscriptions", "products 1-* opportunity_products", "products 1-* invoice_line_items"],
+      "business_description": "Provides the portfolio dimension for pricing, sales, contracts, revenue, adoption, support, and engineering analysis.",
+      "change_type": "new",
+      "new_table_justification": "V1 implicitly models one product; a multi-product enterprise requires a stable product entity above plans and features."
+    },
+    {
+      "table_name": "subscription_plans",
+      "description": "Versioned commercial plan and pricing catalog by product.",
+      "primary_key": ["plan_id"],
+      "foreign_keys": [{"column":"product_id","references_table":"products","references_column":"product_id","nullable":false}],
+      "columns": [
+        {"name":"plan_id","data_type":"string","nullable":false,"description":"Plan identifier."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Product sold under the plan."},
+        {"name":"plan_name","data_type":"string","nullable":false,"description":"Commercial plan name."},
+        {"name":"plan_version","data_type":"string","nullable":false,"description":"Pricing and entitlement version."},
+        {"name":"monthly_platform_fee","data_type":"decimal","nullable":false,"description":"Base monthly fee before unit charges."},
+        {"name":"price_per_seat_monthly","data_type":"decimal","nullable":false,"description":"Monthly list price per purchased seat."},
+        {"name":"included_seats","data_type":"integer","nullable":false,"description":"Seats included in the platform fee."},
+        {"name":"support_tier","data_type":"string","nullable":false,"description":"community, standard, premium, or strategic."},
+        {"name":"is_self_serve","data_type":"boolean","nullable":false,"description":"Whether the plan can be purchased without sales assistance."},
+        {"name":"effective_start_date","data_type":"date","nullable":false,"description":"First date the plan version can be sold."},
+        {"name":"effective_end_date","data_type":"date","nullable":false,"description":"Last sale date or open-date sentinel."},
+        {"name":"plan_status","data_type":"string","nullable":false,"description":"planned, active, grandfathered, or retired."}
+      ],
+      "relationships": ["subscription_plans *-1 products", "subscription_plans 1-* subscriptions", "subscription_plans 1-* opportunity_products"],
+      "business_description": "Supports product-specific packaging, list-price economics, entitlements, and pricing-version analysis.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "customers",
+      "description": "Enterprise account master with corporate hierarchy, territory, ownership, firmographics, health, and commercial status.",
+      "primary_key": ["customer_id"],
+      "foreign_keys": [
+        {"column":"parent_customer_id","references_table":"customers","references_column":"customer_id","nullable":true},
+        {"column":"territory_id","references_table":"sales_territories","references_column":"territory_id","nullable":false},
+        {"column":"account_owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false},
+        {"column":"csm_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Customer or prospect account identifier."},
+        {"name":"parent_customer_id","data_type":"string","nullable":true,"description":"Ultimate or immediate parent account."},
+        {"name":"company_name","data_type":"string","nullable":false,"description":"Customer company name."},
+        {"name":"account_type","data_type":"string","nullable":false,"description":"prospect, customer, partner, former_customer, or internal."},
+        {"name":"segment","data_type":"string","nullable":false,"description":"Commercial, Mid-Market, Enterprise, Strategic, or Global."},
+        {"name":"industry","data_type":"string","nullable":false,"description":"Customer industry."},
+        {"name":"region","data_type":"string","nullable":false,"description":"NA, EMEA, APAC, or LATAM."},
+        {"name":"country","data_type":"string","nullable":false,"description":"Headquarters country."},
+        {"name":"territory_id","data_type":"string","nullable":false,"description":"Assigned go-to-market territory."},
+        {"name":"signup_date","data_type":"date","nullable":false,"description":"First account creation date."},
+        {"name":"customer_status","data_type":"string","nullable":false,"description":"prospect, trial, active, at_risk, past_due, paused, or churned."},
+        {"name":"account_owner_employee_id","data_type":"string","nullable":false,"description":"Sales account owner."},
+        {"name":"csm_employee_id","data_type":"string","nullable":false,"description":"Customer success owner."},
+        {"name":"health_score","data_type":"integer","nullable":false,"description":"Current 0-100 customer health score; 0 if not yet scored."},
+        {"name":"employee_count_band","data_type":"string","nullable":false,"description":"Customer workforce band."},
+        {"name":"annual_revenue_band","data_type":"string","nullable":false,"description":"Customer annual revenue band."},
+        {"name":"strategic_account_flag","data_type":"boolean","nullable":false,"description":"Whether the account receives strategic coverage."},
+        {"name":"parent_customer_status_reason","data_type":"string","nullable":false,"description":"Explains whether a parent account applies."}
+      ],
+      "relationships": ["customers 1-* customers", "customers *-1 sales_territories", "customers 1-* customer_contacts", "customers 1-* contracts", "customers 1-* subscriptions", "customers 1-* sales_opportunities", "customers 1-* invoices", "customers 1-* support_tickets", "customers 1-* implementation_projects", "customers 1-* customer_success_engagements"],
+      "business_description": "Primary account dimension for hierarchy, segmentation, coverage, revenue, customer success, and concentration analysis.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "customer_contacts",
+      "description": "Named customer stakeholders involved in buying, contracting, implementation, administration, and executive sponsorship.",
+      "primary_key": ["contact_id"],
+      "foreign_keys": [{"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false}],
+      "columns": [
+        {"name":"contact_id","data_type":"string","nullable":false,"description":"Customer contact identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Owning customer account."},
+        {"name":"full_name","data_type":"string","nullable":false,"description":"Contact name."},
+        {"name":"job_title","data_type":"string","nullable":false,"description":"Contact job title."},
+        {"name":"email","data_type":"string","nullable":false,"description":"Synthetic business email address."},
+        {"name":"contact_role","data_type":"string","nullable":false,"description":"economic_buyer, champion, technical_buyer, procurement, legal, admin, executive_sponsor, or end_user."},
+        {"name":"influence_level","data_type":"string","nullable":false,"description":"low, medium, high, or decision_maker."},
+        {"name":"is_primary_contact","data_type":"boolean","nullable":false,"description":"Whether this is the account's primary operational contact."},
+        {"name":"contact_status","data_type":"string","nullable":false,"description":"active, inactive, or left_company."},
+        {"name":"consent_status","data_type":"string","nullable":false,"description":"opted_in, opted_out, legitimate_interest, or not_applicable."}
+      ],
+      "relationships": ["customer_contacts *-1 customers", "customer_contacts 1-* contracts as signatories", "customer_contacts 1-* customer_success_engagements"],
+      "business_description": "Supports buying committees, stakeholder coverage, contract signatures, adoption, and executive engagement.",
+      "change_type": "new",
+      "new_table_justification": "Enterprise sales and success operate through multi-person buying committees and sponsors, which cannot be represented by an account-only customer table."
+    },
+    {
+      "table_name": "sales_opportunities",
+      "description": "Enterprise sales pipeline for new logo, expansion, renewal, cross-sell, and downsell motions.",
+      "primary_key": ["opportunity_id"],
+      "foreign_keys": [
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false},
+        {"column":"owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false},
+        {"column":"territory_id","references_table":"sales_territories","references_column":"territory_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"opportunity_id","data_type":"string","nullable":false,"description":"Opportunity identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Related customer or prospect account."},
+        {"name":"owner_employee_id","data_type":"string","nullable":false,"description":"Sales owner."},
+        {"name":"territory_id","data_type":"string","nullable":false,"description":"Credited sales territory."},
+        {"name":"opportunity_name","data_type":"string","nullable":false,"description":"Opportunity label."},
+        {"name":"opportunity_type","data_type":"string","nullable":false,"description":"new_logo, expansion, cross_sell, renewal, contraction, or win_back."},
+        {"name":"source","data_type":"string","nullable":false,"description":"inbound, outbound, partner, expansion, event, or customer_success."},
+        {"name":"stage","data_type":"string","nullable":false,"description":"prospecting, discovery, qualified, solution_validation, proposal, security_review, procurement, negotiation, closed_won, or closed_lost."},
+        {"name":"forecast_category","data_type":"string","nullable":false,"description":"pipeline, best_case, commit, closed, or omitted."},
+        {"name":"expected_mrr","data_type":"decimal","nullable":false,"description":"Expected incremental normalized MRR."},
+        {"name":"expected_arr","data_type":"decimal","nullable":false,"description":"Expected incremental ARR."},
+        {"name":"total_contract_value","data_type":"decimal","nullable":false,"description":"Expected total value over the contract term."},
+        {"name":"probability","data_type":"integer","nullable":false,"description":"Close probability percentage from 0 to 100."},
+        {"name":"created_date","data_type":"date","nullable":false,"description":"Opportunity creation date."},
+        {"name":"close_date","data_type":"date","nullable":false,"description":"Expected or actual close date."},
+        {"name":"next_step","data_type":"string","nullable":false,"description":"Current seller action; not_applicable after closure."},
+        {"name":"loss_reason","data_type":"string","nullable":true,"description":"Reason for a closed-lost opportunity."},
+        {"name":"loss_reason_status_reason","data_type":"string","nullable":false,"description":"Explains whether a loss reason applies."}
+      ],
+      "relationships": ["sales_opportunities *-1 customers", "sales_opportunities *-1 employees", "sales_opportunities *-1 sales_territories", "sales_opportunities 1-* opportunity_products", "sales_opportunities 0..1-1 contracts"],
+      "business_description": "Supports pipeline, forecast, sales-cycle, win/loss, product-mix, and rep/territory performance analysis.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "opportunity_products",
+      "description": "Line-level products and plans proposed within an enterprise sales opportunity.",
+      "primary_key": ["opportunity_product_id"],
+      "foreign_keys": [
+        {"column":"opportunity_id","references_table":"sales_opportunities","references_column":"opportunity_id","nullable":false},
+        {"column":"product_id","references_table":"products","references_column":"product_id","nullable":false},
+        {"column":"plan_id","references_table":"subscription_plans","references_column":"plan_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"opportunity_product_id","data_type":"string","nullable":false,"description":"Opportunity line identifier."},
+        {"name":"opportunity_id","data_type":"string","nullable":false,"description":"Parent sales opportunity."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Proposed product."},
+        {"name":"plan_id","data_type":"string","nullable":false,"description":"Proposed commercial plan."},
+        {"name":"quantity","data_type":"integer","nullable":false,"description":"Proposed seats, units, or committed capacity."},
+        {"name":"list_unit_price","data_type":"decimal","nullable":false,"description":"List unit price in deal currency."},
+        {"name":"discount_percentage","data_type":"decimal","nullable":false,"description":"Discount from list price, from 0 through 100."},
+        {"name":"net_arr","data_type":"decimal","nullable":false,"description":"Net annual recurring revenue for the line."},
+        {"name":"contract_term_months","data_type":"integer","nullable":false,"description":"Proposed committed term in months."},
+        {"name":"line_status","data_type":"string","nullable":false,"description":"proposed, approved, rejected, won, or lost."}
+      ],
+      "relationships": ["opportunity_products *-1 sales_opportunities", "opportunity_products *-1 products", "opportunity_products *-1 subscription_plans"],
+      "business_description": "Supports multi-product pipeline, discounting, term, pricing, and product-level forecast analysis.",
+      "change_type": "new",
+      "new_table_justification": "A single expected_mrr value cannot represent an enterprise deal containing multiple products, plans, quantities, terms, and discounts."
+    },
+    {
+      "table_name": "contracts",
+      "description": "Executed and in-flight customer agreements governing commercial term, renewal, billing, and legal commitments.",
+      "primary_key": ["contract_id"],
+      "foreign_keys": [
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false},
+        {"column":"opportunity_id","references_table":"sales_opportunities","references_column":"opportunity_id","nullable":false},
+        {"column":"legal_entity_id","references_table":"legal_entities","references_column":"legal_entity_id","nullable":false},
+        {"column":"customer_signatory_contact_id","references_table":"customer_contacts","references_column":"contact_id","nullable":false},
+        {"column":"internal_owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"contract_id","data_type":"string","nullable":false,"description":"Customer contract identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Contracting customer account."},
+        {"name":"opportunity_id","data_type":"string","nullable":false,"description":"Won or renewal opportunity producing the contract."},
+        {"name":"legal_entity_id","data_type":"string","nullable":false,"description":"Company legal entity signing the contract."},
+        {"name":"customer_signatory_contact_id","data_type":"string","nullable":false,"description":"Customer signatory."},
+        {"name":"internal_owner_employee_id","data_type":"string","nullable":false,"description":"Internal commercial owner."},
+        {"name":"contract_number","data_type":"string","nullable":false,"description":"Human-readable contract number."},
+        {"name":"contract_type","data_type":"string","nullable":false,"description":"msa, order_form, renewal, amendment, or pilot."},
+        {"name":"contract_status","data_type":"string","nullable":false,"description":"draft, legal_review, sent_for_signature, active, expired, terminated, or superseded."},
+        {"name":"signature_date","data_type":"date","nullable":false,"description":"Execution date or open-date sentinel before signature."},
+        {"name":"start_date","data_type":"date","nullable":false,"description":"Contract service start date."},
+        {"name":"end_date","data_type":"date","nullable":false,"description":"Committed end date."},
+        {"name":"term_months","data_type":"integer","nullable":false,"description":"Committed contract term in months."},
+        {"name":"total_contract_value","data_type":"decimal","nullable":false,"description":"Total committed contract value in contract currency."},
+        {"name":"currency","data_type":"string","nullable":false,"description":"ISO 4217 contract currency."},
+        {"name":"billing_frequency","data_type":"string","nullable":false,"description":"monthly, quarterly, annual, or upfront."},
+        {"name":"payment_terms_days","data_type":"integer","nullable":false,"description":"Contractual days to pay."},
+        {"name":"auto_renew","data_type":"boolean","nullable":false,"description":"Whether the contract automatically renews."},
+        {"name":"renewal_notice_days","data_type":"integer","nullable":false,"description":"Required notice period before renewal or non-renewal."},
+        {"name":"governing_law","data_type":"string","nullable":false,"description":"Contract governing jurisdiction."}
+      ],
+      "relationships": ["contracts *-1 customers", "contracts *-1 sales_opportunities", "contracts *-1 legal_entities", "contracts *-1 customer_contacts", "contracts 1-* subscriptions", "contracts 1-* implementation_projects", "contracts 1-* invoices"],
+      "business_description": "Source for bookings, long-term commitments, renewal exposure, legal terms, billing terms, and contracting-entity analysis.",
+      "change_type": "new",
+      "new_table_justification": "Subscriptions capture recurring service state but cannot represent negotiated multi-year legal agreements, signatures, amendments, payment terms, or total contract value."
+    },
+    {
+      "table_name": "subscriptions",
+      "description": "Product-level recurring service entitlements created under customer contracts.",
+      "primary_key": ["subscription_id"],
+      "foreign_keys": [
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false},
+        {"column":"contract_id","references_table":"contracts","references_column":"contract_id","nullable":false},
+        {"column":"product_id","references_table":"products","references_column":"product_id","nullable":false},
+        {"column":"plan_id","references_table":"subscription_plans","references_column":"plan_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"subscription_id","data_type":"string","nullable":false,"description":"Subscription identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Customer account."},
+        {"name":"contract_id","data_type":"string","nullable":false,"description":"Governing customer contract."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Subscribed product."},
+        {"name":"plan_id","data_type":"string","nullable":false,"description":"Subscribed plan."},
+        {"name":"subscription_status","data_type":"string","nullable":false,"description":"trial, provisioning, active, past_due, suspended, paused, cancelled, or churned."},
+        {"name":"start_date","data_type":"date","nullable":false,"description":"Service start date."},
+        {"name":"end_date","data_type":"date","nullable":true,"description":"Service end date or open-date sentinel."},
+        {"name":"seats_purchased","data_type":"integer","nullable":false,"description":"Contracted seats or units."},
+        {"name":"billing_cycle","data_type":"string","nullable":false,"description":"monthly, quarterly, annual, or multi_year."},
+        {"name":"mrr","data_type":"decimal","nullable":false,"description":"Current normalized monthly recurring revenue; 0 for non-revenue states."},
+        {"name":"arr","data_type":"decimal","nullable":false,"description":"Current annualized recurring revenue, mrr multiplied by 12."},
+        {"name":"renewal_date","data_type":"date","nullable":true,"description":"Next renewal date or open-date sentinel when not applicable."},
+        {"name":"auto_renew","data_type":"boolean","nullable":false,"description":"Whether the subscription renews automatically."},
+        {"name":"billing_start_date","data_type":"date","nullable":false,"description":"First billable service date."},
+        {"name":"committed_usage_quantity","data_type":"integer","nullable":false,"description":"Committed usage units; 0 for seat-only plans."},
+        {"name":"end_date_status_reason","data_type":"string","nullable":false,"description":"Explains whether end_date is actual or sentinel."},
+        {"name":"renewal_date_status_reason","data_type":"string","nullable":false,"description":"Explains whether renewal_date is actual or sentinel."}
+      ],
+      "relationships": ["subscriptions *-1 customers", "subscriptions *-1 contracts", "subscriptions *-1 products", "subscriptions *-1 subscription_plans", "subscriptions 1-* invoices as primary subscription", "subscriptions 1-* invoice_line_items", "subscriptions 1-* usage_events", "subscriptions 1-* churn_events", "subscriptions 1-* support_tickets"],
+      "business_description": "Primary source for product entitlements, current MRR/ARR, seats, usage commitments, service state, and renewals.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "invoices",
+      "description": "Customer billing documents issued under contracts with a backward-compatible primary subscription reference.",
+      "primary_key": ["invoice_id"],
+      "foreign_keys": [
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false},
+        {"column":"contract_id","references_table":"contracts","references_column":"contract_id","nullable":false},
+        {"column":"subscription_id","references_table":"subscriptions","references_column":"subscription_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"invoice_id","data_type":"string","nullable":false,"description":"Invoice identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Billed customer."},
+        {"name":"contract_id","data_type":"string","nullable":false,"description":"Governing contract."},
+        {"name":"subscription_id","data_type":"string","nullable":false,"description":"Primary billed subscription retained for v1 compatibility."},
+        {"name":"invoice_date","data_type":"date","nullable":false,"description":"Invoice issue date."},
+        {"name":"due_date","data_type":"date","nullable":false,"description":"Payment due date."},
+        {"name":"billing_period","data_type":"string","nullable":false,"description":"YYYY-MM billing period."},
+        {"name":"subtotal_amount","data_type":"decimal","nullable":false,"description":"Pre-tax invoice subtotal."},
+        {"name":"tax_amount","data_type":"decimal","nullable":false,"description":"Tax charged; 0 when exempt."},
+        {"name":"amount","data_type":"decimal","nullable":false,"description":"Total invoice amount in invoice currency."},
+        {"name":"balance_due","data_type":"decimal","nullable":false,"description":"Outstanding invoice balance."},
+        {"name":"invoice_status","data_type":"string","nullable":false,"description":"draft, issued, partially_paid, paid, overdue, disputed, or void."},
+        {"name":"currency","data_type":"string","nullable":false,"description":"ISO 4217 invoice currency."}
+      ],
+      "relationships": ["invoices *-1 customers", "invoices *-1 contracts", "invoices *-1 subscriptions", "invoices 1-* invoice_line_items", "invoices 1-* payments"],
+      "business_description": "Source for billed revenue, accounts receivable, taxes, balances, disputes, and billing periods.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "invoice_line_items",
+      "description": "Product and subscription charges, credits, taxes, and service fees composing an invoice.",
+      "primary_key": ["invoice_line_item_id"],
+      "foreign_keys": [
+        {"column":"invoice_id","references_table":"invoices","references_column":"invoice_id","nullable":false},
+        {"column":"subscription_id","references_table":"subscriptions","references_column":"subscription_id","nullable":false},
+        {"column":"product_id","references_table":"products","references_column":"product_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"invoice_line_item_id","data_type":"string","nullable":false,"description":"Invoice line identifier."},
+        {"name":"invoice_id","data_type":"string","nullable":false,"description":"Parent invoice."},
+        {"name":"subscription_id","data_type":"string","nullable":false,"description":"Charged subscription."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Charged product."},
+        {"name":"line_type","data_type":"string","nullable":false,"description":"subscription, usage, implementation, support, credit, or tax."},
+        {"name":"description","data_type":"string","nullable":false,"description":"Business-readable line description."},
+        {"name":"service_period_start","data_type":"date","nullable":false,"description":"Start of charged service period."},
+        {"name":"service_period_end","data_type":"date","nullable":false,"description":"End of charged service period."},
+        {"name":"quantity","data_type":"decimal","nullable":false,"description":"Billed units."},
+        {"name":"unit_price","data_type":"decimal","nullable":false,"description":"Price per billed unit."},
+        {"name":"discount_amount","data_type":"decimal","nullable":false,"description":"Line discount amount; 0 when none."},
+        {"name":"line_amount","data_type":"decimal","nullable":false,"description":"Net line amount before tax."}
+      ],
+      "relationships": ["invoice_line_items *-1 invoices", "invoice_line_items *-1 subscriptions", "invoice_line_items *-1 products"],
+      "business_description": "Supports multi-product billing, usage charges, services revenue, credits, discount analysis, and invoice reconciliation.",
+      "change_type": "new",
+      "new_table_justification": "Enterprise invoices commonly combine several subscriptions, products, usage charges, and credits; a single invoice amount cannot preserve that detail."
+    },
+    {
+      "table_name": "payments",
+      "description": "Cash collections, payment attempts, refunds, and partial settlements against customer invoices.",
+      "primary_key": ["payment_id"],
+      "foreign_keys": [
+        {"column":"invoice_id","references_table":"invoices","references_column":"invoice_id","nullable":false},
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"payment_id","data_type":"string","nullable":false,"description":"Payment identifier."},
+        {"name":"invoice_id","data_type":"string","nullable":false,"description":"Related invoice."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Paying customer."},
+        {"name":"payment_date","data_type":"date","nullable":false,"description":"Payment transaction date."},
+        {"name":"amount_paid","data_type":"decimal","nullable":false,"description":"Collected, attempted, or refunded amount."},
+        {"name":"currency","data_type":"string","nullable":false,"description":"ISO 4217 payment currency."},
+        {"name":"payment_method","data_type":"string","nullable":false,"description":"card, ACH, wire, check, direct_debit, or credits."},
+        {"name":"payment_status","data_type":"string","nullable":false,"description":"pending, settled, failed, reversed, or refunded."},
+        {"name":"transaction_reference","data_type":"string","nullable":false,"description":"Synthetic processor or bank reference."},
+        {"name":"failure_reason","data_type":"string","nullable":false,"description":"Failure reason or not_applicable."}
+      ],
+      "relationships": ["payments *-1 invoices", "payments *-1 customers"],
+      "business_description": "Source of truth for cash collection, partial payments, failed attempts, refunds, and invoice settlement.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "implementation_projects",
+      "description": "Customer onboarding and deployment projects created after enterprise contract execution.",
+      "primary_key": ["implementation_project_id"],
+      "foreign_keys": [
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false},
+        {"column":"contract_id","references_table":"contracts","references_column":"contract_id","nullable":false},
+        {"column":"project_manager_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"implementation_project_id","data_type":"string","nullable":false,"description":"Implementation project identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Implementing customer."},
+        {"name":"contract_id","data_type":"string","nullable":false,"description":"Contract authorizing delivery."},
+        {"name":"project_manager_employee_id","data_type":"string","nullable":false,"description":"Internal implementation owner."},
+        {"name":"project_type","data_type":"string","nullable":false,"description":"standard, enterprise, migration, expansion, or remediation."},
+        {"name":"project_status","data_type":"string","nullable":false,"description":"planned, kickoff, discovery, configuration, integration, validation, go_live, completed, or blocked."},
+        {"name":"kickoff_date","data_type":"date","nullable":false,"description":"Actual or planned kickoff date."},
+        {"name":"target_go_live_date","data_type":"date","nullable":false,"description":"Committed target go-live date."},
+        {"name":"actual_go_live_date","data_type":"date","nullable":false,"description":"Actual go-live date or open-date sentinel."},
+        {"name":"completion_percentage","data_type":"integer","nullable":false,"description":"Completion percentage from 0 to 100."},
+        {"name":"risk_status","data_type":"string","nullable":false,"description":"on_track, watch, at_risk, or blocked."},
+        {"name":"services_revenue","data_type":"decimal","nullable":false,"description":"Contracted implementation services revenue in USD."},
+        {"name":"go_live_status_reason","data_type":"string","nullable":false,"description":"Explains whether actual_go_live_date is actual or sentinel."}
+      ],
+      "relationships": ["implementation_projects *-1 customers", "implementation_projects *-1 contracts", "implementation_projects *-1 employees"],
+      "business_description": "Supports time-to-value, implementation capacity, delivery risk, go-live performance, and services revenue analysis.",
+      "change_type": "new",
+      "new_table_justification": "Enterprise deployments involve multi-stage onboarding and integrations that cannot be represented by subscription start dates or support tickets."
+    },
+    {
+      "table_name": "customer_success_engagements",
+      "description": "Structured customer-success touchpoints such as success planning, QBRs, executive reviews, risk reviews, and renewal preparation.",
+      "primary_key": ["engagement_id"],
+      "foreign_keys": [
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false},
+        {"column":"csm_employee_id","references_table":"employees","references_column":"employee_id","nullable":false},
+        {"column":"primary_contact_id","references_table":"customer_contacts","references_column":"contact_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"engagement_id","data_type":"string","nullable":false,"description":"Customer-success engagement identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Engaged customer."},
+        {"name":"csm_employee_id","data_type":"string","nullable":false,"description":"Customer success owner."},
+        {"name":"primary_contact_id","data_type":"string","nullable":false,"description":"Primary customer participant."},
+        {"name":"engagement_type","data_type":"string","nullable":false,"description":"onboarding_checkin, success_plan, qbr, executive_review, risk_review, adoption_review, or renewal_planning."},
+        {"name":"scheduled_date","data_type":"date","nullable":false,"description":"Scheduled engagement date."},
+        {"name":"completed_date","data_type":"date","nullable":false,"description":"Completion date or open-date sentinel."},
+        {"name":"engagement_status","data_type":"string","nullable":false,"description":"scheduled, completed, cancelled, or no_show."},
+        {"name":"outcome","data_type":"string","nullable":false,"description":"positive, neutral, risk_identified, escalation_required, expansion_identified, or not_applicable."},
+        {"name":"next_action","data_type":"string","nullable":false,"description":"Committed follow-up or not_applicable."},
+        {"name":"health_score_after","data_type":"integer","nullable":false,"description":"Health score after engagement; 0 when not scored."},
+        {"name":"completion_status_reason","data_type":"string","nullable":false,"description":"Explains whether completed_date is actual or sentinel."}
+      ],
+      "relationships": ["customer_success_engagements *-1 customers", "customer_success_engagements *-1 employees", "customer_success_engagements *-1 customer_contacts"],
+      "business_description": "Supports CSM activity, stakeholder coverage, QBR cadence, risk mitigation, renewal readiness, and expansion signals.",
+      "change_type": "new",
+      "new_table_justification": "Tickets capture reactive support, while enterprise Customer Success requires proactive, scheduled, outcome-based engagement history."
+    },
+    {
+      "table_name": "support_tickets",
+      "description": "Enterprise customer support cases with product context, severity, SLA clocks, escalation, ownership, and satisfaction.",
+      "primary_key": ["ticket_id"],
+      "foreign_keys": [
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false},
+        {"column":"subscription_id","references_table":"subscriptions","references_column":"subscription_id","nullable":false},
+        {"column":"product_id","references_table":"products","references_column":"product_id","nullable":false},
+        {"column":"assigned_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"ticket_id","data_type":"string","nullable":false,"description":"Support ticket identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Customer that opened the ticket."},
+        {"name":"subscription_id","data_type":"string","nullable":false,"description":"Affected subscription."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Affected product."},
+        {"name":"assigned_employee_id","data_type":"string","nullable":false,"description":"Support owner."},
+        {"name":"created_date","data_type":"date","nullable":false,"description":"Ticket creation date."},
+        {"name":"first_response_date","data_type":"date","nullable":false,"description":"First human response date or open-date sentinel."},
+        {"name":"closed_date","data_type":"date","nullable":true,"description":"Ticket close date or open-date sentinel."},
+        {"name":"severity","data_type":"string","nullable":false,"description":"low, medium, high, urgent, or critical."},
+        {"name":"priority","data_type":"string","nullable":false,"description":"P1, P2, P3, or P4."},
+        {"name":"ticket_status","data_type":"string","nullable":false,"description":"new, open, pending_customer, pending_engineering, escalated, resolved, or closed."},
+        {"name":"category","data_type":"string","nullable":false,"description":"billing, onboarding, bug, how_to, integration, performance, security, or renewal."},
+        {"name":"sla_response_target_hours","data_type":"decimal","nullable":false,"description":"Contractual first-response target hours."},
+        {"name":"sla_resolution_target_hours","data_type":"decimal","nullable":false,"description":"Contractual resolution target hours."},
+        {"name":"sla_breached","data_type":"boolean","nullable":false,"description":"Whether a response or resolution target was breached."},
+        {"name":"csat_score","data_type":"integer","nullable":true,"description":"1-5 score; 0 sentinel if not surveyed."},
+        {"name":"closure_status_reason","data_type":"string","nullable":false,"description":"Explains whether closed_date is actual or sentinel."},
+        {"name":"next_action","data_type":"string","nullable":false,"description":"Next support action or not_applicable after closure."},
+        {"name":"csat_status_reason","data_type":"string","nullable":false,"description":"Explains whether CSAT is available."}
+      ],
+      "relationships": ["support_tickets *-1 customers", "support_tickets *-1 subscriptions", "support_tickets *-1 products", "support_tickets *-1 employees"],
+      "business_description": "Supports support load, SLA performance, escalation risk, product quality, CSAT, and churn-signal analysis.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "product_features",
+      "description": "Product-specific feature catalog used by adoption, support, release, and revenue analysis.",
+      "primary_key": ["feature_id"],
+      "foreign_keys": [
+        {"column":"product_id","references_table":"products","references_column":"product_id","nullable":false},
+        {"column":"feature_owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"feature_id","data_type":"string","nullable":false,"description":"Feature identifier."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Owning product."},
+        {"name":"feature_owner_employee_id","data_type":"string","nullable":false,"description":"Product owner accountable for the feature."},
+        {"name":"feature_name","data_type":"string","nullable":false,"description":"Feature display name."},
+        {"name":"module","data_type":"string","nullable":false,"description":"Product module."},
+        {"name":"launch_date","data_type":"date","nullable":false,"description":"Feature launch date or planned date."},
+        {"name":"lifecycle_status","data_type":"string","nullable":false,"description":"planned, beta, active, deprecated, or retired."},
+        {"name":"is_revenue_critical","data_type":"boolean","nullable":false,"description":"Whether the feature is a retention or upsell driver."},
+        {"name":"entitlement_tier","data_type":"string","nullable":false,"description":"minimum plan tier required for access."}
+      ],
+      "relationships": ["product_features *-1 products", "product_features *-1 employees", "product_features 1-* usage_events"],
+      "business_description": "Provides feature metadata for adoption, entitlement, roadmap, retention, and product quality analysis.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "usage_events",
+      "description": "Daily summarized product usage by customer, subscription, feature, and deployment region.",
+      "primary_key": ["usage_event_id"],
+      "foreign_keys": [
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false},
+        {"column":"subscription_id","references_table":"subscriptions","references_column":"subscription_id","nullable":false},
+        {"column":"product_id","references_table":"products","references_column":"product_id","nullable":false},
+        {"column":"feature_id","references_table":"product_features","references_column":"feature_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"usage_event_id","data_type":"string","nullable":false,"description":"Usage summary identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Using customer."},
+        {"name":"subscription_id","data_type":"string","nullable":false,"description":"Related subscription."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Used product."},
+        {"name":"feature_id","data_type":"string","nullable":false,"description":"Used feature."},
+        {"name":"event_date","data_type":"date","nullable":false,"description":"Usage date."},
+        {"name":"deployment_region","data_type":"string","nullable":false,"description":"Cloud or data-residency region serving the usage."},
+        {"name":"active_users","data_type":"integer","nullable":false,"description":"Distinct active users that day."},
+        {"name":"seats_purchased_snapshot","data_type":"integer","nullable":false,"description":"Seat entitlement at event time."},
+        {"name":"events_count","data_type":"integer","nullable":false,"description":"Feature interaction count."},
+        {"name":"api_calls","data_type":"integer","nullable":false,"description":"API calls generated by this usage."},
+        {"name":"storage_gb","data_type":"decimal","nullable":false,"description":"Storage consumed in gigabytes."},
+        {"name":"compute_units","data_type":"decimal","nullable":false,"description":"Metered compute units consumed."}
+      ],
+      "relationships": ["usage_events *-1 customers", "usage_events *-1 subscriptions", "usage_events *-1 products", "usage_events *-1 product_features"],
+      "business_description": "Supports adoption, utilization, metered billing, capacity, expansion signals, and churn risk.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "churn_events",
+      "description": "Subscription revenue-loss and contraction events with customer, product, and competitive attribution.",
+      "primary_key": ["churn_event_id"],
+      "foreign_keys": [
+        {"column":"customer_id","references_table":"customers","references_column":"customer_id","nullable":false},
+        {"column":"subscription_id","references_table":"subscriptions","references_column":"subscription_id","nullable":false},
+        {"column":"product_id","references_table":"products","references_column":"product_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"churn_event_id","data_type":"string","nullable":false,"description":"Churn event identifier."},
+        {"name":"customer_id","data_type":"string","nullable":false,"description":"Impacted customer."},
+        {"name":"subscription_id","data_type":"string","nullable":false,"description":"Impacted subscription."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Impacted product."},
+        {"name":"event_date","data_type":"date","nullable":false,"description":"Effective event date."},
+        {"name":"event_type","data_type":"string","nullable":false,"description":"churn, cancellation, downgrade, contraction, or non_renewal."},
+        {"name":"mrr_delta","data_type":"decimal","nullable":false,"description":"Negative monthly recurring revenue impact."},
+        {"name":"arr_delta","data_type":"decimal","nullable":false,"description":"Negative annual recurring revenue impact."},
+        {"name":"reason","data_type":"string","nullable":false,"description":"budget, competitor, missing_feature, low_usage, support, consolidation, security, acquisition, or unknown."},
+        {"name":"competitor","data_type":"string","nullable":true,"description":"Named competitor when competitor-driven."},
+        {"name":"save_offer_applied","data_type":"boolean","nullable":false,"description":"Whether a retention offer was attempted."},
+        {"name":"save_offer_outcome","data_type":"string","nullable":false,"description":"accepted, rejected, not_offered, or not_applicable."},
+        {"name":"competitor_status_reason","data_type":"string","nullable":false,"description":"Explains whether competitor attribution applies."}
+      ],
+      "relationships": ["churn_events *-1 customers", "churn_events *-1 subscriptions", "churn_events *-1 products"],
+      "business_description": "Supports gross retention, net retention, product churn, contraction, competitive loss, and save-motion analysis.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "engineering_projects",
+      "description": "Product and platform engineering initiatives spanning roadmap features, reliability, security, and technical debt.",
+      "primary_key": ["engineering_project_id"],
+      "foreign_keys": [
+        {"column":"product_id","references_table":"products","references_column":"product_id","nullable":false},
+        {"column":"owning_department_id","references_table":"departments","references_column":"department_id","nullable":false},
+        {"column":"project_owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"engineering_project_id","data_type":"string","nullable":false,"description":"Engineering initiative identifier."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Primary affected product."},
+        {"name":"owning_department_id","data_type":"string","nullable":false,"description":"Owning engineering or product department."},
+        {"name":"project_owner_employee_id","data_type":"string","nullable":false,"description":"Accountable technical owner."},
+        {"name":"project_name","data_type":"string","nullable":false,"description":"Engineering initiative name."},
+        {"name":"project_type","data_type":"string","nullable":false,"description":"feature, platform, reliability, security, compliance, migration, or technical_debt."},
+        {"name":"priority","data_type":"string","nullable":false,"description":"critical, high, medium, or low."},
+        {"name":"project_status","data_type":"string","nullable":false,"description":"proposed, planned, in_progress, blocked, completed, or cancelled."},
+        {"name":"start_date","data_type":"date","nullable":false,"description":"Actual or planned start date."},
+        {"name":"target_release_date","data_type":"date","nullable":false,"description":"Target production release date."},
+        {"name":"completion_date","data_type":"date","nullable":false,"description":"Completion date or open-date sentinel."},
+        {"name":"estimated_engineer_months","data_type":"decimal","nullable":false,"description":"Estimated delivery effort in engineer-months."},
+        {"name":"completion_status_reason","data_type":"string","nullable":false,"description":"Explains whether completion_date is actual or sentinel."}
+      ],
+      "relationships": ["engineering_projects *-1 products", "engineering_projects *-1 departments", "engineering_projects *-1 employees", "engineering_projects 1-* production_incidents as remediation projects"],
+      "business_description": "Supports roadmap capacity, engineering investment, delivery predictability, reliability work, and technical-debt analysis.",
+      "change_type": "new",
+      "new_table_justification": "Product features describe what exists but do not model the staffed, scheduled engineering work required to build and operate an enterprise product portfolio."
+    },
+    {
+      "table_name": "production_incidents",
+      "description": "Customer-impacting production incidents with product, severity, ownership, resolution, and service impact.",
+      "primary_key": ["incident_id"],
+      "foreign_keys": [
+        {"column":"product_id","references_table":"products","references_column":"product_id","nullable":false},
+        {"column":"incident_commander_employee_id","references_table":"employees","references_column":"employee_id","nullable":false},
+        {"column":"remediation_project_id","references_table":"engineering_projects","references_column":"engineering_project_id","nullable":true}
+      ],
+      "columns": [
+        {"name":"incident_id","data_type":"string","nullable":false,"description":"Production incident identifier."},
+        {"name":"product_id","data_type":"string","nullable":false,"description":"Affected product."},
+        {"name":"incident_commander_employee_id","data_type":"string","nullable":false,"description":"Employee coordinating response."},
+        {"name":"remediation_project_id","data_type":"string","nullable":true,"description":"Engineering project addressing systemic remediation."},
+        {"name":"incident_title","data_type":"string","nullable":false,"description":"Incident summary."},
+        {"name":"severity","data_type":"string","nullable":false,"description":"SEV1, SEV2, SEV3, or SEV4."},
+        {"name":"incident_status","data_type":"string","nullable":false,"description":"investigating, identified, monitoring, resolved, or postmortem_complete."},
+        {"name":"started_date","data_type":"date","nullable":false,"description":"Incident start date."},
+        {"name":"resolved_date","data_type":"date","nullable":false,"description":"Resolution date or open-date sentinel."},
+        {"name":"affected_customer_count","data_type":"integer","nullable":false,"description":"Estimated customers affected."},
+        {"name":"downtime_minutes","data_type":"integer","nullable":false,"description":"Customer-visible downtime minutes; 0 for degradation only."},
+        {"name":"root_cause_category","data_type":"string","nullable":false,"description":"code, infrastructure, dependency, configuration, capacity, security, human_error, or unknown."},
+        {"name":"resolution_status_reason","data_type":"string","nullable":false,"description":"Explains whether resolved_date is actual or sentinel."},
+        {"name":"remediation_status_reason","data_type":"string","nullable":false,"description":"Explains whether a remediation project applies."}
+      ],
+      "relationships": ["production_incidents *-1 products", "production_incidents *-1 employees", "production_incidents *-0..1 engineering_projects"],
+      "business_description": "Supports reliability, availability, customer impact, incident response, root cause, and remediation analysis.",
+      "change_type": "new",
+      "new_table_justification": "Support tickets represent individual customer cases; they cannot model a shared production outage, service impact, incident command, or systemic remediation."
+    },
+    {
+      "table_name": "vendors",
+      "description": "Enterprise vendor master with procurement, risk, privacy, security, and lifecycle attributes.",
+      "primary_key": ["vendor_id"],
+      "foreign_keys": [{"column":"vendor_manager_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}],
+      "columns": [
+        {"name":"vendor_id","data_type":"string","nullable":false,"description":"Vendor identifier."},
+        {"name":"vendor_name","data_type":"string","nullable":false,"description":"Vendor legal or trading name."},
+        {"name":"category","data_type":"string","nullable":false,"description":"cloud, software, contractor, agency, data, office, legal, security, recruiting, or facilities."},
+        {"name":"country","data_type":"string","nullable":false,"description":"Vendor headquarters country."},
+        {"name":"risk_tier","data_type":"string","nullable":false,"description":"low, medium, high, or critical."},
+        {"name":"payment_terms","data_type":"string","nullable":false,"description":"Net 15, Net 30, Net 45, Net 60, or Due on Receipt."},
+        {"name":"vendor_manager_employee_id","data_type":"string","nullable":false,"description":"Internal vendor relationship owner."},
+        {"name":"security_review_status","data_type":"string","nullable":false,"description":"not_required, pending, approved, conditional, or rejected."},
+        {"name":"data_processing_flag","data_type":"boolean","nullable":false,"description":"Whether the vendor processes company or customer data."},
+        {"name":"is_active","data_type":"boolean","nullable":false,"description":"Whether the vendor is active."}
+      ],
+      "relationships": ["vendors *-1 employees", "vendors 1-* vendor_contracts", "vendors 1-* purchase_orders", "vendors 1-* vendor_bills", "vendors 1-* software_licenses"],
+      "business_description": "Supports procurement spend, ownership, third-party risk, privacy exposure, payment terms, and vendor concentration.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "vendor_contracts",
+      "description": "Executed supplier agreements governing term, commitments, renewals, and risk reviews.",
+      "primary_key": ["vendor_contract_id"],
+      "foreign_keys": [
+        {"column":"vendor_id","references_table":"vendors","references_column":"vendor_id","nullable":false},
+        {"column":"legal_entity_id","references_table":"legal_entities","references_column":"legal_entity_id","nullable":false},
+        {"column":"owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"vendor_contract_id","data_type":"string","nullable":false,"description":"Vendor contract identifier."},
+        {"name":"vendor_id","data_type":"string","nullable":false,"description":"Contracted vendor."},
+        {"name":"legal_entity_id","data_type":"string","nullable":false,"description":"Contracting company legal entity."},
+        {"name":"owner_employee_id","data_type":"string","nullable":false,"description":"Internal contract owner."},
+        {"name":"contract_number","data_type":"string","nullable":false,"description":"Human-readable supplier agreement number."},
+        {"name":"contract_status","data_type":"string","nullable":false,"description":"draft, review, active, expired, terminated, or superseded."},
+        {"name":"start_date","data_type":"date","nullable":false,"description":"Contract start date."},
+        {"name":"end_date","data_type":"date","nullable":false,"description":"Contract end date."},
+        {"name":"annual_committed_value","data_type":"decimal","nullable":false,"description":"Annual committed spend in contract currency."},
+        {"name":"total_contract_value","data_type":"decimal","nullable":false,"description":"Total committed spend over the term."},
+        {"name":"currency","data_type":"string","nullable":false,"description":"ISO 4217 contract currency."},
+        {"name":"auto_renew","data_type":"boolean","nullable":false,"description":"Whether the supplier agreement auto-renews."},
+        {"name":"renewal_notice_days","data_type":"integer","nullable":false,"description":"Notice period required to prevent renewal."},
+        {"name":"next_review_date","data_type":"date","nullable":false,"description":"Next commercial or risk review date."}
+      ],
+      "relationships": ["vendor_contracts *-1 vendors", "vendor_contracts *-1 legal_entities", "vendor_contracts *-1 employees", "vendor_contracts 1-* purchase_orders", "vendor_contracts 1-* software_licenses"],
+      "business_description": "Supports committed spend, supplier renewal exposure, legal ownership, review calendars, and vendor concentration.",
+      "change_type": "new",
+      "new_table_justification": "Vendor bills show transactions but cannot represent negotiated supplier terms, committed spend, legal entity, or renewal obligations."
+    },
+    {
+      "table_name": "purchase_orders",
+      "description": "Approved purchase commitments issued before supplier billing.",
+      "primary_key": ["purchase_order_id"],
+      "foreign_keys": [
+        {"column":"vendor_id","references_table":"vendors","references_column":"vendor_id","nullable":false},
+        {"column":"vendor_contract_id","references_table":"vendor_contracts","references_column":"vendor_contract_id","nullable":false},
+        {"column":"department_id","references_table":"departments","references_column":"department_id","nullable":false},
+        {"column":"requester_employee_id","references_table":"employees","references_column":"employee_id","nullable":false},
+        {"column":"approver_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"purchase_order_id","data_type":"string","nullable":false,"description":"Purchase order identifier."},
+        {"name":"vendor_id","data_type":"string","nullable":false,"description":"Supplier receiving the order."},
+        {"name":"vendor_contract_id","data_type":"string","nullable":false,"description":"Governing supplier agreement."},
+        {"name":"department_id","data_type":"string","nullable":false,"description":"Budget-owning department."},
+        {"name":"requester_employee_id","data_type":"string","nullable":false,"description":"Employee requesting the purchase."},
+        {"name":"approver_employee_id","data_type":"string","nullable":false,"description":"Employee approving the commitment."},
+        {"name":"order_date","data_type":"date","nullable":false,"description":"Purchase order issue date."},
+        {"name":"purchase_order_status","data_type":"string","nullable":false,"description":"draft, pending_approval, approved, issued, partially_billed, fully_billed, closed, or cancelled."},
+        {"name":"spend_category","data_type":"string","nullable":false,"description":"cloud, software, contractor, agency, data, office, legal, security, recruiting, or facilities."},
+        {"name":"committed_amount","data_type":"decimal","nullable":false,"description":"Approved purchase commitment."},
+        {"name":"billed_amount","data_type":"decimal","nullable":false,"description":"Cumulative matched vendor bill amount."},
+        {"name":"currency","data_type":"string","nullable":false,"description":"ISO 4217 purchase-order currency."},
+        {"name":"service_start_date","data_type":"date","nullable":false,"description":"Start of purchased service period."},
+        {"name":"service_end_date","data_type":"date","nullable":false,"description":"End of purchased service period."}
+      ],
+      "relationships": ["purchase_orders *-1 vendors", "purchase_orders *-1 vendor_contracts", "purchase_orders *-1 departments", "purchase_orders *-1 employees as requesters", "purchase_orders *-1 employees as approvers", "purchase_orders 1-* vendor_bills"],
+      "business_description": "Supports procure-to-pay controls, pre-approval, committed spend, budget consumption, and three-way matching.",
+      "change_type": "new",
+      "new_table_justification": "Bills occur after a supplier charges the company; enterprise procurement requires an approved commitment and approval chain before that charge."
+    },
+    {
+      "table_name": "vendor_bills",
+      "description": "Supplier invoices matched to vendors, purchase orders, departments, and business owners.",
+      "primary_key": ["vendor_bill_id"],
+      "foreign_keys": [
+        {"column":"vendor_id","references_table":"vendors","references_column":"vendor_id","nullable":false},
+        {"column":"purchase_order_id","references_table":"purchase_orders","references_column":"purchase_order_id","nullable":false},
+        {"column":"department_id","references_table":"departments","references_column":"department_id","nullable":false},
+        {"column":"owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"vendor_bill_id","data_type":"string","nullable":false,"description":"Vendor bill identifier."},
+        {"name":"vendor_id","data_type":"string","nullable":false,"description":"Billing vendor."},
+        {"name":"purchase_order_id","data_type":"string","nullable":false,"description":"Matched purchase order."},
+        {"name":"department_id","data_type":"string","nullable":false,"description":"Budget-owning department."},
+        {"name":"owner_employee_id","data_type":"string","nullable":false,"description":"Business owner who submitted or approved the bill."},
+        {"name":"vendor_invoice_number","data_type":"string","nullable":false,"description":"Synthetic supplier invoice number."},
+        {"name":"bill_date","data_type":"date","nullable":false,"description":"Bill date."},
+        {"name":"due_date","data_type":"date","nullable":false,"description":"Payment due date."},
+        {"name":"amount","data_type":"decimal","nullable":false,"description":"Bill amount in bill currency."},
+        {"name":"currency","data_type":"string","nullable":false,"description":"ISO 4217 bill currency."},
+        {"name":"bill_status","data_type":"string","nullable":false,"description":"draft, submitted, approved, scheduled, paid, rejected, disputed, or overdue."},
+        {"name":"approval_status","data_type":"string","nullable":false,"description":"not_required, pending, approved, or rejected."},
+        {"name":"match_status","data_type":"string","nullable":false,"description":"matched, quantity_exception, price_exception, missing_receipt, or not_applicable."},
+        {"name":"spend_category","data_type":"string","nullable":false,"description":"cloud, software, contractor, agency, data, office, legal, security, recruiting, or facilities."}
+      ],
+      "relationships": ["vendor_bills *-1 vendors", "vendor_bills *-1 purchase_orders", "vendor_bills *-1 departments", "vendor_bills *-1 employees"],
+      "business_description": "Supports accounts payable, PO matching, approvals, payment scheduling, spend analysis, and vendor exposure.",
+      "change_type": "enhanced_from_v1"
+    },
+    {
+      "table_name": "software_licenses",
+      "description": "Internal software and SaaS entitlements with contract, department, owner, utilization, spend, and renewal data.",
+      "primary_key": ["license_id"],
+      "foreign_keys": [
+        {"column":"vendor_id","references_table":"vendors","references_column":"vendor_id","nullable":false},
+        {"column":"vendor_contract_id","references_table":"vendor_contracts","references_column":"vendor_contract_id","nullable":false},
+        {"column":"department_id","references_table":"departments","references_column":"department_id","nullable":false},
+        {"column":"owner_employee_id","references_table":"employees","references_column":"employee_id","nullable":false}
+      ],
+      "columns": [
+        {"name":"license_id","data_type":"string","nullable":false,"description":"Software license identifier."},
+        {"name":"vendor_id","data_type":"string","nullable":false,"description":"Software vendor."},
+        {"name":"vendor_contract_id","data_type":"string","nullable":false,"description":"Governing supplier contract."},
+        {"name":"department_id","data_type":"string","nullable":false,"description":"Primary consuming department."},
+        {"name":"product_name","data_type":"string","nullable":false,"description":"Vendor software product."},
+        {"name":"license_type","data_type":"string","nullable":false,"description":"seat, usage, concurrent, or platform."},
+        {"name":"seats_purchased","data_type":"integer","nullable":false,"description":"Seats purchased."},
+        {"name":"seats_assigned","data_type":"integer","nullable":false,"description":"Seats assigned."},
+        {"name":"monthly_active_users","data_type":"integer","nullable":false,"description":"Users active in the latest month."},
+        {"name":"monthly_cost","data_type":"decimal","nullable":false,"description":"Normalized monthly license cost in USD."},
+        {"name":"renewal_date","data_type":"date","nullable":false,"description":"Next renewal date."},
+        {"name":"license_status","data_type":"string","nullable":false,"description":"active, pending_renewal, rationalization_review, or cancelled."},
+        {"name":"owner_employee_id","data_type":"string","nullable":false,"description":"Internal application owner."},
+        {"name":"single_sign_on_enabled","data_type":"boolean","nullable":false,"description":"Whether enterprise SSO is enabled."}
+      ],
+      "relationships": ["software_licenses *-1 vendors", "software_licenses *-1 vendor_contracts", "software_licenses *-1 departments", "software_licenses *-1 employees"],
+      "business_description": "Supports software inventory, utilization, unused seats, access controls, renewals, spend, and rationalization.",
+      "change_type": "enhanced_from_v1"
+    }
+  ],
+  "business_rules": [
+    "Every foreign key value must resolve to the declared parent key; self-referencing hierarchies must be acyclic except for documented root handling.",
+    "A subscription product_id must equal its subscription plan product_id, and its customer_id must equal its governing contract customer_id.",
+    "A contract end_date must be on or after start_date; term_months, total_contract_value, and renewal settings must agree with the executed agreement.",
+    "For active recurring subscriptions, arr equals mrr multiplied by 12; non-revenue states carry mrr and arr of 0.",
+    "Invoice amount equals subtotal_amount plus tax_amount, balance_due is between 0 and amount, and invoice lines reconcile to the subtotal subject to credits.",
+    "Payment customer_id must equal the related invoice customer_id; settled payments reduce invoice balance, while failed payments do not.",
+    "Opportunity expected_mrr, expected_arr, and total_contract_value must reconcile to active opportunity-product lines within documented rounding tolerances.",
+    "Closed-won opportunities may create contracts; executed active contracts must originate from a closed-won or renewal opportunity.",
+    "Usage product_id must equal the product on both the referenced subscription and feature; active_users cannot exceed seats_purchased_snapshot for seat-based plans.",
+    "Churn mrr_delta and arr_delta are non-positive and belong to the product and customer on the referenced subscription.",
+    "Ticket first-response and close dates cannot precede creation; SLA breach status derives from contractual targets and elapsed time.",
+    "Department and territory parent references must not create cycles; assigned owners must be active or explicitly retained for historical ownership.",
+    "Purchase-order billed_amount cannot exceed committed_amount without an approved exception; vendor bills must match the PO vendor and department.",
+    "Software seats_assigned and monthly_active_users cannot exceed seats_purchased.",
+    "Open or conditional values use documented sentinels and status-reason fields; generated files contain no empty cells."
+  ],
+  "updated_entity_relationships": [
+    "legal_entities -> office_locations -> employees -> departments",
+    "sales_territories -> customers -> customer_contacts",
+    "products -> subscription_plans -> subscriptions",
+    "customers -> sales_opportunities -> opportunity_products -> products",
+    "sales_opportunities -> contracts -> subscriptions -> invoices -> invoice_line_items -> payments",
+    "customers -> implementation_projects and customer_success_engagements",
+    "customers/subscriptions/products -> support_tickets, usage_events, and churn_events",
+    "products -> product_features -> usage_events",
+    "products -> engineering_projects -> production_incidents",
+    "vendors -> vendor_contracts -> purchase_orders -> vendor_bills",
+    "vendors/vendor_contracts -> software_licenses",
+    "departments -> headcount_requisitions -> employees"
+  ]
+}
