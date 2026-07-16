@@ -1,0 +1,71 @@
+engineering_project_id,product_id,owning_department_id,project_owner_employee_id,project_name,project_type,priority,project_status,start_date,target_release_date,completion_date,estimated_engineer_months,completion_status_reason
+ENG000001,PROD001,DEP014,EMP000013,CloudPilot Control Regional Expansion 0001,feature,high,planned,2026-01-13,2026-10-29,2099-12-31,69.59,open_date_sentinel_not_completed
+ENG000002,PROD002,DEP015,EMP000014,CloudPilot FinOps Automation 0002,feature,low,completed,2024-05-09,2024-08-26,2024-10-08,62.74,completed_actual_date
+ENG000003,PROD004,DEP012,EMP000015,CloudPilot Security Regional Expansion 0003,reliability,medium,blocked,2026-04-09,2026-10-08,2099-12-31,52.69,open_date_sentinel_not_completed
+ENG000004,PROD005,DEP012,EMP000016,CloudPilot DataOps Security Hardening 0004,security,medium,proposed,2026-06-18,2027-03-06,2099-12-31,64.36,open_date_sentinel_not_completed
+ENG000005,PROD004,DEP014,EMP000017,CloudPilot Security Automation 0005,reliability,medium,proposed,2023-01-26,2024-01-20,2099-12-31,24.3,open_date_sentinel_not_completed
+ENG000006,PROD002,DEP015,EMP000018,CloudPilot FinOps Reliability 0006,platform,high,in_progress,2023-11-05,2024-04-30,2099-12-31,48.12,open_date_sentinel_not_completed
+ENG000007,PROD006,DEP015,EMP000019,CloudPilot AI Studio Scalability 0007,compliance,medium,in_progress,2025-03-16,2025-06-25,2099-12-31,56.61,open_date_sentinel_not_completed
+ENG000008,PROD001,DEP015,EMP000020,CloudPilot Control Scalability 0008,migration,medium,completed,2025-03-12,2025-11-24,2025-11-19,33.51,completed_actual_date
+ENG000009,PROD004,DEP015,EMP000021,CloudPilot Security Automation 0009,technical_debt,high,in_progress,2025-04-14,2025-09-20,2099-12-31,34.66,open_date_sentinel_not_completed
+ENG000010,PROD004,DEP015,EMP000022,CloudPilot Security Data Migration 0010,feature,medium,in_progress,2025-06-29,2025-09-24,2099-12-31,9.94,open_date_sentinel_not_completed
+ENG000011,PROD002,DEP014,EMP000023,CloudPilot FinOps Scalability 0011,feature,low,planned,2023-08-03,2024-03-14,2099-12-31,90.89,open_date_sentinel_not_completed
+ENG000012,PROD003,DEP015,EMP000024,CloudPilot Observability Data Migration 0012,technical_debt,medium,proposed,2023-05-11,2023-10-16,2099-12-31,52.8,open_date_sentinel_not_completed
+ENG000013,PROD004,DEP014,EMP000025,CloudPilot Security Security Hardening 0013,feature,high,blocked,2024-06-15,2025-04-14,2099-12-31,69.87,open_date_sentinel_not_completed
+ENG000014,PROD006,DEP015,EMP000026,CloudPilot AI Studio Regional Expansion 0014,compliance,medium,planned,2023-08-02,2023-10-12,2099-12-31,46.61,open_date_sentinel_not_completed
+ENG000015,PROD004,DEP014,EMP000027,CloudPilot Security Regional Expansion 0015,platform,medium,completed,2024-10-01,2025-02-17,2025-03-23,56.35,completed_actual_date
+ENG000016,PROD004,DEP012,EMP000028,CloudPilot Security Security Hardening 0016,feature,low,completed,2024-12-09,2025-07-17,2025-07-20,94.91,completed_actual_date
+ENG000017,PROD006,DEP015,EMP000029,CloudPilot AI Studio Enterprise Controls 0017,feature,medium,completed,2023-11-05,2024-01-29,2024-03-04,5.5,completed_actual_date
+ENG000018,PROD006,DEP015,EMP000030,CloudPilot AI Studio Data Migration 0018,security,high,completed,2023-11-13,2024-04-12,2024-03-20,62.25,completed_actual_date
+ENG000019,PROD005,DEP015,EMP000031,CloudPilot DataOps Automation 0019,platform,low,completed,2026-08-02,2026-09-28,2026-06-30,45.73,completed_actual_date
+ENG000020,PROD001,DEP015,EMP000032,CloudPilot Control Automation 0020,reliability,medium,in_progress,2024-04-17,2024-10-10,2099-12-31,89.0,open_date_sentinel_not_completed
+ENG000021,PROD005,DEP012,EMP000033,CloudPilot DataOps Regional Expansion 0021,migration,low,completed,2023-01-09,2023-12-29,2024-01-13,91.0,completed_actual_date
+ENG000022,PROD005,DEP013,EMP000034,CloudPilot DataOps Reliability 0022,compliance,low,completed,2024-03-03,2024-08-27,2024-08-10,69.97,completed_actual_date
+ENG000023,PROD002,DEP015,EMP000035,CloudPilot FinOps Regional Expansion 0023,feature,low,planned,2025-06-27,2026-06-18,2099-12-31,27.91,open_date_sentinel_not_completed
+ENG000024,PROD002,DEP012,EMP000036,CloudPilot FinOps Security Hardening 0024,security,medium,completed,2026-01-02,2026-02-19,2026-03-14,62.73,completed_actual_date
+ENG000025,PROD002,DEP012,EMP000037,CloudPilot FinOps Scalability 0025,reliability,critical,in_progress,2024-01-04,2024-03-21,2099-12-31,31.9,open_date_sentinel_not_completed
+ENG000026,PROD003,DEP012,EMP000038,CloudPilot Observability Automation 0026,platform,medium,completed,2025-03-16,2026-01-21,2025-12-30,14.27,completed_actual_date
+ENG000027,PROD006,DEP014,EMP000039,CloudPilot AI Studio Scalability 0027,reliability,low,planned,2025-08-30,2026-03-16,2099-12-31,45.72,open_date_sentinel_not_completed
+ENG000028,PROD002,DEP012,EMP000040,CloudPilot FinOps Regional Expansion 0028,platform,medium,blocked,2026-02-04,2026-06-28,2099-12-31,32.19,open_date_sentinel_not_completed
+ENG000029,PROD001,DEP013,EMP000041,CloudPilot Control Automation 0029,feature,medium,in_progress,2026-01-09,2026-07-22,2099-12-31,81.35,open_date_sentinel_not_completed
+ENG000030,PROD003,DEP012,EMP000042,CloudPilot Observability Regional Expansion 0030,technical_debt,high,completed,2026-01-20,2026-06-06,2026-05-31,53.24,completed_actual_date
+ENG000031,PROD001,DEP012,EMP000043,CloudPilot Control Reliability 0031,feature,high,completed,2023-01-12,2023-10-02,2023-10-01,22.16,completed_actual_date
+ENG000032,PROD001,DEP012,EMP000044,CloudPilot Control Security Hardening 0032,platform,low,proposed,2026-09-12,2027-02-19,2099-12-31,33.79,open_date_sentinel_not_completed
+ENG000033,PROD004,DEP014,EMP000045,CloudPilot Security Security Hardening 0033,platform,high,completed,2025-01-10,2025-07-29,2025-07-07,71.68,completed_actual_date
+ENG000034,PROD005,DEP012,EMP000046,CloudPilot DataOps Security Hardening 0034,feature,medium,in_progress,2025-05-31,2025-10-23,2099-12-31,50.79,open_date_sentinel_not_completed
+ENG000035,PROD006,DEP015,EMP000047,CloudPilot AI Studio Regional Expansion 0035,migration,high,in_progress,2026-09-07,2026-12-18,2099-12-31,39.82,open_date_sentinel_not_completed
+ENG000036,PROD003,DEP012,EMP000048,CloudPilot Observability Regional Expansion 0036,feature,high,completed,2023-06-10,2023-09-16,2023-09-10,61.14,completed_actual_date
+ENG000037,PROD004,DEP014,EMP000049,CloudPilot Security Scalability 0037,platform,medium,in_progress,2024-02-14,2025-01-21,2099-12-31,62.7,open_date_sentinel_not_completed
+ENG000038,PROD002,DEP014,EMP000050,CloudPilot FinOps Data Migration 0038,technical_debt,medium,planned,2026-08-18,2027-04-29,2099-12-31,77.04,open_date_sentinel_not_completed
+ENG000039,PROD003,DEP013,EMP000051,CloudPilot Observability Scalability 0039,feature,medium,planned,2023-06-20,2023-10-22,2099-12-31,16.06,open_date_sentinel_not_completed
+ENG000040,PROD004,DEP013,EMP000052,CloudPilot Security Automation 0040,reliability,medium,completed,2025-11-11,2025-12-28,2025-12-09,58.59,completed_actual_date
+ENG000041,PROD006,DEP014,EMP000053,CloudPilot AI Studio Regional Expansion 0041,security,medium,completed,2026-02-19,2026-08-16,2026-06-30,2.75,completed_actual_date
+ENG000042,PROD001,DEP015,EMP000054,CloudPilot Control Scalability 0042,reliability,low,planned,2023-06-30,2023-10-30,2099-12-31,2.58,open_date_sentinel_not_completed
+ENG000043,PROD003,DEP015,EMP000055,CloudPilot Observability Automation 0043,feature,low,in_progress,2023-01-02,2023-07-25,2099-12-31,61.09,open_date_sentinel_not_completed
+ENG000044,PROD005,DEP012,EMP000056,CloudPilot DataOps Security Hardening 0044,platform,high,blocked,2026-09-03,2027-08-19,2099-12-31,73.98,open_date_sentinel_not_completed
+ENG000045,PROD006,DEP015,EMP000057,CloudPilot AI Studio Security Hardening 0045,feature,high,completed,2023-12-17,2024-07-28,2024-08-30,74.76,completed_actual_date
+ENG000046,PROD001,DEP015,EMP000058,CloudPilot Control Reliability 0046,feature,medium,planned,2023-06-07,2023-11-22,2099-12-31,27.36,open_date_sentinel_not_completed
+ENG000047,PROD005,DEP014,EMP000059,CloudPilot DataOps Automation 0047,feature,medium,completed,2025-03-02,2025-12-17,2025-11-27,58.16,completed_actual_date
+ENG000048,PROD002,DEP012,EMP000060,CloudPilot FinOps Scalability 0048,platform,high,completed,2024-02-19,2024-04-17,2024-03-30,35.15,completed_actual_date
+ENG000049,PROD001,DEP014,EMP000061,CloudPilot Control Scalability 0049,technical_debt,medium,in_progress,2023-11-27,2024-09-01,2099-12-31,32.85,open_date_sentinel_not_completed
+ENG000050,PROD006,DEP014,EMP000062,CloudPilot AI Studio Reliability 0050,feature,medium,in_progress,2024-01-08,2024-10-31,2099-12-31,80.56,open_date_sentinel_not_completed
+ENG000051,PROD005,DEP012,EMP000063,CloudPilot DataOps Automation 0051,security,medium,in_progress,2025-05-09,2025-12-31,2099-12-31,32.66,open_date_sentinel_not_completed
+ENG000052,PROD006,DEP012,EMP000064,CloudPilot AI Studio Regional Expansion 0052,technical_debt,high,in_progress,2026-08-08,2026-10-05,2099-12-31,21.55,open_date_sentinel_not_completed
+ENG000053,PROD001,DEP013,EMP000065,CloudPilot Control Enterprise Controls 0053,compliance,high,completed,2026-02-16,2026-12-26,2026-06-30,56.48,completed_actual_date
+ENG000054,PROD004,DEP013,EMP000066,CloudPilot Security Reliability 0054,migration,medium,completed,2026-09-24,2027-02-05,2026-06-30,33.89,completed_actual_date
+ENG000055,PROD002,DEP012,EMP000067,CloudPilot FinOps Automation 0055,reliability,high,cancelled,2025-11-18,2026-05-16,2099-12-31,3.26,open_date_sentinel_not_completed
+ENG000056,PROD001,DEP012,EMP000068,CloudPilot Control Automation 0056,security,medium,completed,2026-03-30,2026-12-04,2026-06-30,79.46,completed_actual_date
+ENG000057,PROD005,DEP015,EMP000069,CloudPilot DataOps Reliability 0057,feature,high,in_progress,2024-03-18,2024-07-28,2099-12-31,49.19,open_date_sentinel_not_completed
+ENG000058,PROD006,DEP015,EMP000070,CloudPilot AI Studio Data Migration 0058,security,medium,blocked,2026-08-07,2027-07-05,2099-12-31,19.11,open_date_sentinel_not_completed
+ENG000059,PROD005,DEP014,EMP000071,CloudPilot DataOps Regional Expansion 0059,technical_debt,medium,cancelled,2024-11-03,2025-09-18,2099-12-31,8.61,open_date_sentinel_not_completed
+ENG000060,PROD003,DEP012,EMP000072,CloudPilot Observability Enterprise Controls 0060,feature,medium,in_progress,2023-01-06,2023-11-03,2099-12-31,28.23,open_date_sentinel_not_completed
+ENG000061,PROD004,DEP015,EMP000073,CloudPilot Security Enterprise Controls 0061,feature,medium,in_progress,2025-01-23,2025-11-18,2099-12-31,49.36,open_date_sentinel_not_completed
+ENG000062,PROD001,DEP015,EMP000074,CloudPilot Control Regional Expansion 0062,technical_debt,high,in_progress,2025-11-25,2026-02-19,2099-12-31,15.68,open_date_sentinel_not_completed
+ENG000063,PROD005,DEP015,EMP000075,CloudPilot DataOps Reliability 0063,feature,medium,completed,2024-11-20,2025-03-14,2025-03-20,66.9,completed_actual_date
+ENG000064,PROD002,DEP012,EMP000076,CloudPilot FinOps Reliability 0064,feature,high,blocked,2024-05-31,2025-04-24,2099-12-31,64.39,open_date_sentinel_not_completed
+ENG000065,PROD005,DEP012,EMP000077,CloudPilot DataOps Enterprise Controls 0065,security,high,in_progress,2023-01-08,2023-11-13,2099-12-31,9.51,open_date_sentinel_not_completed
+ENG000066,PROD001,DEP013,EMP000078,CloudPilot Control Data Migration 0066,technical_debt,medium,in_progress,2025-11-22,2026-04-12,2099-12-31,30.88,open_date_sentinel_not_completed
+ENG000067,PROD003,DEP012,EMP000079,CloudPilot Observability Reliability 0067,feature,medium,completed,2025-08-03,2026-07-09,2026-06-30,79.27,completed_actual_date
+ENG000068,PROD005,DEP014,EMP000080,CloudPilot DataOps Regional Expansion 0068,security,medium,proposed,2024-08-28,2025-05-21,2099-12-31,46.87,open_date_sentinel_not_completed
+ENG000069,PROD001,DEP012,EMP000081,CloudPilot Control Security Hardening 0069,reliability,high,planned,2026-07-23,2027-04-11,2099-12-31,63.59,open_date_sentinel_not_completed
+ENG000070,PROD005,DEP014,EMP000082,CloudPilot DataOps Security Hardening 0070,reliability,low,completed,2023-02-17,2023-04-28,2023-05-20,88.46,completed_actual_date

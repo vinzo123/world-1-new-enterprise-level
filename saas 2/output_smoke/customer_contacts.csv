@@ -1,0 +1,521 @@
+contact_id,customer_id,full_name,job_title,email,contact_role,influence_level,is_primary_contact,contact_status,consent_status
+CONT000001,CUST000001,Contact 000001,Chief Financial Officer,contact000001@novaenergy0001.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000002,CUST000002,Contact 000002,Director of Cloud Operations,contact000002@helixcapital0002.example,champion,high,True,active,legitimate_interest
+CONT000003,CUST000003,Contact 000003,Principal Architect,contact000003@compassworks0003.example,technical_buyer,high,True,active,legitimate_interest
+CONT000004,CUST000004,Contact 000004,Strategic Sourcing Manager,contact000004@cedarpharma0004.example,procurement,high,True,active,opted_in
+CONT000005,CUST000005,Contact 000005,Corporate Counsel,contact000005@novaservices0005.example,legal,high,True,active,not_applicable
+CONT000006,CUST000006,Contact 000006,Platform Administrator,contact000006@crescenttechnologi.example,admin,medium,True,inactive,legitimate_interest
+CONT000007,CUST000007,Contact 000007,Chief Technology Officer,contact000007@quantumlabs0007.example,executive_sponsor,decision_maker,True,inactive,opted_in
+CONT000008,CUST000008,Contact 000008,Cloud Operations Analyst,contact000008@apexservices0008.example,end_user,medium,True,active,opted_in
+CONT000009,CUST000009,Contact 000009,Chief Financial Officer,contact000009@zenithlogistics000.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000010,CUST000010,Contact 000010,Director of Cloud Operations,contact000010@summitenergy0010.example,champion,high,True,active,legitimate_interest
+CONT000011,CUST000011,Contact 000011,Principal Architect,contact000011@keystoneenergy0011.example,technical_buyer,high,True,active,opted_in
+CONT000012,CUST000012,Contact 000012,Strategic Sourcing Manager,contact000012@granitelabs0012.example,procurement,high,True,active,legitimate_interest
+CONT000013,CUST000013,Contact 000013,Corporate Counsel,contact000013@compassbank0013.example,legal,high,True,active,opted_in
+CONT000014,CUST000014,Contact 000014,Platform Administrator,contact000014@helixholdings0014.example,admin,medium,True,active,opted_in
+CONT000015,CUST000015,Contact 000015,Chief Technology Officer,contact000015@tridenttelecom0015.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000016,CUST000016,Contact 000016,Cloud Operations Analyst,contact000016@horizonbank0016.example,end_user,medium,True,active,legitimate_interest
+CONT000017,CUST000017,Contact 000017,Chief Financial Officer,contact000017@cirrusanalytics001.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000018,CUST000018,Contact 000018,Director of Cloud Operations,contact000018@redwoodanalytics00.example,champion,high,True,active,legitimate_interest
+CONT000019,CUST000019,Contact 000019,Principal Architect,contact000019@terrafoods0019.example,technical_buyer,high,True,active,opted_in
+CONT000020,CUST000020,Contact 000020,Strategic Sourcing Manager,contact000020@keystoneworks0020.example,procurement,high,True,active,legitimate_interest
+CONT000021,CUST000021,Contact 000021,Corporate Counsel,contact000021@westbridgerobotics.example,legal,high,True,active,not_applicable
+CONT000022,CUST000022,Contact 000022,Platform Administrator,contact000022@helixrobotics0022.example,admin,medium,True,inactive,opted_in
+CONT000023,CUST000023,Contact 000023,Chief Technology Officer,contact000023@northstarworks0023.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000024,CUST000024,Contact 000024,Cloud Operations Analyst,contact000024@deltaenergy0024.example,end_user,medium,True,active,opted_in
+CONT000025,CUST000025,Contact 000025,Chief Financial Officer,contact000025@tridentlogistics00.example,economic_buyer,decision_maker,True,active,legitimate_interest
+CONT000026,CUST000026,Contact 000026,Director of Cloud Operations,contact000026@lighthousebank0026.example,champion,high,True,active,opted_in
+CONT000027,CUST000027,Contact 000027,Principal Architect,contact000027@pinnaclelabs0027.example,technical_buyer,high,True,active,opted_in
+CONT000028,CUST000028,Contact 000028,Strategic Sourcing Manager,contact000028@redwoodsystems0028.example,procurement,high,True,active,legitimate_interest
+CONT000029,CUST000029,Contact 000029,Corporate Counsel,contact000029@deltanetworks0029.example,legal,high,True,active,legitimate_interest
+CONT000030,CUST000030,Contact 000030,Platform Administrator,contact000030@quantumnetworks003.example,admin,medium,True,inactive,legitimate_interest
+CONT000031,CUST000031,Contact 000031,Chief Technology Officer,contact000031@quantumanalytics00.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000032,CUST000032,Contact 000032,Cloud Operations Analyst,contact000032@evergreenlogistics.example,end_user,medium,True,active,opted_out
+CONT000033,CUST000033,Contact 000033,Chief Financial Officer,contact000033@orionfoods0033.example,economic_buyer,decision_maker,True,active,legitimate_interest
+CONT000034,CUST000034,Contact 000034,Director of Cloud Operations,contact000034@cedartelecom0034.example,champion,high,True,active,legitimate_interest
+CONT000035,CUST000035,Contact 000035,Principal Architect,contact000035@westbridgenetworks.example,technical_buyer,high,True,active,legitimate_interest
+CONT000036,CUST000036,Contact 000036,Strategic Sourcing Manager,contact000036@nexusholdings0036.example,procurement,high,True,active,opted_in
+CONT000037,CUST000037,Contact 000037,Corporate Counsel,contact000037@zenithcapital0037.example,legal,high,True,active,legitimate_interest
+CONT000038,CUST000038,Contact 000038,Platform Administrator,contact000038@redwoodindustries0.example,admin,medium,True,active,legitimate_interest
+CONT000039,CUST000039,Contact 000039,Chief Technology Officer,contact000039@apexenergy0039.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000040,CUST000040,Contact 000040,Cloud Operations Analyst,contact000040@cedarpharma0040.example,end_user,medium,True,left_company,opted_in
+CONT000041,CUST000041,Contact 000041,Chief Financial Officer,contact000041@bluepeakholdings00.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000042,CUST000042,Contact 000042,Director of Cloud Operations,contact000042@cirrusmedia0042.example,champion,high,True,left_company,legitimate_interest
+CONT000043,CUST000043,Contact 000043,Principal Architect,contact000043@riverviewrobotics0.example,technical_buyer,high,True,active,opted_in
+CONT000044,CUST000044,Contact 000044,Strategic Sourcing Manager,contact000044@bluepeaknetworks00.example,procurement,high,True,active,opted_in
+CONT000045,CUST000045,Contact 000045,Corporate Counsel,contact000045@riverviewbank0045.example,legal,high,True,active,legitimate_interest
+CONT000046,CUST000046,Contact 000046,Platform Administrator,contact000046@deltarobotics0046.example,admin,medium,True,active,opted_in
+CONT000047,CUST000047,Contact 000047,Chief Technology Officer,contact000047@oakridgebank0047.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000048,CUST000048,Contact 000048,Cloud Operations Analyst,contact000048@terrasystems0048.example,end_user,medium,True,left_company,legitimate_interest
+CONT000049,CUST000049,Contact 000049,Chief Financial Officer,contact000049@evergreennetworks0.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000050,CUST000050,Contact 000050,Director of Cloud Operations,contact000050@keystoneanalytics0.example,champion,high,True,active,legitimate_interest
+CONT000051,CUST000051,Contact 000051,Principal Architect,contact000051@beaconcapital0051.example,technical_buyer,high,True,active,legitimate_interest
+CONT000052,CUST000052,Contact 000052,Strategic Sourcing Manager,contact000052@frontierrobotics00.example,procurement,high,True,active,opted_in
+CONT000053,CUST000053,Contact 000053,Corporate Counsel,contact000053@nexusholdings0053.example,legal,high,True,left_company,legitimate_interest
+CONT000054,CUST000054,Contact 000054,Platform Administrator,contact000054@riverviewfoods0054.example,admin,medium,True,active,opted_in
+CONT000055,CUST000055,Contact 000055,Chief Technology Officer,contact000055@deltafoods0055.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000056,CUST000056,Contact 000056,Cloud Operations Analyst,contact000056@granitehealth0056.example,end_user,medium,True,inactive,opted_in
+CONT000057,CUST000057,Contact 000057,Chief Financial Officer,contact000057@redwoodenergy0057.example,economic_buyer,decision_maker,True,inactive,legitimate_interest
+CONT000058,CUST000058,Contact 000058,Director of Cloud Operations,contact000058@bluepeakpharma0058.example,champion,high,True,active,opted_in
+CONT000059,CUST000059,Contact 000059,Principal Architect,contact000059@apexpharma0059.example,technical_buyer,high,True,active,opted_in
+CONT000060,CUST000060,Contact 000060,Strategic Sourcing Manager,contact000060@evergreenrobotics0.example,procurement,high,True,active,legitimate_interest
+CONT000061,CUST000061,Contact 000061,Corporate Counsel,contact000061@northstarrobotics0.example,legal,high,True,active,legitimate_interest
+CONT000062,CUST000062,Contact 000062,Platform Administrator,contact000062@frontierservices00.example,admin,medium,True,active,legitimate_interest
+CONT000063,CUST000063,Contact 000063,Chief Technology Officer,contact000063@horizonlabs0063.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000064,CUST000064,Contact 000064,Cloud Operations Analyst,contact000064@quantumanalytics00.example,end_user,medium,True,active,opted_in
+CONT000065,CUST000065,Contact 000065,Chief Financial Officer,contact000065@deltaanalytics0065.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000066,CUST000066,Contact 000066,Director of Cloud Operations,contact000066@cedarnetworks0066.example,champion,high,True,active,opted_in
+CONT000067,CUST000067,Contact 000067,Principal Architect,contact000067@cedarsystems0067.example,technical_buyer,high,True,active,not_applicable
+CONT000068,CUST000068,Contact 000068,Strategic Sourcing Manager,contact000068@compassretail0068.example,procurement,high,True,active,opted_in
+CONT000069,CUST000069,Contact 000069,Corporate Counsel,contact000069@apexnetworks0069.example,legal,high,True,active,legitimate_interest
+CONT000070,CUST000070,Contact 000070,Platform Administrator,contact000070@nexustelecom0070.example,admin,medium,True,active,opted_out
+CONT000071,CUST000071,Contact 000071,Chief Technology Officer,contact000071@cirrusservices0071.example,executive_sponsor,decision_maker,True,left_company,opted_out
+CONT000072,CUST000072,Contact 000072,Cloud Operations Analyst,contact000072@summitlogistics007.example,end_user,medium,True,active,opted_in
+CONT000073,CUST000073,Contact 000073,Chief Financial Officer,contact000073@riverviewcapital00.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000074,CUST000074,Contact 000074,Director of Cloud Operations,contact000074@cobaltsystems0074.example,champion,high,True,inactive,legitimate_interest
+CONT000075,CUST000075,Contact 000075,Principal Architect,contact000075@cirrusrobotics0075.example,technical_buyer,high,True,active,not_applicable
+CONT000076,CUST000076,Contact 000076,Strategic Sourcing Manager,contact000076@lighthousesystems0.example,procurement,high,True,active,opted_in
+CONT000077,CUST000077,Contact 000077,Corporate Counsel,contact000077@compassholdings007.example,legal,high,True,active,opted_out
+CONT000078,CUST000078,Contact 000078,Platform Administrator,contact000078@helixretail0078.example,admin,medium,True,active,opted_in
+CONT000079,CUST000079,Contact 000079,Chief Technology Officer,contact000079@westbridgerobotics.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000080,CUST000080,Contact 000080,Cloud Operations Analyst,contact000080@silverlineanalytic.example,end_user,medium,True,active,opted_in
+CONT000081,CUST000081,Contact 000081,Chief Financial Officer,contact000081@meridianmedia0081.example,economic_buyer,decision_maker,True,active,legitimate_interest
+CONT000082,CUST000082,Contact 000082,Director of Cloud Operations,contact000082@silverlineanalytic.example,champion,high,True,active,legitimate_interest
+CONT000083,CUST000083,Contact 000083,Principal Architect,contact000083@novaservices0083.example,technical_buyer,high,True,active,opted_in
+CONT000084,CUST000084,Contact 000084,Strategic Sourcing Manager,contact000084@beaconpharma0084.example,procurement,high,True,active,opted_in
+CONT000085,CUST000085,Contact 000085,Corporate Counsel,contact000085@atlassystems0085.example,legal,high,True,active,not_applicable
+CONT000086,CUST000086,Contact 000086,Platform Administrator,contact000086@quantumsystems0086.example,admin,medium,True,active,legitimate_interest
+CONT000087,CUST000087,Contact 000087,Chief Technology Officer,contact000087@terraservices0087.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000088,CUST000088,Contact 000088,Cloud Operations Analyst,contact000088@silverlinecapital0.example,end_user,medium,True,active,opted_out
+CONT000089,CUST000089,Contact 000089,Chief Financial Officer,contact000089@zenithrobotics0089.example,economic_buyer,decision_maker,True,active,opted_out
+CONT000090,CUST000090,Contact 000090,Director of Cloud Operations,contact000090@lighthousehealth00.example,champion,high,True,active,opted_in
+CONT000091,CUST000091,Contact 000091,Principal Architect,contact000091@silverlinerobotics.example,technical_buyer,high,True,active,opted_out
+CONT000092,CUST000092,Contact 000092,Strategic Sourcing Manager,contact000092@northstarfoods0092.example,procurement,high,True,active,opted_in
+CONT000093,CUST000093,Contact 000093,Corporate Counsel,contact000093@harborservices0093.example,legal,high,True,active,opted_in
+CONT000094,CUST000094,Contact 000094,Platform Administrator,contact000094@zenithenergy0094.example,admin,medium,True,active,legitimate_interest
+CONT000095,CUST000095,Contact 000095,Chief Technology Officer,contact000095@evergreenenergy009.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000096,CUST000096,Contact 000096,Cloud Operations Analyst,contact000096@pinnaclecapital009.example,end_user,medium,True,active,opted_in
+CONT000097,CUST000097,Contact 000097,Chief Financial Officer,contact000097@tridentfoods0097.example,economic_buyer,decision_maker,True,inactive,legitimate_interest
+CONT000098,CUST000098,Contact 000098,Director of Cloud Operations,contact000098@quantumretail0098.example,champion,high,True,active,legitimate_interest
+CONT000099,CUST000099,Contact 000099,Principal Architect,contact000099@zenithfoods0099.example,technical_buyer,high,True,active,opted_in
+CONT000100,CUST000100,Contact 000100,Strategic Sourcing Manager,contact000100@novafoods0100.example,procurement,high,True,active,legitimate_interest
+CONT000101,CUST000101,Contact 000101,Corporate Counsel,contact000101@tridentbank0101.example,legal,high,True,active,not_applicable
+CONT000102,CUST000102,Contact 000102,Platform Administrator,contact000102@silverlinerobotics.example,admin,medium,True,active,opted_out
+CONT000103,CUST000103,Contact 000103,Chief Technology Officer,contact000103@crescentretail0103.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000104,CUST000104,Contact 000104,Cloud Operations Analyst,contact000104@keystonefoods0104.example,end_user,medium,True,active,opted_in
+CONT000105,CUST000105,Contact 000105,Chief Financial Officer,contact000105@auroraenergy0105.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000106,CUST000106,Contact 000106,Director of Cloud Operations,contact000106@harborbank0106.example,champion,high,True,active,opted_in
+CONT000107,CUST000107,Contact 000107,Principal Architect,contact000107@nexustechnologies0.example,technical_buyer,high,True,active,legitimate_interest
+CONT000108,CUST000108,Contact 000108,Strategic Sourcing Manager,contact000108@vertexsystems0108.example,procurement,high,True,active,legitimate_interest
+CONT000109,CUST000109,Contact 000109,Corporate Counsel,contact000109@westbridgeretail01.example,legal,high,True,active,opted_in
+CONT000110,CUST000110,Contact 000110,Platform Administrator,contact000110@harborfoods0110.example,admin,medium,True,active,opted_in
+CONT000111,CUST000111,Contact 000111,Chief Technology Officer,contact000111@nexusanalytics0111.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000112,CUST000112,Contact 000112,Cloud Operations Analyst,contact000112@helixanalytics0112.example,end_user,medium,True,active,opted_out
+CONT000113,CUST000113,Contact 000113,Chief Financial Officer,contact000113@meridiananalytics0.example,economic_buyer,decision_maker,True,inactive,legitimate_interest
+CONT000114,CUST000114,Contact 000114,Director of Cloud Operations,contact000114@quantumcapital0114.example,champion,high,True,active,opted_in
+CONT000115,CUST000115,Contact 000115,Principal Architect,contact000115@evergreenworks0115.example,technical_buyer,high,True,active,legitimate_interest
+CONT000116,CUST000116,Contact 000116,Strategic Sourcing Manager,contact000116@redwoodretail0116.example,procurement,high,True,active,opted_in
+CONT000117,CUST000117,Contact 000117,Corporate Counsel,contact000117@atlasenergy0117.example,legal,high,True,active,opted_in
+CONT000118,CUST000118,Contact 000118,Platform Administrator,contact000118@atlaspharma0118.example,admin,medium,True,active,legitimate_interest
+CONT000119,CUST000119,Contact 000119,Chief Technology Officer,contact000119@orionworks0119.example,executive_sponsor,decision_maker,True,active,not_applicable
+CONT000120,CUST000120,Contact 000120,Cloud Operations Analyst,contact000120@redwoodtelecom0120.example,end_user,medium,True,active,legitimate_interest
+CONT000121,CUST000121,Contact 000121,Chief Financial Officer,contact000121@keystonecapital012.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000122,CUST000122,Contact 000122,Director of Cloud Operations,contact000122@cedaranalytics0122.example,champion,high,True,active,legitimate_interest
+CONT000123,CUST000123,Contact 000123,Principal Architect,contact000123@granitenetworks012.example,technical_buyer,high,True,active,legitimate_interest
+CONT000124,CUST000124,Contact 000124,Strategic Sourcing Manager,contact000124@oakridgerobotics01.example,procurement,high,True,active,legitimate_interest
+CONT000125,CUST000125,Contact 000125,Corporate Counsel,contact000125@tridentanalytics01.example,legal,high,True,active,opted_out
+CONT000126,CUST000126,Contact 000126,Platform Administrator,contact000126@helixenergy0126.example,admin,medium,True,active,legitimate_interest
+CONT000127,CUST000127,Contact 000127,Chief Technology Officer,contact000127@summitenergy0127.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000128,CUST000128,Contact 000128,Cloud Operations Analyst,contact000128@nexusfoods0128.example,end_user,medium,True,active,legitimate_interest
+CONT000129,CUST000129,Contact 000129,Chief Financial Officer,contact000129@crescenthealth0129.example,economic_buyer,decision_maker,True,active,legitimate_interest
+CONT000130,CUST000130,Contact 000130,Director of Cloud Operations,contact000130@redwoodnetworks013.example,champion,high,True,active,opted_in
+CONT000131,CUST000131,Contact 000131,Principal Architect,contact000131@keystonemedia0131.example,technical_buyer,high,True,active,opted_out
+CONT000132,CUST000132,Contact 000132,Strategic Sourcing Manager,contact000132@deltaretail0132.example,procurement,high,True,active,legitimate_interest
+CONT000133,CUST000133,Contact 000133,Corporate Counsel,contact000133@evergreenlogistics.example,legal,high,True,active,legitimate_interest
+CONT000134,CUST000134,Contact 000134,Platform Administrator,contact000134@harborlabs0134.example,admin,medium,True,active,legitimate_interest
+CONT000135,CUST000135,Contact 000135,Chief Technology Officer,contact000135@pinnaclesystems013.example,executive_sponsor,decision_maker,True,active,not_applicable
+CONT000136,CUST000136,Contact 000136,Cloud Operations Analyst,contact000136@tridentholdings013.example,end_user,medium,True,active,opted_in
+CONT000137,CUST000137,Contact 000137,Chief Financial Officer,contact000137@bluepeakholdings01.example,economic_buyer,decision_maker,True,active,legitimate_interest
+CONT000138,CUST000138,Contact 000138,Director of Cloud Operations,contact000138@riverviewsystems01.example,champion,high,True,active,legitimate_interest
+CONT000139,CUST000139,Contact 000139,Principal Architect,contact000139@terrasystems0139.example,technical_buyer,high,True,active,legitimate_interest
+CONT000140,CUST000140,Contact 000140,Strategic Sourcing Manager,contact000140@horizonindustries0.example,procurement,high,True,active,opted_in
+CONT000141,CUST000141,Contact 000141,Corporate Counsel,contact000141@compassmedia0141.example,legal,high,True,active,opted_in
+CONT000142,CUST000142,Contact 000142,Platform Administrator,contact000142@frontierretail0142.example,admin,medium,True,active,opted_in
+CONT000143,CUST000143,Contact 000143,Chief Technology Officer,contact000143@vertexmedia0143.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000144,CUST000144,Contact 000144,Cloud Operations Analyst,contact000144@crescentbank0144.example,end_user,medium,True,left_company,opted_in
+CONT000145,CUST000145,Contact 000145,Chief Financial Officer,contact000145@novalogistics0145.example,economic_buyer,decision_maker,True,left_company,opted_in
+CONT000146,CUST000146,Contact 000146,Director of Cloud Operations,contact000146@lighthouseindustri.example,champion,high,True,active,opted_in
+CONT000147,CUST000147,Contact 000147,Principal Architect,contact000147@frontierlogistics0.example,technical_buyer,high,True,active,opted_in
+CONT000148,CUST000148,Contact 000148,Strategic Sourcing Manager,contact000148@quantumbank0148.example,procurement,high,True,active,legitimate_interest
+CONT000149,CUST000149,Contact 000149,Corporate Counsel,contact000149@lighthousebank0149.example,legal,high,True,active,opted_out
+CONT000150,CUST000150,Contact 000150,Platform Administrator,contact000150@vertexsystems0150.example,admin,medium,True,active,opted_out
+CONT000151,CUST000151,Contact 000151,Chief Technology Officer,contact000151@frontierpharma0151.example,executive_sponsor,decision_maker,True,inactive,opted_in
+CONT000152,CUST000152,Contact 000152,Cloud Operations Analyst,contact000152@helixtelecom0152.example,end_user,medium,True,active,opted_in
+CONT000153,CUST000153,Contact 000153,Chief Financial Officer,contact000153@bluepeaknetworks01.example,economic_buyer,decision_maker,True,active,legitimate_interest
+CONT000154,CUST000154,Contact 000154,Director of Cloud Operations,contact000154@vertextechnologies.example,champion,high,True,active,legitimate_interest
+CONT000155,CUST000155,Contact 000155,Principal Architect,contact000155@evergreenrobotics0.example,technical_buyer,high,True,active,opted_out
+CONT000156,CUST000156,Contact 000156,Strategic Sourcing Manager,contact000156@terralabs0156.example,procurement,high,True,active,not_applicable
+CONT000157,CUST000157,Contact 000157,Corporate Counsel,contact000157@terraretail0157.example,legal,high,True,active,legitimate_interest
+CONT000158,CUST000158,Contact 000158,Platform Administrator,contact000158@helixbank0158.example,admin,medium,True,active,opted_in
+CONT000159,CUST000159,Contact 000159,Chief Technology Officer,contact000159@oakridgelabs0159.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000160,CUST000160,Contact 000160,Cloud Operations Analyst,contact000160@novaretail0160.example,end_user,medium,True,active,legitimate_interest
+CONT000161,CUST000161,Contact 000161,Chief Financial Officer,contact000161@quantumrobotics016.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000162,CUST000162,Contact 000162,Director of Cloud Operations,contact000162@silverlinesystems0.example,champion,high,True,active,legitimate_interest
+CONT000163,CUST000163,Contact 000163,Principal Architect,contact000163@novafoods0163.example,technical_buyer,high,True,active,opted_in
+CONT000164,CUST000164,Contact 000164,Strategic Sourcing Manager,contact000164@horizonfoods0164.example,procurement,high,True,active,legitimate_interest
+CONT000165,CUST000165,Contact 000165,Corporate Counsel,contact000165@frontieranalytics0.example,legal,high,True,inactive,legitimate_interest
+CONT000166,CUST000166,Contact 000166,Platform Administrator,contact000166@vertexsystems0166.example,admin,medium,True,active,opted_in
+CONT000167,CUST000167,Contact 000167,Chief Technology Officer,contact000167@zenithtechnologies.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000168,CUST000168,Contact 000168,Cloud Operations Analyst,contact000168@cirruslogistics016.example,end_user,medium,True,active,opted_out
+CONT000169,CUST000169,Contact 000169,Chief Financial Officer,contact000169@horizonservices016.example,economic_buyer,decision_maker,True,active,legitimate_interest
+CONT000170,CUST000170,Contact 000170,Director of Cloud Operations,contact000170@nexusservices0170.example,champion,high,True,active,opted_in
+CONT000171,CUST000171,Contact 000171,Principal Architect,contact000171@redwoodhealth0171.example,technical_buyer,high,True,active,legitimate_interest
+CONT000172,CUST000172,Contact 000172,Strategic Sourcing Manager,contact000172@deltamedia0172.example,procurement,high,True,active,opted_in
+CONT000173,CUST000173,Contact 000173,Corporate Counsel,contact000173@quantumlogistics01.example,legal,high,True,active,legitimate_interest
+CONT000174,CUST000174,Contact 000174,Platform Administrator,contact000174@auroraservices0174.example,admin,medium,True,active,legitimate_interest
+CONT000175,CUST000175,Contact 000175,Chief Technology Officer,contact000175@pinnaclesystems017.example,executive_sponsor,decision_maker,True,active,legitimate_interest
+CONT000176,CUST000176,Contact 000176,Cloud Operations Analyst,contact000176@cirruslabs0176.example,end_user,medium,True,active,opted_in
+CONT000177,CUST000177,Contact 000177,Chief Financial Officer,contact000177@terraholdings0177.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000178,CUST000178,Contact 000178,Director of Cloud Operations,contact000178@harborpharma0178.example,champion,high,True,active,opted_in
+CONT000179,CUST000179,Contact 000179,Principal Architect,contact000179@granitebank0179.example,technical_buyer,high,True,active,opted_in
+CONT000180,CUST000180,Contact 000180,Strategic Sourcing Manager,contact000180@terraretail0180.example,procurement,high,True,active,legitimate_interest
+CONT000181,CUST000181,Contact 000181,Corporate Counsel,contact000181@harbortelecom0181.example,legal,high,True,active,legitimate_interest
+CONT000182,CUST000182,Contact 000182,Platform Administrator,contact000182@helixtechnologies0.example,admin,medium,True,active,legitimate_interest
+CONT000183,CUST000183,Contact 000183,Chief Technology Officer,contact000183@summittechnologies.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000184,CUST000184,Contact 000184,Cloud Operations Analyst,contact000184@tridentsystems0184.example,end_user,medium,True,active,opted_in
+CONT000185,CUST000185,Contact 000185,Chief Financial Officer,contact000185@aurorarobotics0185.example,economic_buyer,decision_maker,True,active,legitimate_interest
+CONT000186,CUST000186,Contact 000186,Director of Cloud Operations,contact000186@novaanalytics0186.example,champion,high,True,active,legitimate_interest
+CONT000187,CUST000187,Contact 000187,Principal Architect,contact000187@compassanalytics01.example,technical_buyer,high,True,active,opted_out
+CONT000188,CUST000188,Contact 000188,Strategic Sourcing Manager,contact000188@meridiantelecom018.example,procurement,high,True,active,not_applicable
+CONT000189,CUST000189,Contact 000189,Corporate Counsel,contact000189@evergreenenergy018.example,legal,high,True,active,opted_in
+CONT000190,CUST000190,Contact 000190,Platform Administrator,contact000190@nexuscapital0190.example,admin,medium,True,inactive,opted_in
+CONT000191,CUST000191,Contact 000191,Chief Technology Officer,contact000191@zenithholdings0191.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000192,CUST000192,Contact 000192,Cloud Operations Analyst,contact000192@novalogistics0192.example,end_user,medium,True,active,opted_in
+CONT000193,CUST000193,Contact 000193,Chief Financial Officer,contact000193@crescentnetworks01.example,economic_buyer,decision_maker,True,active,opted_in
+CONT000194,CUST000194,Contact 000194,Director of Cloud Operations,contact000194@evergreennetworks0.example,champion,high,True,active,legitimate_interest
+CONT000195,CUST000195,Contact 000195,Principal Architect,contact000195@quantumpharma0195.example,technical_buyer,high,True,active,opted_in
+CONT000196,CUST000196,Contact 000196,Strategic Sourcing Manager,contact000196@cobaltrobotics0196.example,procurement,high,True,active,opted_in
+CONT000197,CUST000197,Contact 000197,Corporate Counsel,contact000197@riverviewenergy019.example,legal,high,True,active,opted_in
+CONT000198,CUST000198,Contact 000198,Platform Administrator,contact000198@harborenergy0198.example,admin,medium,True,active,not_applicable
+CONT000199,CUST000199,Contact 000199,Chief Technology Officer,contact000199@oakridgerobotics01.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000200,CUST000200,Contact 000200,Cloud Operations Analyst,contact000200@meridianhealth0200.example,end_user,medium,True,active,opted_out
+CONT000201,CUST000201,Contact 000201,Chief Financial Officer,contact000201@cobaltretail0201.example,economic_buyer,decision_maker,True,inactive,opted_in
+CONT000202,CUST000202,Contact 000202,Director of Cloud Operations,contact000202@zenithpharma0202.example,champion,high,True,active,opted_out
+CONT000203,CUST000203,Contact 000203,Principal Architect,contact000203@horizonretail0203.example,technical_buyer,high,True,inactive,legitimate_interest
+CONT000204,CUST000204,Contact 000204,Strategic Sourcing Manager,contact000204@quantumtelecom0204.example,procurement,high,True,active,opted_in
+CONT000205,CUST000205,Contact 000205,Corporate Counsel,contact000205@novarobotics0205.example,legal,high,True,active,legitimate_interest
+CONT000206,CUST000206,Contact 000206,Platform Administrator,contact000206@redwoodlabs0206.example,admin,medium,True,active,opted_in
+CONT000207,CUST000207,Contact 000207,Chief Technology Officer,contact000207@novalabs0207.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000208,CUST000208,Contact 000208,Cloud Operations Analyst,contact000208@silverlinetelecom0.example,end_user,medium,True,active,opted_in
+CONT000209,CUST000209,Contact 000209,Chief Financial Officer,contact000209@zenithnetworks0209.example,economic_buyer,decision_maker,True,active,legitimate_interest
+CONT000210,CUST000210,Contact 000210,Director of Cloud Operations,contact000210@cirrushealth0210.example,champion,high,True,inactive,legitimate_interest
+CONT000211,CUST000211,Contact 000211,Principal Architect,contact000211@graniteservices021.example,technical_buyer,high,True,active,opted_out
+CONT000212,CUST000212,Contact 000212,Strategic Sourcing Manager,contact000212@novalogistics0212.example,procurement,high,True,active,opted_in
+CONT000213,CUST000213,Contact 000213,Corporate Counsel,contact000213@cobaltfoods0213.example,legal,high,True,active,legitimate_interest
+CONT000214,CUST000214,Contact 000214,Platform Administrator,contact000214@zenithtelecom0214.example,admin,medium,True,active,opted_in
+CONT000215,CUST000215,Contact 000215,Chief Technology Officer,contact000215@lighthousepharma02.example,executive_sponsor,decision_maker,True,active,opted_in
+CONT000216,CUST000216,Contact 000216,Cloud Operations Analyst,contact000216@oakridgehealth0216.example,end_user,medium,True,active,opted_in
+CONT000217,CUST000217,Contact 000217,Chief Financial Officer,contact000217@evergreenanalytics.example,economic_buyer,decision_maker,True,active,opted_out
+CONT000218,CUST000218,Contact 000218,Director of Cloud Operations,contact000218@atlasrobotics0218.example,champion,high,True,active,opted_in
+CONT000219,CUST000219,Contact 000219,Principal Architect,contact000219@auroranetworks0219.example,technical_buyer,high,True,inactive,legitimate_interest
+CONT000220,CUST000220,Contact 000220,Strategic Sourcing Manager,contact000220@graniteanalytics02.example,procurement,high,True,active,opted_out
+CONT000221,CUST000001,Contact 000221,Corporate Counsel,contact000221@novaenergy0001.example,legal,high,False,active,opted_out
+CONT000222,CUST000002,Contact 000222,Platform Administrator,contact000222@helixcapital0002.example,admin,medium,False,active,opted_in
+CONT000223,CUST000003,Contact 000223,Chief Technology Officer,contact000223@compassworks0003.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000224,CUST000004,Contact 000224,Cloud Operations Analyst,contact000224@cedarpharma0004.example,end_user,medium,False,active,legitimate_interest
+CONT000225,CUST000005,Contact 000225,Chief Financial Officer,contact000225@novaservices0005.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000226,CUST000006,Contact 000226,Director of Cloud Operations,contact000226@crescenttechnologi.example,champion,high,False,active,legitimate_interest
+CONT000227,CUST000007,Contact 000227,Principal Architect,contact000227@quantumlabs0007.example,technical_buyer,high,False,active,legitimate_interest
+CONT000228,CUST000008,Contact 000228,Strategic Sourcing Manager,contact000228@apexservices0008.example,procurement,high,False,active,legitimate_interest
+CONT000229,CUST000009,Contact 000229,Corporate Counsel,contact000229@zenithlogistics000.example,legal,high,False,active,opted_in
+CONT000230,CUST000010,Contact 000230,Platform Administrator,contact000230@summitenergy0010.example,admin,medium,False,active,legitimate_interest
+CONT000231,CUST000011,Contact 000231,Chief Technology Officer,contact000231@keystoneenergy0011.example,executive_sponsor,decision_maker,False,active,not_applicable
+CONT000232,CUST000012,Contact 000232,Cloud Operations Analyst,contact000232@granitelabs0012.example,end_user,medium,False,active,legitimate_interest
+CONT000233,CUST000013,Contact 000233,Chief Financial Officer,contact000233@compassbank0013.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000234,CUST000014,Contact 000234,Director of Cloud Operations,contact000234@helixholdings0014.example,champion,high,False,active,opted_in
+CONT000235,CUST000015,Contact 000235,Principal Architect,contact000235@tridenttelecom0015.example,technical_buyer,high,False,active,opted_out
+CONT000236,CUST000016,Contact 000236,Strategic Sourcing Manager,contact000236@horizonbank0016.example,procurement,high,False,active,opted_in
+CONT000237,CUST000017,Contact 000237,Corporate Counsel,contact000237@cirrusanalytics001.example,legal,high,False,inactive,opted_in
+CONT000238,CUST000018,Contact 000238,Platform Administrator,contact000238@redwoodanalytics00.example,admin,medium,False,active,opted_in
+CONT000239,CUST000019,Contact 000239,Chief Technology Officer,contact000239@terrafoods0019.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000240,CUST000020,Contact 000240,Cloud Operations Analyst,contact000240@keystoneworks0020.example,end_user,medium,False,active,legitimate_interest
+CONT000241,CUST000021,Contact 000241,Chief Financial Officer,contact000241@westbridgerobotics.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000242,CUST000022,Contact 000242,Director of Cloud Operations,contact000242@helixrobotics0022.example,champion,high,False,active,opted_in
+CONT000243,CUST000023,Contact 000243,Principal Architect,contact000243@northstarworks0023.example,technical_buyer,high,False,active,legitimate_interest
+CONT000244,CUST000024,Contact 000244,Strategic Sourcing Manager,contact000244@deltaenergy0024.example,procurement,high,False,active,opted_in
+CONT000245,CUST000025,Contact 000245,Corporate Counsel,contact000245@tridentlogistics00.example,legal,high,False,active,legitimate_interest
+CONT000246,CUST000026,Contact 000246,Platform Administrator,contact000246@lighthousebank0026.example,admin,medium,False,active,opted_in
+CONT000247,CUST000027,Contact 000247,Chief Technology Officer,contact000247@pinnaclelabs0027.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000248,CUST000028,Contact 000248,Cloud Operations Analyst,contact000248@redwoodsystems0028.example,end_user,medium,False,active,opted_out
+CONT000249,CUST000029,Contact 000249,Chief Financial Officer,contact000249@deltanetworks0029.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000250,CUST000030,Contact 000250,Director of Cloud Operations,contact000250@quantumnetworks003.example,champion,high,False,active,opted_in
+CONT000251,CUST000031,Contact 000251,Principal Architect,contact000251@quantumanalytics00.example,technical_buyer,high,False,active,opted_in
+CONT000252,CUST000032,Contact 000252,Strategic Sourcing Manager,contact000252@evergreenlogistics.example,procurement,high,False,active,opted_out
+CONT000253,CUST000033,Contact 000253,Corporate Counsel,contact000253@orionfoods0033.example,legal,high,False,active,legitimate_interest
+CONT000254,CUST000034,Contact 000254,Platform Administrator,contact000254@cedartelecom0034.example,admin,medium,False,inactive,legitimate_interest
+CONT000255,CUST000035,Contact 000255,Chief Technology Officer,contact000255@westbridgenetworks.example,executive_sponsor,decision_maker,False,inactive,opted_in
+CONT000256,CUST000036,Contact 000256,Cloud Operations Analyst,contact000256@nexusholdings0036.example,end_user,medium,False,active,opted_in
+CONT000257,CUST000037,Contact 000257,Chief Financial Officer,contact000257@zenithcapital0037.example,economic_buyer,decision_maker,False,active,opted_out
+CONT000258,CUST000038,Contact 000258,Director of Cloud Operations,contact000258@redwoodindustries0.example,champion,high,False,left_company,legitimate_interest
+CONT000259,CUST000039,Contact 000259,Principal Architect,contact000259@apexenergy0039.example,technical_buyer,high,False,active,opted_out
+CONT000260,CUST000040,Contact 000260,Strategic Sourcing Manager,contact000260@cedarpharma0040.example,procurement,high,False,active,opted_in
+CONT000261,CUST000041,Contact 000261,Corporate Counsel,contact000261@bluepeakholdings00.example,legal,high,False,active,opted_in
+CONT000262,CUST000042,Contact 000262,Platform Administrator,contact000262@cirrusmedia0042.example,admin,medium,False,active,opted_in
+CONT000263,CUST000043,Contact 000263,Chief Technology Officer,contact000263@riverviewrobotics0.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000264,CUST000044,Contact 000264,Cloud Operations Analyst,contact000264@bluepeaknetworks00.example,end_user,medium,False,active,legitimate_interest
+CONT000265,CUST000045,Contact 000265,Chief Financial Officer,contact000265@riverviewbank0045.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000266,CUST000046,Contact 000266,Director of Cloud Operations,contact000266@deltarobotics0046.example,champion,high,False,active,legitimate_interest
+CONT000267,CUST000047,Contact 000267,Principal Architect,contact000267@oakridgebank0047.example,technical_buyer,high,False,active,opted_in
+CONT000268,CUST000048,Contact 000268,Strategic Sourcing Manager,contact000268@terrasystems0048.example,procurement,high,False,active,not_applicable
+CONT000269,CUST000049,Contact 000269,Corporate Counsel,contact000269@evergreennetworks0.example,legal,high,False,active,opted_out
+CONT000270,CUST000050,Contact 000270,Platform Administrator,contact000270@keystoneanalytics0.example,admin,medium,False,active,opted_in
+CONT000271,CUST000051,Contact 000271,Chief Technology Officer,contact000271@beaconcapital0051.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000272,CUST000052,Contact 000272,Cloud Operations Analyst,contact000272@frontierrobotics00.example,end_user,medium,False,active,opted_in
+CONT000273,CUST000053,Contact 000273,Chief Financial Officer,contact000273@nexusholdings0053.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000274,CUST000054,Contact 000274,Director of Cloud Operations,contact000274@riverviewfoods0054.example,champion,high,False,active,opted_in
+CONT000275,CUST000055,Contact 000275,Principal Architect,contact000275@deltafoods0055.example,technical_buyer,high,False,active,legitimate_interest
+CONT000276,CUST000056,Contact 000276,Strategic Sourcing Manager,contact000276@granitehealth0056.example,procurement,high,False,active,opted_in
+CONT000277,CUST000057,Contact 000277,Corporate Counsel,contact000277@redwoodenergy0057.example,legal,high,False,active,opted_in
+CONT000278,CUST000058,Contact 000278,Platform Administrator,contact000278@bluepeakpharma0058.example,admin,medium,False,active,opted_in
+CONT000279,CUST000059,Contact 000279,Chief Technology Officer,contact000279@apexpharma0059.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000280,CUST000060,Contact 000280,Cloud Operations Analyst,contact000280@evergreenrobotics0.example,end_user,medium,False,active,not_applicable
+CONT000281,CUST000061,Contact 000281,Chief Financial Officer,contact000281@northstarrobotics0.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000282,CUST000062,Contact 000282,Director of Cloud Operations,contact000282@frontierservices00.example,champion,high,False,active,opted_in
+CONT000283,CUST000063,Contact 000283,Principal Architect,contact000283@horizonlabs0063.example,technical_buyer,high,False,active,not_applicable
+CONT000284,CUST000064,Contact 000284,Strategic Sourcing Manager,contact000284@quantumanalytics00.example,procurement,high,False,active,opted_in
+CONT000285,CUST000065,Contact 000285,Corporate Counsel,contact000285@deltaanalytics0065.example,legal,high,False,active,opted_in
+CONT000286,CUST000066,Contact 000286,Platform Administrator,contact000286@cedarnetworks0066.example,admin,medium,False,active,legitimate_interest
+CONT000287,CUST000067,Contact 000287,Chief Technology Officer,contact000287@cedarsystems0067.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000288,CUST000068,Contact 000288,Cloud Operations Analyst,contact000288@compassretail0068.example,end_user,medium,False,active,legitimate_interest
+CONT000289,CUST000069,Contact 000289,Chief Financial Officer,contact000289@apexnetworks0069.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000290,CUST000070,Contact 000290,Director of Cloud Operations,contact000290@nexustelecom0070.example,champion,high,False,active,legitimate_interest
+CONT000291,CUST000071,Contact 000291,Principal Architect,contact000291@cirrusservices0071.example,technical_buyer,high,False,active,opted_in
+CONT000292,CUST000072,Contact 000292,Strategic Sourcing Manager,contact000292@summitlogistics007.example,procurement,high,False,active,opted_in
+CONT000293,CUST000073,Contact 000293,Corporate Counsel,contact000293@riverviewcapital00.example,legal,high,False,active,legitimate_interest
+CONT000294,CUST000074,Contact 000294,Platform Administrator,contact000294@cobaltsystems0074.example,admin,medium,False,active,opted_in
+CONT000295,CUST000075,Contact 000295,Chief Technology Officer,contact000295@cirrusrobotics0075.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000296,CUST000076,Contact 000296,Cloud Operations Analyst,contact000296@lighthousesystems0.example,end_user,medium,False,active,opted_in
+CONT000297,CUST000077,Contact 000297,Chief Financial Officer,contact000297@compassholdings007.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000298,CUST000078,Contact 000298,Director of Cloud Operations,contact000298@helixretail0078.example,champion,high,False,active,opted_in
+CONT000299,CUST000079,Contact 000299,Principal Architect,contact000299@westbridgerobotics.example,technical_buyer,high,False,active,legitimate_interest
+CONT000300,CUST000080,Contact 000300,Strategic Sourcing Manager,contact000300@silverlineanalytic.example,procurement,high,False,active,legitimate_interest
+CONT000301,CUST000081,Contact 000301,Corporate Counsel,contact000301@meridianmedia0081.example,legal,high,False,active,opted_in
+CONT000302,CUST000082,Contact 000302,Platform Administrator,contact000302@silverlineanalytic.example,admin,medium,False,active,opted_in
+CONT000303,CUST000083,Contact 000303,Chief Technology Officer,contact000303@novaservices0083.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000304,CUST000084,Contact 000304,Cloud Operations Analyst,contact000304@beaconpharma0084.example,end_user,medium,False,active,legitimate_interest
+CONT000305,CUST000085,Contact 000305,Chief Financial Officer,contact000305@atlassystems0085.example,economic_buyer,decision_maker,False,left_company,not_applicable
+CONT000306,CUST000086,Contact 000306,Director of Cloud Operations,contact000306@quantumsystems0086.example,champion,high,False,active,opted_in
+CONT000307,CUST000087,Contact 000307,Principal Architect,contact000307@terraservices0087.example,technical_buyer,high,False,active,opted_in
+CONT000308,CUST000088,Contact 000308,Strategic Sourcing Manager,contact000308@silverlinecapital0.example,procurement,high,False,active,opted_in
+CONT000309,CUST000089,Contact 000309,Corporate Counsel,contact000309@zenithrobotics0089.example,legal,high,False,active,legitimate_interest
+CONT000310,CUST000090,Contact 000310,Platform Administrator,contact000310@lighthousehealth00.example,admin,medium,False,active,opted_in
+CONT000311,CUST000091,Contact 000311,Chief Technology Officer,contact000311@silverlinerobotics.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000312,CUST000092,Contact 000312,Cloud Operations Analyst,contact000312@northstarfoods0092.example,end_user,medium,False,active,legitimate_interest
+CONT000313,CUST000093,Contact 000313,Chief Financial Officer,contact000313@harborservices0093.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000314,CUST000094,Contact 000314,Director of Cloud Operations,contact000314@zenithenergy0094.example,champion,high,False,active,legitimate_interest
+CONT000315,CUST000095,Contact 000315,Principal Architect,contact000315@evergreenenergy009.example,technical_buyer,high,False,active,opted_out
+CONT000316,CUST000096,Contact 000316,Strategic Sourcing Manager,contact000316@pinnaclecapital009.example,procurement,high,False,active,legitimate_interest
+CONT000317,CUST000097,Contact 000317,Corporate Counsel,contact000317@tridentfoods0097.example,legal,high,False,active,not_applicable
+CONT000318,CUST000098,Contact 000318,Platform Administrator,contact000318@quantumretail0098.example,admin,medium,False,active,legitimate_interest
+CONT000319,CUST000099,Contact 000319,Chief Technology Officer,contact000319@zenithfoods0099.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000320,CUST000100,Contact 000320,Cloud Operations Analyst,contact000320@novafoods0100.example,end_user,medium,False,active,legitimate_interest
+CONT000321,CUST000101,Contact 000321,Chief Financial Officer,contact000321@tridentbank0101.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000322,CUST000102,Contact 000322,Director of Cloud Operations,contact000322@silverlinerobotics.example,champion,high,False,active,legitimate_interest
+CONT000323,CUST000103,Contact 000323,Principal Architect,contact000323@crescentretail0103.example,technical_buyer,high,False,active,legitimate_interest
+CONT000324,CUST000104,Contact 000324,Strategic Sourcing Manager,contact000324@keystonefoods0104.example,procurement,high,False,active,opted_in
+CONT000325,CUST000105,Contact 000325,Corporate Counsel,contact000325@auroraenergy0105.example,legal,high,False,active,legitimate_interest
+CONT000326,CUST000106,Contact 000326,Platform Administrator,contact000326@harborbank0106.example,admin,medium,False,active,legitimate_interest
+CONT000327,CUST000107,Contact 000327,Chief Technology Officer,contact000327@nexustechnologies0.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000328,CUST000108,Contact 000328,Cloud Operations Analyst,contact000328@vertexsystems0108.example,end_user,medium,False,active,legitimate_interest
+CONT000329,CUST000109,Contact 000329,Chief Financial Officer,contact000329@westbridgeretail01.example,economic_buyer,decision_maker,False,left_company,legitimate_interest
+CONT000330,CUST000110,Contact 000330,Director of Cloud Operations,contact000330@harborfoods0110.example,champion,high,False,active,opted_in
+CONT000331,CUST000111,Contact 000331,Principal Architect,contact000331@nexusanalytics0111.example,technical_buyer,high,False,active,legitimate_interest
+CONT000332,CUST000112,Contact 000332,Strategic Sourcing Manager,contact000332@helixanalytics0112.example,procurement,high,False,active,legitimate_interest
+CONT000333,CUST000113,Contact 000333,Corporate Counsel,contact000333@meridiananalytics0.example,legal,high,False,active,opted_in
+CONT000334,CUST000114,Contact 000334,Platform Administrator,contact000334@quantumcapital0114.example,admin,medium,False,active,not_applicable
+CONT000335,CUST000115,Contact 000335,Chief Technology Officer,contact000335@evergreenworks0115.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000336,CUST000116,Contact 000336,Cloud Operations Analyst,contact000336@redwoodretail0116.example,end_user,medium,False,active,legitimate_interest
+CONT000337,CUST000117,Contact 000337,Chief Financial Officer,contact000337@atlasenergy0117.example,economic_buyer,decision_maker,False,active,opted_out
+CONT000338,CUST000118,Contact 000338,Director of Cloud Operations,contact000338@atlaspharma0118.example,champion,high,False,active,opted_in
+CONT000339,CUST000119,Contact 000339,Principal Architect,contact000339@orionworks0119.example,technical_buyer,high,False,active,opted_in
+CONT000340,CUST000120,Contact 000340,Strategic Sourcing Manager,contact000340@redwoodtelecom0120.example,procurement,high,False,active,legitimate_interest
+CONT000341,CUST000121,Contact 000341,Corporate Counsel,contact000341@keystonecapital012.example,legal,high,False,left_company,legitimate_interest
+CONT000342,CUST000122,Contact 000342,Platform Administrator,contact000342@cedaranalytics0122.example,admin,medium,False,inactive,legitimate_interest
+CONT000343,CUST000123,Contact 000343,Chief Technology Officer,contact000343@granitenetworks012.example,executive_sponsor,decision_maker,False,left_company,legitimate_interest
+CONT000344,CUST000124,Contact 000344,Cloud Operations Analyst,contact000344@oakridgerobotics01.example,end_user,medium,False,left_company,opted_in
+CONT000345,CUST000125,Contact 000345,Chief Financial Officer,contact000345@tridentanalytics01.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000346,CUST000126,Contact 000346,Director of Cloud Operations,contact000346@helixenergy0126.example,champion,high,False,left_company,legitimate_interest
+CONT000347,CUST000127,Contact 000347,Principal Architect,contact000347@summitenergy0127.example,technical_buyer,high,False,active,legitimate_interest
+CONT000348,CUST000128,Contact 000348,Strategic Sourcing Manager,contact000348@nexusfoods0128.example,procurement,high,False,active,opted_in
+CONT000349,CUST000129,Contact 000349,Corporate Counsel,contact000349@crescenthealth0129.example,legal,high,False,left_company,legitimate_interest
+CONT000350,CUST000130,Contact 000350,Platform Administrator,contact000350@redwoodnetworks013.example,admin,medium,False,active,opted_in
+CONT000351,CUST000131,Contact 000351,Chief Technology Officer,contact000351@keystonemedia0131.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000352,CUST000132,Contact 000352,Cloud Operations Analyst,contact000352@deltaretail0132.example,end_user,medium,False,active,opted_in
+CONT000353,CUST000133,Contact 000353,Chief Financial Officer,contact000353@evergreenlogistics.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000354,CUST000134,Contact 000354,Director of Cloud Operations,contact000354@harborlabs0134.example,champion,high,False,active,opted_in
+CONT000355,CUST000135,Contact 000355,Principal Architect,contact000355@pinnaclesystems013.example,technical_buyer,high,False,active,opted_in
+CONT000356,CUST000136,Contact 000356,Strategic Sourcing Manager,contact000356@tridentholdings013.example,procurement,high,False,active,opted_in
+CONT000357,CUST000137,Contact 000357,Corporate Counsel,contact000357@bluepeakholdings01.example,legal,high,False,active,opted_in
+CONT000358,CUST000138,Contact 000358,Platform Administrator,contact000358@riverviewsystems01.example,admin,medium,False,active,opted_in
+CONT000359,CUST000139,Contact 000359,Chief Technology Officer,contact000359@terrasystems0139.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000360,CUST000140,Contact 000360,Cloud Operations Analyst,contact000360@horizonindustries0.example,end_user,medium,False,active,opted_out
+CONT000361,CUST000141,Contact 000361,Chief Financial Officer,contact000361@compassmedia0141.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000362,CUST000142,Contact 000362,Director of Cloud Operations,contact000362@frontierretail0142.example,champion,high,False,active,legitimate_interest
+CONT000363,CUST000143,Contact 000363,Principal Architect,contact000363@vertexmedia0143.example,technical_buyer,high,False,active,legitimate_interest
+CONT000364,CUST000144,Contact 000364,Strategic Sourcing Manager,contact000364@crescentbank0144.example,procurement,high,False,active,opted_in
+CONT000365,CUST000145,Contact 000365,Corporate Counsel,contact000365@novalogistics0145.example,legal,high,False,active,opted_out
+CONT000366,CUST000146,Contact 000366,Platform Administrator,contact000366@lighthouseindustri.example,admin,medium,False,active,opted_in
+CONT000367,CUST000147,Contact 000367,Chief Technology Officer,contact000367@frontierlogistics0.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000368,CUST000148,Contact 000368,Cloud Operations Analyst,contact000368@quantumbank0148.example,end_user,medium,False,active,legitimate_interest
+CONT000369,CUST000149,Contact 000369,Chief Financial Officer,contact000369@lighthousebank0149.example,economic_buyer,decision_maker,False,active,opted_out
+CONT000370,CUST000150,Contact 000370,Director of Cloud Operations,contact000370@vertexsystems0150.example,champion,high,False,active,legitimate_interest
+CONT000371,CUST000151,Contact 000371,Principal Architect,contact000371@frontierpharma0151.example,technical_buyer,high,False,active,not_applicable
+CONT000372,CUST000152,Contact 000372,Strategic Sourcing Manager,contact000372@helixtelecom0152.example,procurement,high,False,active,legitimate_interest
+CONT000373,CUST000153,Contact 000373,Corporate Counsel,contact000373@bluepeaknetworks01.example,legal,high,False,active,legitimate_interest
+CONT000374,CUST000154,Contact 000374,Platform Administrator,contact000374@vertextechnologies.example,admin,medium,False,active,opted_out
+CONT000375,CUST000155,Contact 000375,Chief Technology Officer,contact000375@evergreenrobotics0.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000376,CUST000156,Contact 000376,Cloud Operations Analyst,contact000376@terralabs0156.example,end_user,medium,False,active,legitimate_interest
+CONT000377,CUST000157,Contact 000377,Chief Financial Officer,contact000377@terraretail0157.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000378,CUST000158,Contact 000378,Director of Cloud Operations,contact000378@helixbank0158.example,champion,high,False,active,opted_out
+CONT000379,CUST000159,Contact 000379,Principal Architect,contact000379@oakridgelabs0159.example,technical_buyer,high,False,active,opted_in
+CONT000380,CUST000160,Contact 000380,Strategic Sourcing Manager,contact000380@novaretail0160.example,procurement,high,False,active,legitimate_interest
+CONT000381,CUST000161,Contact 000381,Corporate Counsel,contact000381@quantumrobotics016.example,legal,high,False,active,opted_in
+CONT000382,CUST000162,Contact 000382,Platform Administrator,contact000382@silverlinesystems0.example,admin,medium,False,active,legitimate_interest
+CONT000383,CUST000163,Contact 000383,Chief Technology Officer,contact000383@novafoods0163.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000384,CUST000164,Contact 000384,Cloud Operations Analyst,contact000384@horizonfoods0164.example,end_user,medium,False,active,opted_in
+CONT000385,CUST000165,Contact 000385,Chief Financial Officer,contact000385@frontieranalytics0.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000386,CUST000166,Contact 000386,Director of Cloud Operations,contact000386@vertexsystems0166.example,champion,high,False,active,opted_in
+CONT000387,CUST000167,Contact 000387,Principal Architect,contact000387@zenithtechnologies.example,technical_buyer,high,False,active,opted_in
+CONT000388,CUST000168,Contact 000388,Strategic Sourcing Manager,contact000388@cirruslogistics016.example,procurement,high,False,active,opted_in
+CONT000389,CUST000169,Contact 000389,Corporate Counsel,contact000389@horizonservices016.example,legal,high,False,active,opted_in
+CONT000390,CUST000170,Contact 000390,Platform Administrator,contact000390@nexusservices0170.example,admin,medium,False,active,opted_in
+CONT000391,CUST000171,Contact 000391,Chief Technology Officer,contact000391@redwoodhealth0171.example,executive_sponsor,decision_maker,False,inactive,legitimate_interest
+CONT000392,CUST000172,Contact 000392,Cloud Operations Analyst,contact000392@deltamedia0172.example,end_user,medium,False,active,opted_in
+CONT000393,CUST000173,Contact 000393,Chief Financial Officer,contact000393@quantumlogistics01.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000394,CUST000174,Contact 000394,Director of Cloud Operations,contact000394@auroraservices0174.example,champion,high,False,active,legitimate_interest
+CONT000395,CUST000175,Contact 000395,Principal Architect,contact000395@pinnaclesystems017.example,technical_buyer,high,False,active,legitimate_interest
+CONT000396,CUST000176,Contact 000396,Strategic Sourcing Manager,contact000396@cirruslabs0176.example,procurement,high,False,active,opted_in
+CONT000397,CUST000177,Contact 000397,Corporate Counsel,contact000397@terraholdings0177.example,legal,high,False,active,not_applicable
+CONT000398,CUST000178,Contact 000398,Platform Administrator,contact000398@harborpharma0178.example,admin,medium,False,active,opted_out
+CONT000399,CUST000179,Contact 000399,Chief Technology Officer,contact000399@granitebank0179.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000400,CUST000180,Contact 000400,Cloud Operations Analyst,contact000400@terraretail0180.example,end_user,medium,False,active,opted_out
+CONT000401,CUST000181,Contact 000401,Chief Financial Officer,contact000401@harbortelecom0181.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000402,CUST000182,Contact 000402,Director of Cloud Operations,contact000402@helixtechnologies0.example,champion,high,False,active,opted_in
+CONT000403,CUST000183,Contact 000403,Principal Architect,contact000403@summittechnologies.example,technical_buyer,high,False,active,legitimate_interest
+CONT000404,CUST000184,Contact 000404,Strategic Sourcing Manager,contact000404@tridentsystems0184.example,procurement,high,False,active,opted_in
+CONT000405,CUST000185,Contact 000405,Corporate Counsel,contact000405@aurorarobotics0185.example,legal,high,False,active,not_applicable
+CONT000406,CUST000186,Contact 000406,Platform Administrator,contact000406@novaanalytics0186.example,admin,medium,False,active,legitimate_interest
+CONT000407,CUST000187,Contact 000407,Chief Technology Officer,contact000407@compassanalytics01.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000408,CUST000188,Contact 000408,Cloud Operations Analyst,contact000408@meridiantelecom018.example,end_user,medium,False,active,legitimate_interest
+CONT000409,CUST000189,Contact 000409,Chief Financial Officer,contact000409@evergreenenergy018.example,economic_buyer,decision_maker,False,inactive,opted_in
+CONT000410,CUST000190,Contact 000410,Director of Cloud Operations,contact000410@nexuscapital0190.example,champion,high,False,active,not_applicable
+CONT000411,CUST000191,Contact 000411,Principal Architect,contact000411@zenithholdings0191.example,technical_buyer,high,False,active,opted_in
+CONT000412,CUST000192,Contact 000412,Strategic Sourcing Manager,contact000412@novalogistics0192.example,procurement,high,False,inactive,not_applicable
+CONT000413,CUST000193,Contact 000413,Corporate Counsel,contact000413@crescentnetworks01.example,legal,high,False,active,legitimate_interest
+CONT000414,CUST000194,Contact 000414,Platform Administrator,contact000414@evergreennetworks0.example,admin,medium,False,active,opted_in
+CONT000415,CUST000195,Contact 000415,Chief Technology Officer,contact000415@quantumpharma0195.example,executive_sponsor,decision_maker,False,active,opted_out
+CONT000416,CUST000196,Contact 000416,Cloud Operations Analyst,contact000416@cobaltrobotics0196.example,end_user,medium,False,active,opted_in
+CONT000417,CUST000197,Contact 000417,Chief Financial Officer,contact000417@riverviewenergy019.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000418,CUST000198,Contact 000418,Director of Cloud Operations,contact000418@harborenergy0198.example,champion,high,False,active,legitimate_interest
+CONT000419,CUST000199,Contact 000419,Principal Architect,contact000419@oakridgerobotics01.example,technical_buyer,high,False,active,opted_in
+CONT000420,CUST000200,Contact 000420,Strategic Sourcing Manager,contact000420@meridianhealth0200.example,procurement,high,False,active,opted_in
+CONT000421,CUST000201,Contact 000421,Corporate Counsel,contact000421@cobaltretail0201.example,legal,high,False,active,opted_in
+CONT000422,CUST000202,Contact 000422,Platform Administrator,contact000422@zenithpharma0202.example,admin,medium,False,active,legitimate_interest
+CONT000423,CUST000203,Contact 000423,Chief Technology Officer,contact000423@horizonretail0203.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000424,CUST000204,Contact 000424,Cloud Operations Analyst,contact000424@quantumtelecom0204.example,end_user,medium,False,active,not_applicable
+CONT000425,CUST000205,Contact 000425,Chief Financial Officer,contact000425@novarobotics0205.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000426,CUST000206,Contact 000426,Director of Cloud Operations,contact000426@redwoodlabs0206.example,champion,high,False,active,opted_out
+CONT000427,CUST000207,Contact 000427,Principal Architect,contact000427@novalabs0207.example,technical_buyer,high,False,active,legitimate_interest
+CONT000428,CUST000208,Contact 000428,Strategic Sourcing Manager,contact000428@silverlinetelecom0.example,procurement,high,False,active,legitimate_interest
+CONT000429,CUST000209,Contact 000429,Corporate Counsel,contact000429@zenithnetworks0209.example,legal,high,False,active,opted_in
+CONT000430,CUST000210,Contact 000430,Platform Administrator,contact000430@cirrushealth0210.example,admin,medium,False,active,opted_in
+CONT000431,CUST000211,Contact 000431,Chief Technology Officer,contact000431@graniteservices021.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000432,CUST000212,Contact 000432,Cloud Operations Analyst,contact000432@novalogistics0212.example,end_user,medium,False,left_company,opted_in
+CONT000433,CUST000213,Contact 000433,Chief Financial Officer,contact000433@cobaltfoods0213.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000434,CUST000214,Contact 000434,Director of Cloud Operations,contact000434@zenithtelecom0214.example,champion,high,False,active,opted_in
+CONT000435,CUST000215,Contact 000435,Principal Architect,contact000435@lighthousepharma02.example,technical_buyer,high,False,active,legitimate_interest
+CONT000436,CUST000216,Contact 000436,Strategic Sourcing Manager,contact000436@oakridgehealth0216.example,procurement,high,False,inactive,opted_in
+CONT000437,CUST000217,Contact 000437,Corporate Counsel,contact000437@evergreenanalytics.example,legal,high,False,active,opted_in
+CONT000438,CUST000218,Contact 000438,Platform Administrator,contact000438@atlasrobotics0218.example,admin,medium,False,active,legitimate_interest
+CONT000439,CUST000219,Contact 000439,Chief Technology Officer,contact000439@auroranetworks0219.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000440,CUST000220,Contact 000440,Cloud Operations Analyst,contact000440@graniteanalytics02.example,end_user,medium,False,active,opted_in
+CONT000441,CUST000001,Contact 000441,Chief Financial Officer,contact000441@novaenergy0001.example,economic_buyer,decision_maker,False,active,not_applicable
+CONT000442,CUST000002,Contact 000442,Director of Cloud Operations,contact000442@helixcapital0002.example,champion,high,False,active,opted_in
+CONT000443,CUST000003,Contact 000443,Principal Architect,contact000443@compassworks0003.example,technical_buyer,high,False,active,opted_in
+CONT000444,CUST000004,Contact 000444,Strategic Sourcing Manager,contact000444@cedarpharma0004.example,procurement,high,False,active,legitimate_interest
+CONT000445,CUST000005,Contact 000445,Corporate Counsel,contact000445@novaservices0005.example,legal,high,False,active,opted_in
+CONT000446,CUST000006,Contact 000446,Platform Administrator,contact000446@crescenttechnologi.example,admin,medium,False,active,not_applicable
+CONT000447,CUST000007,Contact 000447,Chief Technology Officer,contact000447@quantumlabs0007.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000448,CUST000008,Contact 000448,Cloud Operations Analyst,contact000448@apexservices0008.example,end_user,medium,False,active,not_applicable
+CONT000449,CUST000009,Contact 000449,Chief Financial Officer,contact000449@zenithlogistics000.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000450,CUST000010,Contact 000450,Director of Cloud Operations,contact000450@summitenergy0010.example,champion,high,False,active,legitimate_interest
+CONT000451,CUST000011,Contact 000451,Principal Architect,contact000451@keystoneenergy0011.example,technical_buyer,high,False,active,legitimate_interest
+CONT000452,CUST000012,Contact 000452,Strategic Sourcing Manager,contact000452@granitelabs0012.example,procurement,high,False,active,legitimate_interest
+CONT000453,CUST000013,Contact 000453,Corporate Counsel,contact000453@compassbank0013.example,legal,high,False,active,legitimate_interest
+CONT000454,CUST000014,Contact 000454,Platform Administrator,contact000454@helixholdings0014.example,admin,medium,False,active,opted_in
+CONT000455,CUST000015,Contact 000455,Chief Technology Officer,contact000455@tridenttelecom0015.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000456,CUST000016,Contact 000456,Cloud Operations Analyst,contact000456@horizonbank0016.example,end_user,medium,False,active,opted_out
+CONT000457,CUST000017,Contact 000457,Chief Financial Officer,contact000457@cirrusanalytics001.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000458,CUST000018,Contact 000458,Director of Cloud Operations,contact000458@redwoodanalytics00.example,champion,high,False,active,opted_in
+CONT000459,CUST000019,Contact 000459,Principal Architect,contact000459@terrafoods0019.example,technical_buyer,high,False,active,opted_in
+CONT000460,CUST000020,Contact 000460,Strategic Sourcing Manager,contact000460@keystoneworks0020.example,procurement,high,False,active,opted_in
+CONT000461,CUST000021,Contact 000461,Corporate Counsel,contact000461@westbridgerobotics.example,legal,high,False,active,legitimate_interest
+CONT000462,CUST000022,Contact 000462,Platform Administrator,contact000462@helixrobotics0022.example,admin,medium,False,active,legitimate_interest
+CONT000463,CUST000023,Contact 000463,Chief Technology Officer,contact000463@northstarworks0023.example,executive_sponsor,decision_maker,False,active,not_applicable
+CONT000464,CUST000024,Contact 000464,Cloud Operations Analyst,contact000464@deltaenergy0024.example,end_user,medium,False,active,opted_out
+CONT000465,CUST000025,Contact 000465,Chief Financial Officer,contact000465@tridentlogistics00.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000466,CUST000026,Contact 000466,Director of Cloud Operations,contact000466@lighthousebank0026.example,champion,high,False,active,opted_in
+CONT000467,CUST000027,Contact 000467,Principal Architect,contact000467@pinnaclelabs0027.example,technical_buyer,high,False,active,legitimate_interest
+CONT000468,CUST000028,Contact 000468,Strategic Sourcing Manager,contact000468@redwoodsystems0028.example,procurement,high,False,active,opted_out
+CONT000469,CUST000029,Contact 000469,Corporate Counsel,contact000469@deltanetworks0029.example,legal,high,False,active,opted_in
+CONT000470,CUST000030,Contact 000470,Platform Administrator,contact000470@quantumnetworks003.example,admin,medium,False,active,legitimate_interest
+CONT000471,CUST000031,Contact 000471,Chief Technology Officer,contact000471@quantumanalytics00.example,executive_sponsor,decision_maker,False,active,opted_out
+CONT000472,CUST000032,Contact 000472,Cloud Operations Analyst,contact000472@evergreenlogistics.example,end_user,medium,False,active,legitimate_interest
+CONT000473,CUST000033,Contact 000473,Chief Financial Officer,contact000473@orionfoods0033.example,economic_buyer,decision_maker,False,left_company,legitimate_interest
+CONT000474,CUST000034,Contact 000474,Director of Cloud Operations,contact000474@cedartelecom0034.example,champion,high,False,left_company,opted_in
+CONT000475,CUST000035,Contact 000475,Principal Architect,contact000475@westbridgenetworks.example,technical_buyer,high,False,active,legitimate_interest
+CONT000476,CUST000036,Contact 000476,Strategic Sourcing Manager,contact000476@nexusholdings0036.example,procurement,high,False,inactive,legitimate_interest
+CONT000477,CUST000037,Contact 000477,Corporate Counsel,contact000477@zenithcapital0037.example,legal,high,False,active,opted_in
+CONT000478,CUST000038,Contact 000478,Platform Administrator,contact000478@redwoodindustries0.example,admin,medium,False,active,legitimate_interest
+CONT000479,CUST000039,Contact 000479,Chief Technology Officer,contact000479@apexenergy0039.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000480,CUST000040,Contact 000480,Cloud Operations Analyst,contact000480@cedarpharma0040.example,end_user,medium,False,left_company,not_applicable
+CONT000481,CUST000041,Contact 000481,Chief Financial Officer,contact000481@bluepeakholdings00.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000482,CUST000042,Contact 000482,Director of Cloud Operations,contact000482@cirrusmedia0042.example,champion,high,False,active,legitimate_interest
+CONT000483,CUST000043,Contact 000483,Principal Architect,contact000483@riverviewrobotics0.example,technical_buyer,high,False,active,opted_in
+CONT000484,CUST000044,Contact 000484,Strategic Sourcing Manager,contact000484@bluepeaknetworks00.example,procurement,high,False,active,opted_in
+CONT000485,CUST000045,Contact 000485,Corporate Counsel,contact000485@riverviewbank0045.example,legal,high,False,active,opted_out
+CONT000486,CUST000046,Contact 000486,Platform Administrator,contact000486@deltarobotics0046.example,admin,medium,False,active,opted_in
+CONT000487,CUST000047,Contact 000487,Chief Technology Officer,contact000487@oakridgebank0047.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000488,CUST000048,Contact 000488,Cloud Operations Analyst,contact000488@terrasystems0048.example,end_user,medium,False,active,legitimate_interest
+CONT000489,CUST000049,Contact 000489,Chief Financial Officer,contact000489@evergreennetworks0.example,economic_buyer,decision_maker,False,left_company,opted_in
+CONT000490,CUST000050,Contact 000490,Director of Cloud Operations,contact000490@keystoneanalytics0.example,champion,high,False,active,opted_in
+CONT000491,CUST000051,Contact 000491,Principal Architect,contact000491@beaconcapital0051.example,technical_buyer,high,False,active,opted_in
+CONT000492,CUST000052,Contact 000492,Strategic Sourcing Manager,contact000492@frontierrobotics00.example,procurement,high,False,active,opted_in
+CONT000493,CUST000053,Contact 000493,Corporate Counsel,contact000493@nexusholdings0053.example,legal,high,False,active,legitimate_interest
+CONT000494,CUST000054,Contact 000494,Platform Administrator,contact000494@riverviewfoods0054.example,admin,medium,False,active,legitimate_interest
+CONT000495,CUST000055,Contact 000495,Chief Technology Officer,contact000495@deltafoods0055.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000496,CUST000056,Contact 000496,Cloud Operations Analyst,contact000496@granitehealth0056.example,end_user,medium,False,active,legitimate_interest
+CONT000497,CUST000057,Contact 000497,Chief Financial Officer,contact000497@redwoodenergy0057.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000498,CUST000058,Contact 000498,Director of Cloud Operations,contact000498@bluepeakpharma0058.example,champion,high,False,inactive,opted_in
+CONT000499,CUST000059,Contact 000499,Principal Architect,contact000499@apexpharma0059.example,technical_buyer,high,False,active,legitimate_interest
+CONT000500,CUST000060,Contact 000500,Strategic Sourcing Manager,contact000500@evergreenrobotics0.example,procurement,high,False,active,legitimate_interest
+CONT000501,CUST000061,Contact 000501,Corporate Counsel,contact000501@northstarrobotics0.example,legal,high,False,active,legitimate_interest
+CONT000502,CUST000062,Contact 000502,Platform Administrator,contact000502@frontierservices00.example,admin,medium,False,active,opted_in
+CONT000503,CUST000063,Contact 000503,Chief Technology Officer,contact000503@horizonlabs0063.example,executive_sponsor,decision_maker,False,active,opted_in
+CONT000504,CUST000064,Contact 000504,Cloud Operations Analyst,contact000504@quantumanalytics00.example,end_user,medium,False,active,not_applicable
+CONT000505,CUST000065,Contact 000505,Chief Financial Officer,contact000505@deltaanalytics0065.example,economic_buyer,decision_maker,False,active,opted_in
+CONT000506,CUST000066,Contact 000506,Director of Cloud Operations,contact000506@cedarnetworks0066.example,champion,high,False,active,legitimate_interest
+CONT000507,CUST000067,Contact 000507,Principal Architect,contact000507@cedarsystems0067.example,technical_buyer,high,False,active,opted_out
+CONT000508,CUST000068,Contact 000508,Strategic Sourcing Manager,contact000508@compassretail0068.example,procurement,high,False,active,opted_in
+CONT000509,CUST000069,Contact 000509,Corporate Counsel,contact000509@apexnetworks0069.example,legal,high,False,active,opted_in
+CONT000510,CUST000070,Contact 000510,Platform Administrator,contact000510@nexustelecom0070.example,admin,medium,False,active,opted_in
+CONT000511,CUST000071,Contact 000511,Chief Technology Officer,contact000511@cirrusservices0071.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000512,CUST000072,Contact 000512,Cloud Operations Analyst,contact000512@summitlogistics007.example,end_user,medium,False,active,opted_in
+CONT000513,CUST000073,Contact 000513,Chief Financial Officer,contact000513@riverviewcapital00.example,economic_buyer,decision_maker,False,active,legitimate_interest
+CONT000514,CUST000074,Contact 000514,Director of Cloud Operations,contact000514@cobaltsystems0074.example,champion,high,False,active,opted_in
+CONT000515,CUST000075,Contact 000515,Principal Architect,contact000515@cirrusrobotics0075.example,technical_buyer,high,False,active,opted_in
+CONT000516,CUST000076,Contact 000516,Strategic Sourcing Manager,contact000516@lighthousesystems0.example,procurement,high,False,active,legitimate_interest
+CONT000517,CUST000077,Contact 000517,Corporate Counsel,contact000517@compassholdings007.example,legal,high,False,inactive,opted_in
+CONT000518,CUST000078,Contact 000518,Platform Administrator,contact000518@helixretail0078.example,admin,medium,False,active,opted_in
+CONT000519,CUST000079,Contact 000519,Chief Technology Officer,contact000519@westbridgerobotics.example,executive_sponsor,decision_maker,False,active,legitimate_interest
+CONT000520,CUST000080,Contact 000520,Cloud Operations Analyst,contact000520@silverlineanalytic.example,end_user,medium,False,active,opted_in

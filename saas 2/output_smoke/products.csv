@@ -1,0 +1,7 @@
+product_id,product_name,product_family,product_owner_employee_id,launch_date,lifecycle_status,deployment_model,data_classification
+PROD001,CloudPilot Control,Cloud Operations,EMP000011,2015-03-02,active,multi_tenant_cloud,restricted
+PROD002,CloudPilot FinOps,Cloud Operations,EMP000012,2017-09-18,active,multi_tenant_cloud,confidential
+PROD003,CloudPilot Observability,Reliability,EMP000013,2019-04-08,active,multi_tenant_cloud,restricted
+PROD004,CloudPilot Security,Security,EMP000014,2020-11-16,active,multi_tenant_cloud,regulated
+PROD005,CloudPilot DataOps,Data Platform,EMP000015,2022-05-23,active,hybrid,restricted
+PROD006,CloudPilot AI Studio,AI Platform,EMP000011,2024-02-12,active,multi_tenant_cloud,regulated

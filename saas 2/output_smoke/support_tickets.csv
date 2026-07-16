@@ -1,0 +1,481 @@
+ticket_id,customer_id,subscription_id,product_id,assigned_employee_id,created_date,first_response_date,closed_date,severity,priority,ticket_status,category,sla_response_target_hours,sla_resolution_target_hours,sla_breached,csat_score,closure_status_reason,next_action,csat_status_reason
+TKT000001,CUST000196,SUB000163,PROD005,EMP000010,2018-10-08,2018-10-08,2018-10-15,medium,P3,closed,how_to,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000002,CUST000209,SUB000180,PROD006,EMP000011,2024-06-11,2024-06-11,2024-06-15,high,P2,closed,how_to,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000003,CUST000085,SUB000041,PROD003,EMP000012,2024-08-26,2024-08-26,2024-09-07,medium,P3,closed,integration,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000004,CUST000207,SUB000236,PROD003,EMP000013,2026-06-26,2026-06-26,2026-06-30,medium,P3,closed,performance,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000005,CUST000202,SUB000208,PROD005,EMP000014,2026-03-29,2026-03-29,2026-04-07,medium,P3,closed,bug,8.0,72.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000006,CUST000088,SUB000008,PROD002,EMP000015,2026-06-28,2026-06-28,2026-06-29,urgent,P1,closed,bug,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000007,CUST000202,SUB000248,PROD002,EMP000016,2025-08-15,2025-08-15,2025-08-17,high,P2,closed,bug,2.0,24.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000008,CUST000100,SUB000060,PROD006,EMP000017,2026-06-17,2026-06-17,2026-06-18,urgent,P1,closed,bug,0.5,8.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000009,CUST000107,SUB000108,PROD004,EMP000018,2026-01-13,2026-01-13,2026-01-18,high,P2,closed,how_to,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000010,CUST000207,SUB000236,PROD003,EMP000019,2026-06-30,2026-06-30,2099-12-31,medium,P3,pending_customer,performance,8.0,72.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000011,CUST000201,SUB000200,PROD001,EMP000020,2026-03-26,2026-03-26,2099-12-31,urgent,P1,open,how_to,0.5,8.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000012,CUST000063,SUB000202,PROD006,EMP000021,2025-09-26,2025-09-26,2099-12-31,low,P4,resolved,how_to,24.0,120.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000013,CUST000209,SUB000132,PROD006,EMP000022,2024-09-17,2024-09-17,2099-12-31,urgent,P1,resolved,billing,0.5,8.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000014,CUST000213,SUB000079,PROD001,EMP000023,2026-05-23,2026-05-23,2099-12-31,medium,P3,escalated,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000015,CUST000201,SUB000220,PROD001,EMP000024,2026-05-19,2026-05-19,2026-05-20,medium,P3,closed,integration,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000016,CUST000001,SUB000209,PROD005,EMP000025,2020-02-18,2020-02-19,2020-03-04,low,P4,closed,security,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000017,CUST000100,SUB000149,PROD001,EMP000026,2026-04-08,2026-04-09,2026-04-25,low,P4,closed,integration,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000018,CUST000031,SUB000225,PROD001,EMP000027,2026-03-12,2026-03-12,2099-12-31,medium,P3,pending_engineering,billing,8.0,72.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000019,CUST000055,SUB000254,PROD003,EMP000028,2022-09-02,2022-09-03,2099-12-31,low,P4,open,how_to,24.0,120.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000020,CUST000081,SUB000025,PROD003,EMP000029,2019-04-21,2019-04-21,2019-04-25,high,P2,closed,bug,2.0,24.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000021,CUST000008,SUB000003,PROD006,EMP000030,2024-01-09,2024-01-10,2024-01-25,low,P4,closed,onboarding,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000022,CUST000105,SUB000135,PROD001,EMP000031,2026-06-04,2026-06-04,2026-06-14,medium,P3,closed,bug,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000023,CUST000100,SUB000060,PROD006,EMP000032,2026-06-15,2026-06-15,2026-06-16,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000024,CUST000204,SUB000143,PROD003,EMP000033,2024-12-13,2024-12-13,2024-12-26,medium,P3,closed,security,8.0,72.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000025,CUST000025,SUB000100,PROD005,EMP000034,2026-02-02,2026-02-02,2026-02-15,medium,P3,closed,renewal,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000026,CUST000051,SUB000070,PROD003,EMP000035,2026-05-08,2026-05-09,2026-05-17,low,P4,closed,bug,24.0,120.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000027,CUST000170,SUB000223,PROD003,EMP000036,2025-03-24,2025-03-24,2025-03-27,medium,P3,closed,integration,8.0,72.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000028,CUST000085,SUB000167,PROD002,EMP000037,2025-09-09,2025-09-10,2025-09-14,low,P4,closed,integration,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000029,CUST000205,SUB000238,PROD002,EMP000038,2026-02-08,2026-02-08,2026-02-20,medium,P3,closed,bug,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000030,CUST000047,SUB000027,PROD001,EMP000039,2023-07-10,2023-07-10,2023-07-11,urgent,P1,closed,how_to,0.5,8.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000031,CUST000202,SUB000016,PROD002,EMP000040,2023-09-15,2023-09-15,2099-12-31,medium,P3,open,bug,8.0,72.0,True,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000032,CUST000056,SUB000256,PROD005,EMP000041,2018-05-16,2018-05-16,2018-05-20,high,P2,closed,performance,2.0,24.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000033,CUST000055,SUB000197,PROD003,EMP000042,2021-10-12,2021-10-12,2021-10-13,high,P2,closed,performance,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000034,CUST000202,SUB000098,PROD006,EMP000043,2024-09-14,2024-09-14,2024-09-18,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000035,CUST000124,SUB000148,PROD001,EMP000044,2023-12-25,2023-12-25,2099-12-31,high,P2,pending_engineering,onboarding,2.0,24.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000036,CUST000008,SUB000115,PROD006,EMP000045,2023-04-12,2023-04-12,2099-12-31,high,P2,pending_engineering,bug,2.0,24.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000037,CUST000207,SUB000280,PROD003,EMP000046,2026-06-29,2026-06-29,2099-12-31,urgent,P1,open,onboarding,0.5,8.0,True,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000038,CUST000209,SUB000180,PROD006,EMP000047,2025-08-15,2025-08-15,2025-08-17,high,P2,closed,integration,2.0,24.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000039,CUST000085,SUB000041,PROD003,EMP000048,2025-02-05,2025-02-05,2099-12-31,medium,P3,pending_customer,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000040,CUST000015,SUB000270,PROD001,EMP000049,2023-12-04,2023-12-04,2099-12-31,high,P2,open,bug,2.0,24.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000041,CUST000003,SUB000128,PROD004,EMP000050,2020-11-28,2020-11-28,2020-11-29,urgent,P1,closed,how_to,0.5,8.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000042,CUST000143,SUB000283,PROD004,EMP000051,2023-11-02,2023-11-02,2099-12-31,medium,P3,escalated,renewal,8.0,72.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000043,CUST000093,SUB000014,PROD003,EMP000052,2026-05-27,2026-05-27,2026-06-10,medium,P3,closed,bug,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000044,CUST000084,SUB000210,PROD006,EMP000053,2026-06-13,2026-06-13,2026-06-14,urgent,P1,closed,bug,0.5,8.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000045,CUST000073,SUB000080,PROD005,EMP000054,2026-06-30,2026-07-01,2099-12-31,low,P4,pending_customer,how_to,24.0,120.0,True,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000046,CUST000124,SUB000006,PROD003,EMP000055,2026-04-28,2026-04-28,2026-05-12,medium,P3,closed,integration,8.0,72.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000047,CUST000170,SUB000117,PROD006,EMP000056,2025-07-27,2025-07-27,2025-07-28,high,P2,closed,billing,2.0,24.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000048,CUST000150,SUB000232,PROD002,EMP000057,2025-04-16,2025-04-16,2099-12-31,medium,P3,new,integration,8.0,72.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000049,CUST000189,SUB000247,PROD004,EMP000058,2023-10-04,2023-10-05,2023-10-09,low,P4,closed,performance,24.0,120.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000050,CUST000133,SUB000010,PROD005,EMP000059,2025-03-06,2025-03-06,2025-03-10,medium,P3,closed,integration,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000051,CUST000167,SUB000069,PROD005,EMP000060,2024-07-30,2024-07-30,2024-08-12,low,P4,closed,onboarding,24.0,120.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000052,CUST000152,SUB000267,PROD005,EMP000061,2025-11-29,2025-11-30,2025-12-22,low,P4,closed,bug,24.0,120.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000053,CUST000085,SUB000213,PROD004,EMP000062,2024-08-04,2024-08-04,2024-08-05,urgent,P1,closed,how_to,0.5,8.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000054,CUST000179,SUB000269,PROD002,EMP000063,2025-06-18,2025-06-18,2025-07-08,low,P4,closed,how_to,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000055,CUST000045,SUB000020,PROD004,EMP000064,2026-05-05,2026-05-06,2099-12-31,low,P4,pending_engineering,integration,24.0,120.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000056,CUST000124,SUB000164,PROD002,EMP000065,2024-11-08,2024-11-08,2024-11-21,medium,P3,closed,integration,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000057,CUST000207,SUB000081,PROD003,EMP000066,2026-06-26,2026-06-26,2099-12-31,medium,P3,open,how_to,8.0,72.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000058,CUST000137,SUB000019,PROD002,EMP000067,2022-04-12,2022-04-13,2022-05-06,low,P4,closed,bug,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000059,CUST000184,SUB000187,PROD003,EMP000068,2023-08-13,2023-08-14,2099-12-31,low,P4,pending_engineering,bug,24.0,120.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000060,CUST000022,SUB000141,PROD003,EMP000069,2026-05-02,2026-05-02,2026-05-11,medium,P3,closed,onboarding,8.0,72.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000061,CUST000189,SUB000241,PROD004,EMP000070,2023-09-11,2023-09-11,2023-09-30,low,P4,closed,billing,24.0,120.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000062,CUST000150,SUB000074,PROD002,EMP000071,2025-05-22,2025-05-22,2025-05-23,critical,P1,closed,performance,0.5,8.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000063,CUST000085,SUB000264,PROD003,EMP000072,2023-10-04,2023-10-04,2023-10-05,high,P2,closed,how_to,2.0,24.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000064,CUST000031,SUB000088,PROD001,EMP000073,2026-03-10,2026-03-10,2026-03-11,medium,P3,closed,bug,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000065,CUST000172,SUB000103,PROD004,EMP000074,2026-06-30,2026-06-30,2099-12-31,urgent,P1,pending_customer,bug,0.5,8.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000066,CUST000096,SUB000061,PROD006,EMP000075,2025-10-01,2025-10-01,2025-10-18,low,P4,closed,bug,24.0,120.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000067,CUST000031,SUB000088,PROD001,EMP000076,2026-03-26,2026-03-27,2026-04-10,low,P4,closed,integration,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000068,CUST000041,SUB000089,PROD005,EMP000077,2025-08-30,2025-08-30,2025-09-01,high,P2,closed,bug,2.0,24.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000069,CUST000025,SUB000005,PROD006,EMP000078,2023-06-09,2023-06-09,2099-12-31,high,P2,open,billing,2.0,24.0,True,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000070,CUST000085,SUB000240,PROD002,EMP000079,2026-01-05,2026-01-05,2026-01-06,urgent,P1,closed,integration,0.5,8.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000071,CUST000047,SUB000027,PROD001,EMP000080,2022-06-18,2022-06-18,2099-12-31,high,P2,open,integration,2.0,24.0,True,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000072,CUST000209,SUB000234,PROD004,EMP000081,2024-08-29,2024-08-29,2024-08-30,high,P2,closed,onboarding,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000073,CUST000076,SUB000078,PROD006,EMP000082,2025-12-19,2025-12-19,2099-12-31,medium,P3,resolved,how_to,8.0,72.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000074,CUST000189,SUB000247,PROD004,EMP000083,2024-10-09,2024-10-09,2024-10-22,medium,P3,closed,performance,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000075,CUST000085,SUB000031,PROD002,EMP000084,2025-09-10,2025-09-11,2099-12-31,low,P4,open,security,24.0,120.0,True,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000076,CUST000024,SUB000084,PROD003,EMP000085,2025-11-12,2025-11-12,2099-12-31,medium,P3,pending_customer,renewal,8.0,72.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000077,CUST000172,SUB000033,PROD004,EMP000086,2026-06-24,2026-06-24,2099-12-31,medium,P3,open,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000078,CUST000157,SUB000032,PROD002,EMP000087,2026-03-15,2026-03-15,2026-03-24,medium,P3,closed,billing,8.0,72.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000079,CUST000034,SUB000160,PROD005,EMP000088,2026-02-11,2026-02-11,2026-02-16,medium,P3,closed,performance,8.0,72.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000080,CUST000008,SUB000184,PROD006,EMP000089,2024-07-29,2024-07-29,2024-08-07,medium,P3,closed,integration,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000081,CUST000079,SUB000288,PROD004,EMP000090,2026-01-02,2026-01-02,2026-01-03,medium,P3,closed,onboarding,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000082,CUST000085,SUB000240,PROD002,EMP000091,2025-04-28,2025-04-28,2025-05-10,low,P4,closed,security,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000083,CUST000204,SUB000012,PROD002,EMP000092,2020-05-31,2020-05-31,2020-06-13,medium,P3,closed,onboarding,8.0,72.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000084,CUST000093,SUB000191,PROD006,EMP000093,2026-06-01,2026-06-01,2026-06-13,medium,P3,closed,billing,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000085,CUST000057,SUB000118,PROD005,EMP000094,2022-09-04,2022-09-04,2022-09-17,medium,P3,closed,security,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000086,CUST000055,SUB000254,PROD003,EMP000095,2025-06-13,2025-06-14,2025-06-16,low,P4,closed,performance,24.0,120.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000087,CUST000063,SUB000122,PROD006,EMP000096,2026-02-11,2026-02-11,2026-02-13,urgent,P1,closed,renewal,0.5,8.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000088,CUST000024,SUB000230,PROD003,EMP000097,2024-04-26,2024-04-27,2024-05-09,low,P4,closed,bug,24.0,120.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000089,CUST000170,SUB000223,PROD003,EMP000098,2025-02-18,2025-02-18,2025-03-12,low,P4,closed,bug,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000090,CUST000216,SUB000105,PROD005,EMP000099,2026-04-21,2026-04-21,2099-12-31,medium,P3,open,security,8.0,72.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000091,CUST000009,SUB000062,PROD002,EMP000100,2024-12-12,2024-12-13,2024-12-28,low,P4,closed,billing,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000092,CUST000195,SUB000094,PROD003,EMP000101,2023-07-07,2023-07-07,2023-07-08,critical,P1,closed,performance,0.5,8.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000093,CUST000023,SUB000275,PROD003,EMP000102,2025-12-24,2025-12-25,2026-01-12,low,P4,closed,integration,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000094,CUST000204,SUB000012,PROD002,EMP000103,2026-01-03,2026-01-03,2026-01-04,high,P2,closed,integration,2.0,24.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000095,CUST000189,SUB000176,PROD004,EMP000104,2024-05-17,2024-05-17,2099-12-31,urgent,P1,pending_engineering,renewal,0.5,8.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000096,CUST000102,SUB000166,PROD002,EMP000105,2021-08-23,2021-08-23,2021-08-25,medium,P3,closed,renewal,8.0,72.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000097,CUST000015,SUB000131,PROD001,EMP000106,2026-05-07,2026-05-07,2026-05-17,medium,P3,closed,performance,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000098,CUST000136,SUB000029,PROD002,EMP000107,2026-01-26,2026-01-26,2099-12-31,medium,P3,resolved,onboarding,8.0,72.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000099,CUST000084,SUB000242,PROD006,EMP000108,2026-03-12,2026-03-12,2026-03-14,high,P2,closed,billing,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000100,CUST000083,SUB000161,PROD004,EMP000109,2025-08-06,2025-08-06,2025-08-11,low,P4,closed,security,24.0,120.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000101,CUST000096,SUB000061,PROD006,EMP000110,2025-06-02,2025-06-02,2025-06-03,high,P2,closed,billing,2.0,24.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000102,CUST000034,SUB000071,PROD005,EMP000111,2025-06-08,2025-06-09,2025-06-15,low,P4,closed,billing,24.0,120.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000103,CUST000022,SUB000002,PROD003,EMP000112,2025-11-29,2025-11-30,2025-12-10,low,P4,closed,how_to,24.0,120.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000104,CUST000051,SUB000183,PROD003,EMP000113,2024-08-20,2024-08-21,2024-09-02,low,P4,closed,integration,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000105,CUST000165,SUB000013,PROD001,EMP000114,2025-08-15,2025-08-15,2025-08-23,low,P4,closed,integration,24.0,120.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000106,CUST000081,SUB000025,PROD003,EMP000115,2019-07-31,2019-08-01,2019-08-07,low,P4,closed,integration,24.0,120.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000107,CUST000132,SUB000156,PROD002,EMP000116,2026-05-15,2026-05-15,2026-05-24,medium,P3,closed,bug,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000108,CUST000184,SUB000194,PROD003,EMP000117,2024-11-07,2024-11-07,2024-11-12,medium,P3,closed,bug,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000109,CUST000195,SUB000175,PROD003,EMP000118,2020-08-19,2020-08-19,2099-12-31,high,P2,pending_customer,bug,2.0,24.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000110,CUST000179,SUB000269,PROD002,EMP000119,2024-10-28,2024-10-28,2024-10-29,urgent,P1,closed,bug,0.5,8.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000111,CUST000179,SUB000056,PROD006,EMP000009,2025-05-05,2025-05-05,2025-05-11,medium,P3,closed,security,8.0,72.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000112,CUST000001,SUB000095,PROD004,EMP000010,2025-06-15,2025-06-15,2025-06-19,medium,P3,closed,billing,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000113,CUST000133,SUB000281,PROD005,EMP000011,2024-03-15,2024-03-15,2024-03-29,medium,P3,closed,bug,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000114,CUST000057,SUB000118,PROD005,EMP000012,2024-10-26,2024-10-26,2024-11-07,medium,P3,closed,integration,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000115,CUST000172,SUB000033,PROD004,EMP000013,2026-06-30,2026-06-30,2099-12-31,medium,P3,pending_engineering,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000116,CUST000150,SUB000232,PROD002,EMP000014,2026-01-02,2026-01-02,2026-01-15,medium,P3,closed,billing,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000117,CUST000152,SUB000249,PROD005,EMP000015,2026-02-04,2026-02-04,2026-02-07,high,P2,closed,how_to,2.0,24.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000118,CUST000071,SUB000052,PROD006,EMP000016,2025-11-29,2025-11-29,2025-12-18,low,P4,closed,billing,24.0,120.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000119,CUST000024,SUB000084,PROD003,EMP000017,2025-08-09,2025-08-09,2025-08-21,medium,P3,closed,bug,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000120,CUST000195,SUB000179,PROD002,EMP000018,2021-12-24,2021-12-25,2022-01-04,low,P4,closed,integration,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000121,CUST000177,SUB000109,PROD003,EMP000019,2022-06-26,2022-06-26,2022-07-19,low,P4,closed,bug,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000122,CUST000055,SUB000197,PROD003,EMP000020,2026-02-19,2026-02-19,2026-02-23,medium,P3,closed,how_to,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000123,CUST000205,SUB000018,PROD002,EMP000021,2025-08-27,2025-08-28,2025-08-31,low,P4,closed,security,24.0,120.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000124,CUST000164,SUB000026,PROD003,EMP000022,2025-12-13,2025-12-14,2025-12-24,low,P4,closed,integration,24.0,120.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000125,CUST000207,SUB000280,PROD003,EMP000023,2026-06-28,2026-06-28,2099-12-31,high,P2,open,security,2.0,24.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000126,CUST000093,SUB000037,PROD006,EMP000024,2026-06-06,2026-06-06,2026-06-15,medium,P3,closed,bug,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000127,CUST000102,SUB000166,PROD002,EMP000025,2025-11-07,2025-11-07,2025-11-10,medium,P3,closed,billing,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000128,CUST000100,SUB000060,PROD006,EMP000026,2026-06-24,2026-06-24,2026-06-25,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000129,CUST000152,SUB000267,PROD005,EMP000027,2026-06-19,2026-06-19,2026-06-30,medium,P3,closed,integration,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000130,CUST000045,SUB000258,PROD006,EMP000028,2026-06-23,2026-06-23,2026-06-24,urgent,P1,closed,performance,0.5,8.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000131,CUST000213,SUB000097,PROD001,EMP000029,2026-06-07,2026-06-07,2026-06-11,medium,P3,closed,bug,8.0,72.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000132,CUST000184,SUB000113,PROD003,EMP000030,2023-06-13,2023-06-13,2099-12-31,critical,P1,escalated,how_to,0.5,8.0,True,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000133,CUST000102,SUB000075,PROD003,EMP000031,2022-04-09,2022-04-09,2022-04-20,medium,P3,closed,how_to,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000134,CUST000209,SUB000274,PROD004,EMP000032,2025-10-03,2025-10-03,2025-10-10,low,P4,closed,billing,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000135,CUST000023,SUB000039,PROD001,EMP000033,2025-11-03,2025-11-04,2099-12-31,low,P4,pending_engineering,onboarding,24.0,120.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000136,CUST000118,SUB000216,PROD005,EMP000034,2025-12-26,2025-12-26,2026-01-01,medium,P3,closed,integration,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000137,CUST000056,SUB000093,PROD006,EMP000035,2018-12-08,2018-12-08,2018-12-16,low,P4,closed,how_to,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000138,CUST000008,SUB000003,PROD006,EMP000036,2024-02-24,2024-02-24,2024-03-09,low,P4,closed,billing,24.0,120.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000139,CUST000079,SUB000035,PROD005,EMP000037,2025-05-28,2025-05-28,2025-06-08,low,P4,closed,integration,24.0,120.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000140,CUST000133,SUB000138,PROD005,EMP000038,2022-11-02,2022-11-03,2099-12-31,low,P4,open,bug,24.0,120.0,True,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000141,CUST000144,SUB000112,PROD003,EMP000039,2025-09-08,2025-09-08,2025-09-09,medium,P3,closed,performance,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000142,CUST000205,SUB000168,PROD004,EMP000040,2024-02-05,2024-02-05,2024-02-06,urgent,P1,closed,security,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000143,CUST000073,SUB000147,PROD005,EMP000041,2026-04-17,2026-04-17,2026-04-18,high,P2,closed,onboarding,2.0,24.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000144,CUST000093,SUB000014,PROD003,EMP000042,2026-04-27,2026-04-27,2099-12-31,urgent,P1,open,billing,0.5,8.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000145,CUST000172,SUB000259,PROD005,EMP000043,2024-09-07,2024-09-07,2024-09-08,urgent,P1,closed,performance,0.5,8.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000146,CUST000025,SUB000090,PROD005,EMP000044,2024-07-20,2024-07-21,2024-07-21,low,P4,closed,billing,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000147,CUST000144,SUB000112,PROD003,EMP000045,2025-12-29,2025-12-29,2026-01-16,low,P4,closed,how_to,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000148,CUST000210,SUB000251,PROD006,EMP000046,2025-07-16,2025-07-17,2025-08-07,low,P4,closed,onboarding,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000149,CUST000015,SUB000270,PROD001,EMP000047,2023-10-21,2023-10-22,2023-11-09,low,P4,closed,performance,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000150,CUST000195,SUB000300,PROD003,EMP000048,2019-01-01,2019-01-01,2099-12-31,high,P2,pending_engineering,renewal,2.0,24.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000151,CUST000184,SUB000187,PROD003,EMP000049,2023-10-13,2023-10-13,2023-10-18,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000152,CUST000184,SUB000186,PROD003,EMP000050,2020-12-05,2020-12-05,2020-12-17,medium,P3,closed,bug,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000153,CUST000077,SUB000083,PROD001,EMP000051,2026-06-11,2026-06-12,2026-06-22,low,P4,closed,performance,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000154,CUST000001,SUB000087,PROD004,EMP000052,2025-12-24,2025-12-25,2025-12-27,low,P4,closed,onboarding,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000155,CUST000024,SUB000030,PROD004,EMP000053,2026-04-05,2026-04-06,2099-12-31,low,P4,escalated,how_to,24.0,120.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000156,CUST000025,SUB000023,PROD005,EMP000054,2025-04-25,2025-04-25,2099-12-31,high,P2,pending_customer,bug,2.0,24.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000157,CUST000207,SUB000280,PROD003,EMP000055,2026-06-28,2026-06-28,2026-06-30,medium,P3,closed,bug,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000158,CUST000022,SUB000141,PROD003,EMP000056,2025-12-13,2025-12-14,2026-01-04,low,P4,closed,how_to,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000159,CUST000179,SUB000269,PROD002,EMP000057,2025-02-17,2025-02-17,2025-02-19,medium,P3,closed,billing,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000160,CUST000144,SUB000046,PROD004,EMP000058,2023-12-22,2023-12-22,2023-12-23,urgent,P1,closed,bug,0.5,8.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000161,CUST000003,SUB000128,PROD004,EMP000059,2022-07-04,2022-07-05,2022-07-25,low,P4,closed,onboarding,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000162,CUST000057,SUB000064,PROD003,EMP000060,2023-04-29,2023-04-29,2023-05-01,medium,P3,closed,performance,8.0,72.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000163,CUST000005,SUB000091,PROD004,EMP000061,2025-12-25,2025-12-26,2025-12-28,low,P4,closed,security,24.0,120.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000164,CUST000045,SUB000020,PROD004,EMP000062,2026-03-26,2026-03-26,2026-03-30,high,P2,closed,billing,2.0,24.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000165,CUST000024,SUB000030,PROD004,EMP000063,2026-06-06,2026-06-06,2099-12-31,high,P2,pending_engineering,how_to,2.0,24.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000166,CUST000205,SUB000185,PROD004,EMP000064,2022-07-09,2022-07-09,2099-12-31,high,P2,pending_engineering,performance,2.0,24.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000167,CUST000133,SUB000233,PROD005,EMP000065,2022-08-11,2022-08-11,2022-08-14,high,P2,closed,onboarding,2.0,24.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000168,CUST000209,SUB000053,PROD004,EMP000066,2024-04-23,2024-04-23,2024-05-04,medium,P3,closed,how_to,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000169,CUST000167,SUB000069,PROD005,EMP000067,2024-03-03,2024-03-03,2024-03-07,medium,P3,closed,onboarding,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000170,CUST000202,SUB000208,PROD005,EMP000068,2024-11-29,2024-11-29,2024-11-30,medium,P3,closed,integration,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000171,CUST000025,SUB000273,PROD005,EMP000069,2020-11-27,2020-11-27,2020-11-29,high,P2,closed,onboarding,2.0,24.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000172,CUST000102,SUB000049,PROD003,EMP000070,2018-03-31,2018-03-31,2018-04-14,low,P4,closed,how_to,24.0,120.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000173,CUST000055,SUB000254,PROD003,EMP000071,2023-02-03,2023-02-03,2023-02-15,medium,P3,closed,bug,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000174,CUST000204,SUB000143,PROD003,EMP000072,2024-11-20,2024-11-20,2024-12-02,medium,P3,closed,how_to,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000175,CUST000216,SUB000201,PROD005,EMP000073,2024-08-29,2024-08-29,2024-08-31,critical,P1,closed,integration,0.5,8.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000176,CUST000045,SUB000020,PROD004,EMP000074,2026-06-18,2026-06-18,2026-06-22,medium,P3,closed,onboarding,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000177,CUST000150,SUB000232,PROD002,EMP000075,2025-08-07,2025-08-07,2099-12-31,medium,P3,open,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000178,CUST000084,SUB000210,PROD006,EMP000076,2026-04-22,2026-04-22,2026-04-23,urgent,P1,closed,billing,0.5,8.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000179,CUST000138,SUB000140,PROD005,EMP000077,2026-06-24,2026-06-24,2026-06-28,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000180,CUST000217,SUB000154,PROD003,EMP000078,2026-02-26,2026-02-26,2026-02-28,high,P2,closed,integration,2.0,24.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000181,CUST000150,SUB000074,PROD002,EMP000079,2025-09-01,2025-09-01,2099-12-31,high,P2,open,bug,2.0,24.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000182,CUST000137,SUB000151,PROD002,EMP000080,2022-03-13,2022-03-14,2022-04-02,low,P4,closed,bug,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000183,CUST000063,SUB000036,PROD002,EMP000081,2025-11-20,2025-11-20,2025-11-26,medium,P3,closed,performance,8.0,72.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000184,CUST000088,SUB000130,PROD002,EMP000082,2026-06-17,2026-06-17,2026-06-18,medium,P3,closed,performance,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000185,CUST000056,SUB000198,PROD006,EMP000083,2024-01-01,2024-01-01,2024-01-05,low,P4,closed,integration,24.0,120.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000186,CUST000150,SUB000232,PROD002,EMP000084,2025-11-19,2025-11-19,2025-11-23,high,P2,closed,integration,2.0,24.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000187,CUST000031,SUB000125,PROD001,EMP000085,2026-04-07,2026-04-08,2026-04-29,low,P4,closed,performance,24.0,120.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000188,CUST000055,SUB000197,PROD003,EMP000086,2025-04-09,2025-04-09,2099-12-31,low,P4,pending_engineering,integration,24.0,120.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000189,CUST000150,SUB000074,PROD002,EMP000087,2026-06-06,2026-06-06,2026-06-07,medium,P3,closed,performance,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000190,CUST000093,SUB000191,PROD006,EMP000088,2026-06-05,2026-06-05,2026-06-06,critical,P1,closed,onboarding,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000191,CUST000137,SUB000101,PROD002,EMP000089,2021-11-05,2021-11-05,2021-11-08,high,P2,closed,bug,2.0,24.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000192,CUST000194,SUB000028,PROD006,EMP000090,2026-01-09,2026-01-09,2099-12-31,medium,P3,open,how_to,8.0,72.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000193,CUST000217,SUB000040,PROD001,EMP000091,2026-04-27,2026-04-27,2026-05-01,high,P2,closed,performance,2.0,24.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000194,CUST000170,SUB000034,PROD006,EMP000092,2025-07-08,2025-07-08,2025-07-13,high,P2,closed,performance,2.0,24.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000195,CUST000133,SUB000138,PROD005,EMP000093,2021-08-20,2021-08-21,2021-09-06,low,P4,closed,renewal,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000196,CUST000189,SUB000067,PROD004,EMP000094,2025-07-13,2025-07-13,2025-07-22,medium,P3,closed,bug,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000197,CUST000136,SUB000092,PROD005,EMP000095,2026-05-27,2026-05-27,2026-05-28,high,P2,closed,performance,2.0,24.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000198,CUST000063,SUB000202,PROD006,EMP000096,2026-02-21,2026-02-21,2026-02-23,high,P2,closed,how_to,2.0,24.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000199,CUST000219,SUB000291,PROD006,EMP000097,2026-01-23,2026-01-23,2026-01-31,medium,P3,closed,security,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000200,CUST000207,SUB000081,PROD003,EMP000098,2026-06-26,2026-06-26,2099-12-31,high,P2,pending_engineering,bug,2.0,24.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000201,CUST000077,SUB000083,PROD001,EMP000099,2026-06-06,2026-06-06,2026-06-12,medium,P3,closed,billing,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000202,CUST000047,SUB000170,PROD001,EMP000100,2026-03-06,2026-03-06,2026-03-20,low,P4,closed,security,24.0,120.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000203,CUST000196,SUB000282,PROD005,EMP000101,2024-09-19,2024-09-19,2024-09-20,high,P2,closed,bug,2.0,24.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000204,CUST000063,SUB000202,PROD006,EMP000102,2026-06-19,2026-06-19,2026-06-30,low,P4,closed,performance,24.0,120.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000205,CUST000085,SUB000145,PROD003,EMP000103,2022-08-28,2022-08-28,2022-08-31,high,P2,closed,onboarding,2.0,24.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000206,CUST000082,SUB000110,PROD001,EMP000104,2025-12-17,2025-12-17,2025-12-18,medium,P3,closed,integration,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000207,CUST000216,SUB000226,PROD001,EMP000105,2024-01-14,2024-01-14,2024-01-25,medium,P3,closed,how_to,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000208,CUST000172,SUB000103,PROD004,EMP000106,2026-06-24,2026-06-24,2026-06-30,medium,P3,closed,onboarding,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000209,CUST000205,SUB000129,PROD004,EMP000107,2023-08-25,2023-08-26,2023-09-08,low,P4,closed,bug,24.0,120.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000210,CUST000196,SUB000172,PROD005,EMP000108,2018-07-11,2018-07-11,2018-07-26,low,P4,closed,performance,24.0,120.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000211,CUST000170,SUB000223,PROD003,EMP000109,2026-05-27,2026-05-27,2099-12-31,high,P2,open,onboarding,2.0,24.0,True,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000212,CUST000196,SUB000172,PROD005,EMP000110,2020-04-01,2020-04-01,2099-12-31,low,P4,resolved,bug,24.0,120.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000213,CUST000202,SUB000098,PROD006,EMP000111,2023-07-21,2023-07-21,2023-07-22,high,P2,closed,integration,2.0,24.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000214,CUST000172,SUB000103,PROD004,EMP000112,2026-06-20,2026-06-20,2026-06-25,medium,P3,closed,integration,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000215,CUST000209,SUB000205,PROD004,EMP000113,2024-08-17,2024-08-17,2024-08-18,urgent,P1,closed,billing,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000216,CUST000041,SUB000174,PROD005,EMP000114,2024-12-23,2024-12-23,2099-12-31,medium,P3,open,integration,8.0,72.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000217,CUST000136,SUB000029,PROD002,EMP000115,2026-04-02,2026-04-02,2099-12-31,medium,P3,open,billing,8.0,72.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000218,CUST000083,SUB000182,PROD005,EMP000116,2025-08-24,2025-08-24,2025-08-25,medium,P3,closed,bug,8.0,72.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000219,CUST000210,SUB000251,PROD006,EMP000117,2023-08-22,2023-08-22,2023-08-28,medium,P3,closed,integration,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000220,CUST000205,SUB000018,PROD002,EMP000118,2025-09-27,2025-09-27,2099-12-31,medium,P3,pending_customer,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000221,CUST000138,SUB000121,PROD005,EMP000119,2023-01-18,2023-01-18,2023-01-28,medium,P3,closed,how_to,8.0,72.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000222,CUST000024,SUB000230,PROD003,EMP000009,2023-10-06,2023-10-06,2099-12-31,high,P2,open,how_to,2.0,24.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000223,CUST000083,SUB000161,PROD004,EMP000010,2026-05-07,2026-05-07,2026-05-19,medium,P3,closed,bug,8.0,72.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000224,CUST000196,SUB000163,PROD005,EMP000011,2020-06-20,2020-06-20,2099-12-31,medium,P3,resolved,how_to,8.0,72.0,True,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000225,CUST000124,SUB000144,PROD002,EMP000012,2021-06-25,2021-06-26,2099-12-31,low,P4,new,integration,24.0,120.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000226,CUST000118,SUB000216,PROD005,EMP000013,2026-06-05,2026-06-05,2026-06-07,high,P2,closed,how_to,2.0,24.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000227,CUST000093,SUB000191,PROD006,EMP000014,2026-06-12,2026-06-13,2099-12-31,low,P4,pending_customer,how_to,24.0,120.0,True,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000228,CUST000189,SUB000176,PROD004,EMP000015,2025-09-19,2025-09-19,2099-12-31,high,P2,resolved,integration,2.0,24.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000229,CUST000085,SUB000213,PROD004,EMP000016,2026-02-06,2026-02-06,2026-02-10,medium,P3,closed,how_to,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000230,CUST000045,SUB000258,PROD006,EMP000017,2026-03-05,2026-03-05,2026-03-13,medium,P3,closed,performance,8.0,72.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000231,CUST000144,SUB000046,PROD004,EMP000018,2025-11-15,2025-11-15,2099-12-31,critical,P1,pending_customer,integration,0.5,8.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000232,CUST000079,SUB000288,PROD004,EMP000019,2024-04-14,2024-04-14,2024-04-15,high,P2,closed,security,2.0,24.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000233,CUST000202,SUB000155,PROD002,EMP000020,2025-06-22,2025-06-22,2025-06-25,high,P2,closed,billing,2.0,24.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000234,CUST000209,SUB000205,PROD004,EMP000021,2025-08-28,2025-08-29,2025-09-12,low,P4,closed,renewal,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000235,CUST000050,SUB000057,PROD005,EMP000022,2026-03-05,2026-03-05,2026-03-09,medium,P3,closed,how_to,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000236,CUST000025,SUB000100,PROD005,EMP000023,2022-10-24,2022-10-25,2022-11-07,low,P4,closed,integration,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000237,CUST000205,SUB000018,PROD002,EMP000024,2026-05-01,2026-05-01,2026-05-02,critical,P1,closed,how_to,0.5,8.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000238,CUST000217,SUB000154,PROD003,EMP000025,2026-02-25,2026-02-25,2026-03-03,medium,P3,closed,performance,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000239,CUST000196,SUB000282,PROD005,EMP000026,2020-02-14,2020-02-14,2099-12-31,critical,P1,pending_engineering,security,0.5,8.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000240,CUST000093,SUB000014,PROD003,EMP000027,2026-06-17,2026-06-17,2026-06-30,medium,P3,closed,onboarding,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000241,CUST000100,SUB000149,PROD001,EMP000028,2026-05-04,2026-05-04,2099-12-31,medium,P3,open,billing,8.0,72.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000242,CUST000213,SUB000097,PROD001,EMP000029,2026-05-17,2026-05-17,2026-05-21,high,P2,closed,how_to,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000243,CUST000124,SUB000144,PROD002,EMP000030,2024-08-29,2024-08-29,2024-08-30,urgent,P1,closed,billing,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000244,CUST000045,SUB000020,PROD004,EMP000031,2026-05-08,2026-05-08,2099-12-31,medium,P3,open,performance,8.0,72.0,True,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000245,CUST000041,SUB000089,PROD005,EMP000032,2024-05-15,2024-05-15,2099-12-31,high,P2,pending_engineering,onboarding,2.0,24.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000246,CUST000170,SUB000034,PROD006,EMP000033,2025-12-16,2025-12-16,2025-12-22,medium,P3,closed,security,8.0,72.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000247,CUST000118,SUB000216,PROD005,EMP000034,2026-02-23,2026-02-24,2099-12-31,low,P4,pending_customer,integration,24.0,120.0,True,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000248,CUST000205,SUB000168,PROD004,EMP000035,2023-10-09,2023-10-09,2023-10-11,high,P2,closed,onboarding,2.0,24.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000249,CUST000213,SUB000097,PROD001,EMP000036,2026-05-18,2026-05-18,2099-12-31,low,P4,pending_engineering,how_to,24.0,120.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000250,CUST000184,SUB000194,PROD003,EMP000037,2024-07-03,2024-07-03,2024-07-04,critical,P1,closed,how_to,0.5,8.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000251,CUST000107,SUB000072,PROD001,EMP000038,2025-07-01,2025-07-01,2025-07-02,critical,P1,closed,how_to,0.5,8.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000252,CUST000003,SUB000128,PROD004,EMP000039,2021-08-16,2021-08-16,2021-08-17,medium,P3,closed,billing,8.0,72.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000253,CUST000177,SUB000136,PROD001,EMP000040,2020-09-09,2020-09-09,2099-12-31,low,P4,open,integration,24.0,120.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000254,CUST000201,SUB000200,PROD001,EMP000041,2026-04-23,2026-04-23,2026-05-02,medium,P3,closed,integration,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000255,CUST000189,SUB000127,PROD004,EMP000042,2024-09-07,2024-09-07,2024-09-08,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000256,CUST000205,SUB000099,PROD004,EMP000043,2025-05-11,2025-05-12,2025-06-02,low,P4,closed,integration,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000257,CUST000136,SUB000092,PROD005,EMP000044,2025-12-31,2025-12-31,2026-01-03,high,P2,closed,bug,2.0,24.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000258,CUST000096,SUB000061,PROD006,EMP000045,2026-03-08,2026-03-08,2099-12-31,low,P4,open,performance,24.0,120.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000259,CUST000209,SUB000173,PROD004,EMP000046,2025-10-24,2025-10-25,2025-10-25,low,P4,closed,how_to,24.0,120.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000260,CUST000189,SUB000067,PROD004,EMP000047,2025-10-22,2025-10-22,2025-10-23,high,P2,closed,onboarding,2.0,24.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000261,CUST000083,SUB000161,PROD004,EMP000048,2026-01-11,2026-01-11,2099-12-31,medium,P3,pending_engineering,how_to,8.0,72.0,True,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000262,CUST000008,SUB000184,PROD006,EMP000049,2024-01-20,2024-01-20,2099-12-31,high,P2,resolved,billing,2.0,24.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000263,CUST000210,SUB000251,PROD006,EMP000050,2024-05-10,2024-05-10,2024-05-16,medium,P3,closed,bug,8.0,72.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000264,CUST000093,SUB000296,PROD001,EMP000051,2026-06-29,2026-06-29,2099-12-31,critical,P1,new,how_to,0.5,8.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000265,CUST000102,SUB000166,PROD002,EMP000052,2026-02-25,2026-02-25,2026-03-07,medium,P3,closed,renewal,8.0,72.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000266,CUST000137,SUB000101,PROD002,EMP000053,2024-04-22,2024-04-22,2024-04-23,medium,P3,closed,how_to,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000267,CUST000124,SUB000006,PROD003,EMP000054,2026-01-13,2026-01-13,2026-01-16,high,P2,closed,how_to,2.0,24.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000268,CUST000216,SUB000201,PROD005,EMP000055,2025-07-19,2025-07-19,2025-08-02,low,P4,closed,billing,24.0,120.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000269,CUST000133,SUB000138,PROD005,EMP000056,2021-12-23,2021-12-23,2021-12-26,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000270,CUST000050,SUB000245,PROD005,EMP000057,2026-05-01,2026-05-01,2026-05-04,medium,P3,closed,integration,8.0,72.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000271,CUST000209,SUB000132,PROD006,EMP000058,2024-06-12,2024-06-12,2024-06-14,urgent,P1,closed,bug,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000272,CUST000217,SUB000154,PROD003,EMP000059,2026-04-16,2026-04-16,2026-04-27,medium,P3,closed,onboarding,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000273,CUST000093,SUB000014,PROD003,EMP000060,2026-05-11,2026-05-11,2026-05-13,medium,P3,closed,integration,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000274,CUST000100,SUB000149,PROD001,EMP000061,2025-04-05,2025-04-05,2025-04-16,medium,P3,closed,how_to,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000275,CUST000172,SUB000259,PROD005,EMP000062,2024-04-01,2024-04-01,2024-04-12,medium,P3,closed,performance,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000276,CUST000157,SUB000295,PROD001,EMP000063,2026-02-06,2026-02-06,2026-02-20,medium,P3,closed,billing,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000277,CUST000107,SUB000108,PROD004,EMP000064,2025-08-28,2025-08-29,2099-12-31,low,P4,open,how_to,24.0,120.0,True,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000278,CUST000041,SUB000174,PROD005,EMP000065,2025-10-03,2025-10-03,2025-10-04,critical,P1,closed,security,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000279,CUST000084,SUB000086,PROD006,EMP000066,2026-06-08,2026-06-09,2026-06-10,low,P4,closed,performance,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000280,CUST000001,SUB000095,PROD004,EMP000067,2025-11-12,2025-11-12,2025-11-21,low,P4,closed,onboarding,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000281,CUST000175,SUB000022,PROD002,EMP000068,2026-04-02,2026-04-02,2099-12-31,medium,P3,pending_customer,performance,8.0,72.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000282,CUST000107,SUB000203,PROD001,EMP000069,2024-03-28,2024-03-28,2024-03-29,medium,P3,closed,security,8.0,72.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000283,CUST000084,SUB000242,PROD006,EMP000070,2026-05-13,2026-05-14,2099-12-31,low,P4,resolved,integration,24.0,120.0,True,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000284,CUST000205,SUB000129,PROD004,EMP000071,2024-04-05,2024-04-05,2024-04-06,urgent,P1,closed,performance,0.5,8.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000285,CUST000209,SUB000274,PROD004,EMP000072,2025-07-03,2025-07-03,2025-07-13,medium,P3,closed,integration,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000286,CUST000005,SUB000073,PROD001,EMP000073,2026-04-26,2026-04-26,2099-12-31,medium,P3,new,how_to,8.0,72.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000287,CUST000184,SUB000113,PROD003,EMP000074,2023-11-27,2023-11-27,2023-11-28,urgent,P1,closed,security,0.5,8.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000288,CUST000204,SUB000231,PROD002,EMP000075,2020-09-08,2020-09-08,2020-09-13,medium,P3,closed,integration,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000289,CUST000219,SUB000291,PROD006,EMP000076,2025-01-05,2025-01-05,2025-01-09,high,P2,closed,billing,2.0,24.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000290,CUST000063,SUB000036,PROD002,EMP000077,2025-11-28,2025-11-28,2025-12-04,medium,P3,closed,bug,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000291,CUST000184,SUB000186,PROD003,EMP000078,2022-08-27,2022-08-27,2022-09-10,low,P4,closed,integration,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000292,CUST000195,SUB000179,PROD002,EMP000079,2022-03-28,2022-03-28,2022-04-04,medium,P3,closed,integration,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000293,CUST000084,SUB000086,PROD006,EMP000080,2026-03-14,2026-03-14,2026-03-15,urgent,P1,closed,how_to,0.5,8.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000294,CUST000170,SUB000034,PROD006,EMP000081,2026-01-21,2026-01-21,2026-01-22,critical,P1,closed,bug,0.5,8.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000295,CUST000196,SUB000282,PROD005,EMP000082,2022-10-06,2022-10-06,2022-10-18,medium,P3,closed,security,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000296,CUST000189,SUB000241,PROD004,EMP000083,2025-11-24,2025-11-25,2025-12-17,low,P4,closed,renewal,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000297,CUST000056,SUB000058,PROD005,EMP000084,2023-06-30,2023-06-30,2023-07-21,low,P4,closed,onboarding,24.0,120.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000298,CUST000050,SUB000245,PROD005,EMP000085,2026-05-07,2026-05-07,2026-05-15,medium,P3,closed,integration,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000299,CUST000081,SUB000025,PROD003,EMP000086,2018-08-06,2018-08-06,2018-08-12,medium,P3,closed,integration,8.0,72.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000300,CUST000100,SUB000215,PROD005,EMP000087,2026-06-13,2026-06-13,2026-06-14,medium,P3,closed,integration,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000301,CUST000008,SUB000184,PROD006,EMP000088,2024-07-15,2024-07-16,2099-12-31,low,P4,open,bug,24.0,120.0,True,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000302,CUST000189,SUB000176,PROD004,EMP000089,2024-11-17,2024-11-18,2024-12-06,low,P4,closed,integration,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000303,CUST000202,SUB000248,PROD002,EMP000090,2023-02-20,2023-02-20,2023-02-21,urgent,P1,closed,bug,0.5,8.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000304,CUST000105,SUB000221,PROD001,EMP000091,2026-03-21,2026-03-22,2026-03-25,low,P4,closed,performance,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000305,CUST000025,SUB000090,PROD005,EMP000092,2023-07-24,2023-07-24,2023-07-25,urgent,P1,closed,integration,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000306,CUST000209,SUB000173,PROD004,EMP000093,2025-04-16,2025-04-16,2025-04-17,high,P2,closed,bug,2.0,24.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000307,CUST000001,SUB000228,PROD005,EMP000094,2021-09-05,2021-09-05,2021-09-19,medium,P3,closed,how_to,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000308,CUST000085,SUB000041,PROD003,EMP000095,2023-10-23,2023-10-23,2099-12-31,high,P2,pending_customer,bug,2.0,24.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000309,CUST000023,SUB000039,PROD001,EMP000096,2025-10-03,2025-10-03,2025-10-07,medium,P3,closed,how_to,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000310,CUST000177,SUB000250,PROD003,EMP000097,2021-08-28,2021-08-28,2021-09-06,low,P4,closed,security,24.0,120.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000311,CUST000217,SUB000040,PROD001,EMP000098,2025-12-19,2025-12-19,2099-12-31,medium,P3,resolved,integration,8.0,72.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000312,CUST000055,SUB000254,PROD003,EMP000099,2021-11-05,2021-11-05,2021-11-06,medium,P3,closed,how_to,8.0,72.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000313,CUST000107,SUB000203,PROD001,EMP000100,2025-05-29,2025-05-30,2025-06-18,low,P4,closed,bug,24.0,120.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000314,CUST000025,SUB000100,PROD005,EMP000101,2024-09-12,2024-09-12,2024-09-14,high,P2,closed,bug,2.0,24.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000315,CUST000216,SUB000201,PROD005,EMP000102,2024-09-18,2024-09-19,2024-10-03,low,P4,closed,renewal,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000316,CUST000025,SUB000265,PROD006,EMP000103,2023-08-13,2023-08-13,2023-08-17,high,P2,closed,renewal,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000317,CUST000179,SUB000056,PROD006,EMP000104,2026-06-26,2026-06-26,2026-06-29,high,P2,closed,bug,2.0,24.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000318,CUST000084,SUB000242,PROD006,EMP000105,2026-04-20,2026-04-20,2026-04-22,medium,P3,closed,bug,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000319,CUST000100,SUB000149,PROD001,EMP000106,2025-11-30,2025-11-30,2099-12-31,medium,P3,pending_engineering,integration,8.0,72.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000320,CUST000209,SUB000180,PROD006,EMP000107,2024-08-13,2024-08-14,2024-08-20,low,P4,closed,bug,24.0,120.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000321,CUST000202,SUB000155,PROD002,EMP000108,2022-07-07,2022-07-07,2099-12-31,high,P2,open,performance,2.0,24.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000322,CUST000056,SUB000198,PROD006,EMP000109,2023-11-25,2023-11-26,2023-12-13,low,P4,closed,how_to,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000323,CUST000085,SUB000145,PROD003,EMP000110,2024-05-05,2024-05-06,2024-05-24,low,P4,closed,billing,24.0,120.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000324,CUST000194,SUB000028,PROD006,EMP000111,2026-06-21,2026-06-21,2026-06-30,medium,P3,closed,integration,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000325,CUST000077,SUB000083,PROD001,EMP000112,2026-06-11,2026-06-11,2026-06-12,critical,P1,closed,bug,0.5,8.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000326,CUST000179,SUB000269,PROD002,EMP000113,2026-01-12,2026-01-12,2026-01-13,urgent,P1,closed,performance,0.5,8.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000327,CUST000124,SUB000006,PROD003,EMP000114,2024-01-11,2024-01-12,2024-01-30,low,P4,closed,onboarding,24.0,120.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000328,CUST000034,SUB000111,PROD005,EMP000115,2024-07-06,2024-07-06,2024-07-07,urgent,P1,closed,billing,0.5,8.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000329,CUST000083,SUB000182,PROD005,EMP000116,2025-09-06,2025-09-06,2099-12-31,low,P4,open,integration,24.0,120.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000330,CUST000205,SUB000168,PROD004,EMP000117,2023-01-07,2023-01-07,2023-01-11,high,P2,closed,bug,2.0,24.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000331,CUST000189,SUB000067,PROD004,EMP000118,2023-05-29,2023-05-29,2099-12-31,high,P2,pending_engineering,performance,2.0,24.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000332,CUST000122,SUB000204,PROD005,EMP000119,2026-06-30,2026-07-01,2099-12-31,low,P4,resolved,bug,24.0,120.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000333,CUST000177,SUB000287,PROD001,EMP000009,2024-10-21,2024-10-22,2024-11-08,low,P4,closed,bug,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000334,CUST000132,SUB000133,PROD002,EMP000010,2026-02-27,2026-02-27,2099-12-31,critical,P1,resolved,bug,0.5,8.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000335,CUST000144,SUB000285,PROD004,EMP000011,2024-10-11,2024-10-11,2024-10-14,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000336,CUST000102,SUB000255,PROD006,EMP000012,2020-10-12,2020-10-12,2020-10-26,medium,P3,closed,renewal,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000337,CUST000122,SUB000268,PROD005,EMP000013,2026-06-23,2026-06-23,2099-12-31,critical,P1,pending_engineering,performance,0.5,8.0,True,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000338,CUST000025,SUB000023,PROD005,EMP000014,2023-08-13,2023-08-13,2099-12-31,medium,P3,resolved,integration,8.0,72.0,True,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000339,CUST000216,SUB000085,PROD001,EMP000015,2024-09-13,2024-09-13,2099-12-31,urgent,P1,open,onboarding,0.5,8.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000340,CUST000003,SUB000055,PROD004,EMP000016,2023-04-13,2023-04-13,2023-04-19,medium,P3,closed,integration,8.0,72.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000341,CUST000137,SUB000101,PROD002,EMP000017,2023-07-23,2023-07-24,2023-08-08,low,P4,closed,bug,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000342,CUST000172,SUB000259,PROD005,EMP000018,2025-04-07,2025-04-07,2025-04-30,low,P4,closed,bug,24.0,120.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000343,CUST000031,SUB000088,PROD001,EMP000019,2026-06-25,2026-06-25,2026-06-30,low,P4,closed,how_to,24.0,120.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000344,CUST000118,SUB000007,PROD005,EMP000020,2026-04-02,2026-04-02,2026-04-03,critical,P1,closed,onboarding,0.5,8.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000345,CUST000105,SUB000221,PROD001,EMP000021,2025-11-13,2025-11-14,2025-11-27,low,P4,closed,billing,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000346,CUST000196,SUB000298,PROD003,EMP000022,2025-04-21,2025-04-22,2025-05-02,low,P4,closed,onboarding,24.0,120.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000347,CUST000202,SUB000106,PROD005,EMP000023,2024-12-30,2024-12-30,2025-01-06,low,P4,closed,security,24.0,120.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000348,CUST000079,SUB000035,PROD005,EMP000024,2026-01-23,2026-01-23,2099-12-31,medium,P3,pending_customer,integration,8.0,72.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000349,CUST000073,SUB000147,PROD005,EMP000025,2026-02-28,2026-03-01,2026-03-09,low,P4,closed,onboarding,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000350,CUST000105,SUB000126,PROD001,EMP000026,2026-03-13,2026-03-13,2026-03-26,medium,P3,closed,integration,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000351,CUST000102,SUB000219,PROD006,EMP000027,2021-11-22,2021-11-22,2099-12-31,medium,P3,resolved,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000352,CUST000150,SUB000232,PROD002,EMP000028,2025-05-08,2025-05-08,2025-05-17,medium,P3,closed,billing,8.0,72.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000353,CUST000205,SUB000238,PROD002,EMP000029,2025-12-24,2025-12-24,2025-12-27,high,P2,closed,performance,2.0,24.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000354,CUST000132,SUB000050,PROD002,EMP000030,2026-03-03,2026-03-03,2099-12-31,medium,P3,open,bug,8.0,72.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000355,CUST000047,SUB000170,PROD001,EMP000031,2025-11-12,2025-11-12,2025-11-24,medium,P3,closed,onboarding,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000356,CUST000150,SUB000124,PROD002,EMP000032,2026-05-04,2026-05-04,2099-12-31,medium,P3,pending_customer,integration,8.0,72.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000357,CUST000102,SUB000255,PROD006,EMP000033,2020-09-22,2020-09-22,2099-12-31,urgent,P1,open,bug,0.5,8.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000358,CUST000209,SUB000205,PROD004,EMP000034,2024-12-27,2024-12-27,2024-12-28,critical,P1,closed,performance,0.5,8.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000359,CUST000204,SUB000231,PROD002,EMP000035,2022-03-17,2022-03-17,2022-03-21,high,P2,closed,bug,2.0,24.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000360,CUST000164,SUB000026,PROD003,EMP000036,2026-02-12,2026-02-12,2026-02-18,medium,P3,closed,how_to,8.0,72.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000361,CUST000076,SUB000078,PROD006,EMP000037,2025-04-21,2025-04-21,2025-04-29,medium,P3,closed,how_to,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000362,CUST000050,SUB000245,PROD005,EMP000038,2026-03-09,2026-03-09,2026-03-10,high,P2,closed,renewal,2.0,24.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000363,CUST000172,SUB000033,PROD004,EMP000039,2026-06-25,2026-06-25,2026-06-29,medium,P3,closed,bug,8.0,72.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000364,CUST000205,SUB000099,PROD004,EMP000040,2025-07-05,2025-07-05,2025-07-13,medium,P3,closed,how_to,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000365,CUST000023,SUB000275,PROD003,EMP000041,2026-04-25,2026-04-25,2026-04-26,critical,P1,closed,renewal,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000366,CUST000216,SUB000105,PROD005,EMP000042,2025-05-21,2025-05-21,2025-05-30,medium,P3,closed,onboarding,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000367,CUST000098,SUB000042,PROD004,EMP000043,2025-04-25,2025-04-25,2099-12-31,medium,P3,pending_engineering,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000368,CUST000008,SUB000003,PROD006,EMP000044,2026-03-21,2026-03-21,2099-12-31,urgent,P1,open,security,0.5,8.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000369,CUST000205,SUB000185,PROD004,EMP000045,2023-02-01,2023-02-01,2023-02-03,medium,P3,closed,integration,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000370,CUST000124,SUB000148,PROD001,EMP000046,2025-03-28,2025-03-29,2025-04-16,low,P4,closed,how_to,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000371,CUST000076,SUB000078,PROD006,EMP000047,2025-07-10,2025-07-10,2025-07-20,low,P4,closed,bug,24.0,120.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000372,CUST000085,SUB000031,PROD002,EMP000048,2026-06-13,2026-06-13,2026-06-27,medium,P3,closed,how_to,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000373,CUST000213,SUB000271,PROD001,EMP000049,2026-06-27,2026-06-27,2026-06-30,medium,P3,closed,bug,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000374,CUST000079,SUB000253,PROD005,EMP000050,2026-04-09,2026-04-09,2099-12-31,medium,P3,resolved,onboarding,8.0,72.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000375,CUST000118,SUB000216,PROD005,EMP000051,2026-01-27,2026-01-27,2026-01-31,low,P4,closed,bug,24.0,120.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000376,CUST000175,SUB000022,PROD002,EMP000052,2026-02-03,2026-02-03,2026-02-11,medium,P3,closed,bug,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000377,CUST000205,SUB000238,PROD002,EMP000053,2026-05-21,2026-05-21,2026-05-26,high,P2,closed,how_to,2.0,24.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000378,CUST000051,SUB000294,PROD003,EMP000054,2024-10-10,2024-10-10,2099-12-31,medium,P3,open,bug,8.0,72.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000379,CUST000189,SUB000277,PROD004,EMP000055,2024-04-21,2024-04-21,2024-05-04,medium,P3,closed,integration,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000380,CUST000213,SUB000079,PROD001,EMP000056,2026-06-15,2026-06-15,2026-06-17,medium,P3,closed,billing,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000381,CUST000209,SUB000234,PROD004,EMP000057,2025-12-08,2025-12-08,2025-12-10,critical,P1,closed,integration,0.5,8.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000382,CUST000124,SUB000102,PROD001,EMP000058,2022-11-25,2022-11-25,2022-11-29,high,P2,closed,performance,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000383,CUST000102,SUB000255,PROD006,EMP000059,2026-01-31,2026-01-31,2026-02-01,critical,P1,closed,onboarding,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000384,CUST000165,SUB000107,PROD001,EMP000060,2024-07-21,2024-07-21,2024-08-01,medium,P3,closed,bug,8.0,72.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000385,CUST000167,SUB000243,PROD005,EMP000061,2022-03-22,2022-03-22,2022-04-07,low,P4,closed,integration,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000386,CUST000088,SUB000130,PROD002,EMP000062,2026-06-25,2026-06-25,2099-12-31,low,P4,pending_engineering,performance,24.0,120.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000387,CUST000195,SUB000227,PROD003,EMP000063,2020-01-18,2020-01-18,2020-01-19,high,P2,closed,security,2.0,24.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000388,CUST000195,SUB000175,PROD003,EMP000064,2025-05-31,2025-05-31,2025-06-01,critical,P1,closed,bug,0.5,8.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000389,CUST000093,SUB000296,PROD001,EMP000065,2026-04-03,2026-04-03,2026-04-05,medium,P3,closed,bug,8.0,72.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000390,CUST000015,SUB000054,PROD001,EMP000066,2023-11-27,2023-11-27,2023-11-29,high,P2,closed,onboarding,2.0,24.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000391,CUST000170,SUB000117,PROD006,EMP000067,2025-12-13,2025-12-13,2025-12-16,high,P2,closed,integration,2.0,24.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000392,CUST000073,SUB000080,PROD005,EMP000068,2026-03-24,2026-03-24,2026-03-25,high,P2,closed,integration,2.0,24.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000393,CUST000063,SUB000114,PROD006,EMP000069,2026-01-28,2026-01-28,2026-01-29,high,P2,closed,integration,2.0,24.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000394,CUST000085,SUB000041,PROD003,EMP000070,2025-03-24,2025-03-25,2025-03-27,low,P4,closed,how_to,24.0,120.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000395,CUST000096,SUB000177,PROD006,EMP000071,2025-05-28,2025-05-28,2099-12-31,high,P2,pending_engineering,performance,2.0,24.0,True,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000396,CUST000209,SUB000205,PROD004,EMP000072,2024-04-10,2024-04-10,2099-12-31,medium,P3,pending_engineering,integration,8.0,72.0,False,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000397,CUST000132,SUB000050,PROD002,EMP000073,2026-03-24,2026-03-24,2026-03-26,high,P2,closed,bug,2.0,24.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000398,CUST000057,SUB000118,PROD005,EMP000074,2021-11-26,2021-11-26,2021-11-27,high,P2,closed,bug,2.0,24.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000399,CUST000124,SUB000239,PROD001,EMP000075,2024-09-19,2024-09-19,2024-09-20,urgent,P1,closed,integration,0.5,8.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000400,CUST000025,SUB000005,PROD006,EMP000076,2025-10-02,2025-10-02,2099-12-31,high,P2,pending_engineering,renewal,2.0,24.0,True,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000401,CUST000045,SUB000258,PROD006,EMP000077,2026-03-15,2026-03-16,2099-12-31,low,P4,resolved,integration,24.0,120.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000402,CUST000165,SUB000107,PROD001,EMP000078,2023-07-22,2023-07-23,2023-08-14,low,P4,closed,bug,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000403,CUST000164,SUB000026,PROD003,EMP000079,2026-05-05,2026-05-05,2026-05-06,high,P2,closed,bug,2.0,24.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000404,CUST000085,SUB000264,PROD003,EMP000080,2026-06-16,2026-06-16,2099-12-31,medium,P3,new,bug,8.0,72.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000405,CUST000057,SUB000118,PROD005,EMP000081,2022-12-05,2022-12-06,2022-12-23,low,P4,closed,bug,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000406,CUST000083,SUB000182,PROD005,EMP000082,2025-11-23,2025-11-23,2025-11-27,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000407,CUST000015,SUB000054,PROD001,EMP000083,2025-03-07,2025-03-07,2099-12-31,high,P2,open,how_to,2.0,24.0,True,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000408,CUST000170,SUB000034,PROD006,EMP000084,2025-04-22,2025-04-22,2025-04-24,high,P2,closed,onboarding,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000409,CUST000100,SUB000060,PROD006,EMP000085,2026-06-29,2026-06-30,2099-12-31,low,P4,pending_engineering,how_to,24.0,120.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000410,CUST000081,SUB000025,PROD003,EMP000086,2023-04-15,2023-04-15,2023-04-28,medium,P3,closed,how_to,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000411,CUST000124,SUB000164,PROD002,EMP000087,2026-04-28,2026-04-29,2099-12-31,low,P4,pending_customer,how_to,24.0,120.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000412,CUST000150,SUB000124,PROD002,EMP000088,2025-12-17,2025-12-17,2025-12-27,low,P4,closed,onboarding,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000413,CUST000071,SUB000222,PROD001,EMP000089,2026-04-06,2026-04-06,2026-04-14,medium,P3,closed,performance,8.0,72.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000414,CUST000213,SUB000279,PROD001,EMP000090,2026-05-09,2026-05-09,2026-05-14,medium,P3,closed,bug,8.0,72.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000415,CUST000041,SUB000174,PROD005,EMP000091,2024-08-21,2024-08-21,2024-08-23,low,P4,closed,performance,24.0,120.0,False,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000416,CUST000136,SUB000119,PROD005,EMP000092,2026-04-19,2026-04-19,2099-12-31,high,P2,open,bug,2.0,24.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000417,CUST000009,SUB000218,PROD002,EMP000093,2024-12-12,2024-12-12,2099-12-31,high,P2,pending_engineering,bug,2.0,24.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000418,CUST000189,SUB000067,PROD004,EMP000094,2024-04-09,2024-04-09,2024-04-19,medium,P3,closed,performance,8.0,72.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000419,CUST000124,SUB000239,PROD001,EMP000095,2025-04-26,2025-04-26,2025-04-27,critical,P1,closed,performance,0.5,8.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000420,CUST000210,SUB000024,PROD005,EMP000096,2023-10-01,2023-10-01,2023-10-12,medium,P3,closed,integration,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000421,CUST000219,SUB000291,PROD006,EMP000097,2025-10-19,2025-10-19,2025-10-20,urgent,P1,closed,how_to,0.5,8.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000422,CUST000102,SUB000272,PROD003,EMP000098,2026-05-04,2026-05-04,2026-05-24,low,P4,closed,performance,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000423,CUST000205,SUB000185,PROD004,EMP000099,2022-09-05,2022-09-06,2099-12-31,low,P4,open,integration,24.0,120.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000424,CUST000217,SUB000154,PROD003,EMP000100,2026-04-23,2026-04-23,2026-04-25,medium,P3,closed,onboarding,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000425,CUST000164,SUB000026,PROD003,EMP000101,2026-01-22,2026-01-22,2099-12-31,low,P4,pending_customer,how_to,24.0,120.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000426,CUST000001,SUB000087,PROD004,EMP000102,2026-03-09,2026-03-09,2026-03-11,high,P2,closed,security,2.0,24.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000427,CUST000100,SUB000149,PROD001,EMP000103,2026-06-28,2026-06-28,2026-06-30,medium,P3,closed,bug,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000428,CUST000096,SUB000061,PROD006,EMP000104,2026-03-22,2026-03-22,2099-12-31,critical,P1,pending_engineering,integration,0.5,8.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000429,CUST000202,SUB000155,PROD002,EMP000105,2025-05-02,2025-05-02,2099-12-31,high,P2,new,integration,2.0,24.0,False,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000430,CUST000093,SUB000037,PROD006,EMP000106,2026-06-19,2026-06-20,2026-06-28,low,P4,closed,performance,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000431,CUST000133,SUB000010,PROD005,EMP000107,2021-11-14,2021-11-14,2021-11-18,high,P2,closed,how_to,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000432,CUST000045,SUB000020,PROD004,EMP000108,2026-05-23,2026-05-24,2099-12-31,low,P4,pending_customer,integration,24.0,120.0,True,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000433,CUST000100,SUB000149,PROD001,EMP000109,2025-07-26,2025-07-26,2025-08-04,medium,P3,closed,integration,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000434,CUST000024,SUB000230,PROD003,EMP000110,2025-11-24,2025-11-25,2025-11-29,low,P4,closed,performance,24.0,120.0,False,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000435,CUST000102,SUB000272,PROD003,EMP000111,2021-11-21,2021-11-22,2099-12-31,low,P4,pending_engineering,onboarding,24.0,120.0,True,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000436,CUST000001,SUB000087,PROD004,EMP000112,2025-03-04,2025-03-04,2025-03-24,low,P4,closed,billing,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000437,CUST000084,SUB000086,PROD006,EMP000113,2026-03-21,2026-03-21,2026-03-22,urgent,P1,closed,how_to,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000438,CUST000189,SUB000247,PROD004,EMP000114,2026-05-18,2026-05-18,2026-05-20,high,P2,closed,performance,2.0,24.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000439,CUST000001,SUB000228,PROD005,EMP000115,2023-11-11,2023-11-11,2023-11-14,high,P2,closed,onboarding,2.0,24.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000440,CUST000138,SUB000140,PROD005,EMP000116,2022-10-15,2022-10-15,2022-10-28,medium,P3,closed,onboarding,8.0,72.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000441,CUST000034,SUB000160,PROD005,EMP000117,2024-03-06,2024-03-06,2099-12-31,medium,P3,pending_customer,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000442,CUST000003,SUB000128,PROD004,EMP000118,2020-03-02,2020-03-02,2020-03-16,medium,P3,closed,onboarding,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000443,CUST000055,SUB000254,PROD003,EMP000119,2022-06-02,2022-06-02,2022-06-05,high,P2,closed,bug,2.0,24.0,True,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000444,CUST000219,SUB000045,PROD006,EMP000009,2024-06-11,2024-06-11,2024-06-13,medium,P3,closed,integration,8.0,72.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000445,CUST000210,SUB000251,PROD006,EMP000010,2026-05-09,2026-05-10,2026-05-10,low,P4,closed,integration,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000446,CUST000107,SUB000108,PROD004,EMP000011,2025-04-21,2025-04-21,2025-05-02,medium,P3,closed,how_to,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000447,CUST000100,SUB000051,PROD001,EMP000012,2025-11-22,2025-11-22,2025-11-26,medium,P3,closed,integration,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000448,CUST000124,SUB000102,PROD001,EMP000013,2024-03-06,2024-03-06,2024-03-13,low,P4,closed,security,24.0,120.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000449,CUST000184,SUB000015,PROD003,EMP000014,2025-10-02,2025-10-02,2025-10-03,high,P2,closed,security,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000450,CUST000137,SUB000019,PROD002,EMP000015,2019-09-13,2019-09-13,2019-09-22,low,P4,closed,bug,24.0,120.0,False,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000451,CUST000124,SUB000148,PROD001,EMP000016,2023-11-01,2023-11-02,2099-12-31,low,P4,open,integration,24.0,120.0,True,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000452,CUST000102,SUB000272,PROD003,EMP000017,2026-01-13,2026-01-13,2026-01-21,low,P4,closed,how_to,24.0,120.0,False,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000453,CUST000031,SUB000125,PROD001,EMP000018,2026-03-06,2026-03-06,2099-12-31,urgent,P1,new,renewal,0.5,8.0,True,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000454,CUST000096,SUB000061,PROD006,EMP000019,2026-01-22,2026-01-22,2026-01-23,critical,P1,closed,bug,0.5,8.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000455,CUST000144,SUB000142,PROD004,EMP000020,2026-04-29,2026-04-30,2026-05-07,low,P4,closed,billing,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000456,CUST000150,SUB000165,PROD005,EMP000021,2026-03-17,2026-03-17,2026-03-18,low,P4,closed,bug,24.0,120.0,False,4,closed_actual_date,not_applicable,survey_response_recorded
+TKT000457,CUST000023,SUB000039,PROD001,EMP000022,2026-01-06,2026-01-06,2026-01-07,urgent,P1,closed,integration,0.5,8.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000458,CUST000025,SUB000265,PROD006,EMP000023,2026-03-27,2026-03-27,2026-04-09,medium,P3,closed,bug,8.0,72.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000459,CUST000170,SUB000223,PROD003,EMP000024,2025-04-29,2025-04-30,2025-05-07,low,P4,closed,billing,24.0,120.0,True,1,closed_actual_date,not_applicable,survey_response_recorded
+TKT000460,CUST000209,SUB000196,PROD001,EMP000025,2025-08-19,2025-08-19,2025-08-20,medium,P3,closed,billing,8.0,72.0,True,5,closed_actual_date,not_applicable,survey_response_recorded
+TKT000461,CUST000025,SUB000023,PROD005,EMP000026,2025-05-19,2025-05-19,2025-05-22,high,P2,closed,how_to,2.0,24.0,False,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000462,CUST000008,SUB000292,PROD006,EMP000027,2025-04-21,2025-04-21,2025-05-03,medium,P3,closed,renewal,8.0,72.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000463,CUST000137,SUB000206,PROD002,EMP000028,2020-08-21,2020-08-22,2020-09-06,low,P4,closed,bug,24.0,120.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000464,CUST000167,SUB000243,PROD005,EMP000029,2023-10-18,2023-10-18,2023-10-23,medium,P3,closed,bug,8.0,72.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000465,CUST000096,SUB000061,PROD006,EMP000030,2026-01-06,2026-01-06,2099-12-31,high,P2,open,integration,2.0,24.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000466,CUST000157,SUB000295,PROD001,EMP000031,2026-05-26,2026-05-26,2026-06-11,low,P4,closed,how_to,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000467,CUST000209,SUB000196,PROD001,EMP000032,2025-12-31,2025-12-31,2099-12-31,medium,P3,escalated,bug,8.0,72.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000468,CUST000209,SUB000274,PROD004,EMP000033,2024-02-20,2024-02-21,2024-02-28,low,P4,closed,onboarding,24.0,120.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000469,CUST000136,SUB000092,PROD005,EMP000034,2026-05-28,2026-05-28,2099-12-31,medium,P3,resolved,bug,8.0,72.0,True,0,open_date_sentinel_not_closed,Escalate to engineering,not_surveyed_score_zero_sentinel
+TKT000470,CUST000088,SUB000284,PROD002,EMP000035,2026-06-17,2026-06-17,2026-06-18,high,P2,closed,bug,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000471,CUST000207,SUB000081,PROD003,EMP000036,2026-06-20,2026-06-20,2026-06-30,medium,P3,closed,performance,8.0,72.0,True,2,closed_actual_date,not_applicable,survey_response_recorded
+TKT000472,CUST000051,SUB000294,PROD003,EMP000037,2024-02-28,2024-02-28,2099-12-31,medium,P3,pending_customer,bug,8.0,72.0,True,0,open_date_sentinel_not_closed,Await customer evidence,not_surveyed_score_zero_sentinel
+TKT000473,CUST000031,SUB000225,PROD001,EMP000038,2026-05-27,2026-05-27,2099-12-31,high,P2,escalated,billing,2.0,24.0,False,0,open_date_sentinel_not_closed,Apply configuration change,not_surveyed_score_zero_sentinel
+TKT000474,CUST000009,SUB000229,PROD002,EMP000039,2025-02-03,2025-02-04,2025-02-18,low,P4,closed,renewal,24.0,120.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000475,CUST000165,SUB000013,PROD001,EMP000040,2024-09-23,2024-09-23,2099-12-31,medium,P3,escalated,billing,8.0,72.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000476,CUST000031,SUB000211,PROD001,EMP000041,2026-05-27,2026-05-27,2099-12-31,high,P2,open,security,2.0,24.0,False,0,open_date_sentinel_not_closed,Validate workaround,not_surveyed_score_zero_sentinel
+TKT000477,CUST000175,SUB000150,PROD003,EMP000042,2025-10-23,2025-10-23,2025-10-24,urgent,P1,closed,bug,0.5,8.0,True,3,closed_actual_date,not_applicable,survey_response_recorded
+TKT000478,CUST000172,SUB000103,PROD004,EMP000043,2026-06-23,2026-06-24,2099-12-31,low,P4,resolved,performance,24.0,120.0,True,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel
+TKT000479,CUST000138,SUB000121,PROD005,EMP000044,2025-12-02,2025-12-02,2025-12-05,high,P2,closed,how_to,2.0,24.0,True,0,closed_actual_date,not_applicable,not_surveyed_score_zero_sentinel
+TKT000480,CUST000195,SUB000094,PROD003,EMP000045,2024-12-01,2024-12-01,2099-12-31,high,P2,open,integration,2.0,24.0,False,0,open_date_sentinel_not_closed,Investigate logs,not_surveyed_score_zero_sentinel

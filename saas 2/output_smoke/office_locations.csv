@@ -1,0 +1,20 @@
+office_id,legal_entity_id,office_name,city,country,region,office_type,capacity,office_status
+OFF001,LE001,San Francisco HQ,San Francisco,United States,NA,headquarters,850,active
+OFF002,LE001,New York,New York,United States,NA,regional,420,active
+OFF003,LE001,Austin,Austin,United States,NA,satellite,300,active
+OFF004,LE002,Toronto,Toronto,Canada,NA,regional,260,active
+OFF005,LE003,London,London,United Kingdom,EMEA,regional,460,active
+OFF006,LE004,Amsterdam,Amsterdam,Netherlands,EMEA,regional,220,active
+OFF007,LE004,Dublin,Dublin,Ireland,EMEA,satellite,180,active
+OFF008,LE004,Berlin,Berlin,Germany,EMEA,satellite,180,active
+OFF009,LE005,Bengaluru,Bengaluru,India,APAC,regional,900,active
+OFF010,LE005,Pune,Pune,India,APAC,satellite,380,active
+OFF011,LE006,Singapore,Singapore,Singapore,APAC,regional,260,active
+OFF012,LE007,Sydney,Sydney,Australia,APAC,regional,220,active
+OFF013,LE006,Tokyo,Tokyo,Japan,APAC,satellite,150,active
+OFF014,LE008,Sao Paulo,Sao Paulo,Brazil,LATAM,regional,210,active
+OFF015,LE001,Mexico City,Mexico City,Mexico,LATAM,satellite,130,active
+OFF016,LE001,Remote Americas,Remote,Global,NA,virtual,0,active
+OFF017,LE003,Remote EMEA,Remote,Global,EMEA,virtual,0,active
+OFF018,LE006,Remote APAC,Remote,Global,APAC,virtual,0,active
+OFF019,LE008,Remote LATAM,Remote,Global,LATAM,virtual,0,active

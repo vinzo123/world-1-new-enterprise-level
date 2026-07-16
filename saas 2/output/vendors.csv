@@ -1,0 +1,421 @@
+vendor_id,vendor_name,category,country,risk_tier,payment_terms,vendor_manager_employee_id,security_review_status,data_processing_flag,is_active
+VEND000001,Sentinel Security 0001,software,United Kingdom,medium,Net 30,EMP000018,approved,True,True
+VEND000002,Bright Software 0002,data,India,medium,Net 45,EMP000019,not_required,False,True
+VEND000003,Arc Facilities 0003,data,Australia,low,Net 60,EMP000020,conditional,True,True
+VEND000004,Civic Consulting 0004,agency,Germany,critical,Net 30,EMP000021,not_required,False,True
+VEND000005,Sentinel Networks 0005,agency,Singapore,high,Net 45,EMP000022,not_required,False,True
+VEND000006,Core Software 0006,data,India,high,Net 60,EMP000023,rejected,True,True
+VEND000007,Kinetic Security 0007,software,Netherlands,high,Net 60,EMP000024,approved,True,True
+VEND000008,Sapphire Facilities 0008,agency,United Kingdom,high,Net 45,EMP000025,not_required,False,True
+VEND000009,Canyon Software 0009,facilities,India,medium,Net 30,EMP000026,not_required,False,True
+VEND000010,Pacific Group 0010,agency,Canada,medium,Net 15,EMP000027,not_required,False,True
+VEND000011,Skyline Networks 0011,security,Germany,medium,Net 30,EMP000028,approved,True,True
+VEND000012,Canyon Group 0012,software,Brazil,low,Net 15,EMP000029,not_required,False,True
+VEND000013,Stonebridge Security 0013,data,United States,low,Net 30,EMP000030,not_required,False,True
+VEND000014,Everest Consulting 0014,cloud,Netherlands,critical,Net 45,EMP000031,not_required,False,True
+VEND000015,Stratus Consulting 0015,agency,Brazil,low,Net 45,EMP000032,not_required,False,True
+VEND000016,Clearwater Digital 0016,security,Netherlands,low,Net 45,EMP000033,conditional,True,True
+VEND000017,Rapid Consulting 0017,legal,Brazil,medium,Net 60,EMP000034,not_required,False,True
+VEND000018,Vantage Facilities 0018,cloud,Singapore,low,Net 30,EMP000035,approved,True,True
+VEND000019,Greenline Technologies 0019,software,Canada,low,Net 45,EMP000036,approved,True,True
+VEND000020,Aegis Labs 0020,security,Singapore,medium,Net 45,EMP000037,approved,True,True
+VEND000021,Crown Consulting 0021,software,Netherlands,low,Net 30,EMP000038,not_required,False,False
+VEND000022,Global Security 0022,contractor,Germany,high,Net 30,EMP000039,not_required,False,True
+VEND000023,Kinetic Data 0023,contractor,Canada,medium,Net 30,EMP000040,not_required,False,True
+VEND000024,Civic Legal 0024,software,Brazil,medium,Net 60,EMP000041,not_required,True,False
+VEND000025,Canyon Systems 0025,software,Canada,medium,Net 30,EMP000042,not_required,True,True
+VEND000026,Core Digital 0026,contractor,Netherlands,low,Net 15,EMP000043,not_required,False,True
+VEND000027,Northwind Digital 0027,recruiting,India,medium,Net 15,EMP000044,approved,True,True
+VEND000028,Ironwood Technologies 0028,agency,Netherlands,high,Net 30,EMP000045,not_required,False,True
+VEND000029,Civic Data 0029,security,Brazil,low,Net 30,EMP000046,approved,True,True
+VEND000030,Crown Labs 0030,cloud,Germany,medium,Net 60,EMP000047,approved,True,True
+VEND000031,Prime Software 0031,cloud,Canada,critical,Net 15,EMP000048,not_required,False,True
+VEND000032,Fathom Networks 0032,contractor,India,low,Net 45,EMP000049,not_required,False,True
+VEND000033,Clearwater Facilities 0033,contractor,United Kingdom,medium,Net 30,EMP000050,not_required,False,True
+VEND000034,Metro Group 0034,security,Germany,high,Net 60,EMP000051,conditional,True,True
+VEND000035,Metro Cloud 0035,facilities,Germany,medium,Net 30,EMP000052,not_required,False,True
+VEND000036,Core Labs 0036,data,Brazil,low,Net 15,EMP000053,conditional,True,True
+VEND000037,Aegis Facilities 0037,recruiting,United Kingdom,high,Net 30,EMP000054,approved,True,True
+VEND000038,Everest Networks 0038,software,United Kingdom,medium,Net 30,EMP000055,approved,True,True
+VEND000039,Orbit Group 0039,software,India,medium,Net 45,EMP000056,approved,True,True
+VEND000040,Aegis Digital 0040,cloud,Canada,critical,Net 60,EMP000057,approved,True,True
+VEND000041,Vantage Software 0041,cloud,Singapore,critical,Net 30,EMP000058,approved,True,True
+VEND000042,Greenline Software 0042,contractor,Germany,medium,Net 60,EMP000059,not_required,False,True
+VEND000043,Northwind Cloud 0043,software,Netherlands,high,Net 45,EMP000060,not_required,True,True
+VEND000044,Sapphire Facilities 0044,software,Netherlands,medium,Net 45,EMP000061,pending,True,True
+VEND000045,Core Facilities 0045,cloud,United States,critical,Net 60,EMP000062,approved,True,True
+VEND000046,Alpine Group 0046,cloud,Singapore,medium,Net 45,EMP000063,not_required,False,True
+VEND000047,Northwind Solutions 0047,cloud,Germany,critical,Net 45,EMP000064,approved,True,True
+VEND000048,Fathom Group 0048,agency,Netherlands,medium,Net 45,EMP000065,not_required,False,True
+VEND000049,Stratus Technologies 0049,software,Germany,low,Net 45,EMP000066,approved,True,True
+VEND000050,Clearwater Systems 0050,software,Singapore,medium,Net 30,EMP000067,not_required,True,True
+VEND000051,Crown Networks 0051,contractor,Australia,high,Net 30,EMP000068,not_required,False,True
+VEND000052,Stratus Systems 0052,software,United States,high,Net 45,EMP000069,not_required,True,True
+VEND000053,Arc Data 0053,software,Netherlands,low,Net 45,EMP000070,not_required,True,True
+VEND000054,Ironwood Partners 0054,security,United Kingdom,medium,Net 30,EMP000071,approved,True,True
+VEND000055,Northwind Cloud 0055,software,Netherlands,low,Net 30,EMP000072,not_required,True,True
+VEND000056,Prime Cloud 0056,software,India,critical,Net 30,EMP000073,not_required,False,True
+VEND000057,Greenline Security 0057,cloud,Canada,critical,Net 30,EMP000074,not_required,False,True
+VEND000058,Stratus Legal 0058,facilities,United States,medium,Net 15,EMP000075,not_required,False,True
+VEND000059,Rapid Cloud 0059,office,Australia,medium,Net 30,EMP000076,not_required,False,True
+VEND000060,Arc Partners 0060,office,Canada,medium,Net 30,EMP000077,not_required,False,True
+VEND000061,Skyline Cloud 0061,contractor,Australia,medium,Net 60,EMP000078,not_required,False,True
+VEND000062,Greenline Security 0062,cloud,Australia,critical,Net 30,EMP000079,not_required,False,True
+VEND000063,Vantage Partners 0063,software,Netherlands,low,Net 45,EMP000080,approved,True,True
+VEND000064,Everest Security 0064,software,Brazil,medium,Net 15,EMP000081,not_required,False,True
+VEND000065,Bright Consulting 0065,contractor,India,low,Net 60,EMP000082,not_required,False,True
+VEND000066,Prime Networks 0066,data,United States,low,Net 45,EMP000083,approved,True,True
+VEND000067,Greenline Technologies 0067,contractor,Canada,high,Net 45,EMP000084,not_required,False,True
+VEND000068,Prime Consulting 0068,office,Canada,low,Net 30,EMP000085,not_required,False,True
+VEND000069,Orbit Cloud 0069,data,United States,low,Due on Receipt,EMP000086,approved,True,True
+VEND000070,Aegis Partners 0070,recruiting,Brazil,high,Net 30,EMP000087,pending,True,False
+VEND000071,Civic Networks 0071,agency,India,low,Net 60,EMP000088,not_required,False,True
+VEND000072,Civic Networks 0072,agency,Netherlands,medium,Net 45,EMP000089,not_required,False,True
+VEND000073,Unified Cloud 0073,software,Germany,high,Net 30,EMP000090,approved,True,True
+VEND000074,Global Solutions 0074,office,Netherlands,medium,Net 30,EMP000091,not_required,False,True
+VEND000075,Ironwood Systems 0075,software,Brazil,critical,Net 45,EMP000092,not_required,False,True
+VEND000076,Global Digital 0076,security,Netherlands,medium,Net 45,EMP000093,approved,True,True
+VEND000077,Sentinel Cloud 0077,software,Australia,high,Net 45,EMP000094,not_required,False,True
+VEND000078,Everest Legal 0078,facilities,United States,critical,Net 45,EMP000095,not_required,False,True
+VEND000079,Bright Technologies 0079,software,Singapore,medium,Net 60,EMP000096,approved,True,True
+VEND000080,Stratus Legal 0080,data,Canada,medium,Net 30,EMP000097,not_required,False,True
+VEND000081,Northwind Labs 0081,cloud,Australia,critical,Net 30,EMP000098,approved,True,True
+VEND000082,Unified Facilities 0082,software,Canada,low,Net 60,EMP000099,approved,True,True
+VEND000083,Ironwood Solutions 0083,agency,Brazil,medium,Net 30,EMP000100,not_required,False,True
+VEND000084,Kinetic Labs 0084,contractor,Canada,medium,Net 30,EMP000101,not_required,False,False
+VEND000085,Fathom Partners 0085,data,Brazil,medium,Net 30,EMP000102,not_required,False,False
+VEND000086,Rapid Facilities 0086,agency,Germany,low,Net 30,EMP000103,not_required,False,True
+VEND000087,Fathom Digital 0087,cloud,Netherlands,critical,Net 30,EMP000104,approved,True,True
+VEND000088,Orbit Networks 0088,contractor,Netherlands,medium,Net 45,EMP000105,not_required,False,True
+VEND000089,Skyline Consulting 0089,data,Australia,critical,Net 30,EMP000106,conditional,True,True
+VEND000090,Fathom Security 0090,cloud,Germany,high,Net 45,EMP000107,not_required,False,True
+VEND000091,Aegis Networks 0091,facilities,Germany,low,Net 30,EMP000108,not_required,False,True
+VEND000092,Fathom Cloud 0092,software,United States,medium,Net 30,EMP000109,not_required,False,False
+VEND000093,Core Security 0093,legal,Canada,low,Net 30,EMP000110,not_required,False,False
+VEND000094,Unified Cloud 0094,software,Germany,low,Net 15,EMP000111,approved,True,True
+VEND000095,Bright Legal 0095,contractor,United Kingdom,high,Net 60,EMP000112,not_required,False,True
+VEND000096,Vantage Systems 0096,agency,United Kingdom,low,Net 30,EMP000113,not_required,False,True
+VEND000097,Northwind Labs 0097,cloud,Canada,critical,Net 30,EMP000114,not_required,False,True
+VEND000098,Lattice Technologies 0098,cloud,Brazil,high,Net 30,EMP000115,approved,True,True
+VEND000099,Metro Data 0099,legal,Australia,critical,Net 30,EMP000116,not_required,False,True
+VEND000100,Fathom Solutions 0100,contractor,United States,medium,Net 45,EMP000117,not_required,False,True
+VEND000101,Clearwater Cloud 0101,software,Australia,low,Net 45,EMP000118,approved,True,True
+VEND000102,Titan Software 0102,data,United Kingdom,low,Net 30,EMP000119,pending,True,True
+VEND000103,Unified Digital 0103,software,Brazil,low,Net 45,EMP000120,conditional,True,True
+VEND000104,Stratus Labs 0104,cloud,Australia,medium,Net 30,EMP000121,approved,True,False
+VEND000105,Greenline Labs 0105,security,Brazil,low,Due on Receipt,EMP000122,not_required,False,False
+VEND000106,Bright Group 0106,contractor,Netherlands,low,Net 30,EMP000123,not_required,False,True
+VEND000107,Greenline Partners 0107,facilities,Netherlands,medium,Due on Receipt,EMP000124,not_required,False,True
+VEND000108,Unified Technologies 0108,cloud,Brazil,medium,Net 60,EMP000125,approved,True,True
+VEND000109,Titan Group 0109,contractor,Australia,low,Due on Receipt,EMP000126,not_required,False,True
+VEND000110,Bright Technologies 0110,agency,Netherlands,medium,Net 30,EMP000127,not_required,False,True
+VEND000111,Crown Technologies 0111,data,United States,critical,Net 30,EMP000128,approved,True,True
+VEND000112,Greenline Technologies 0112,software,Brazil,medium,Net 60,EMP000129,approved,True,True
+VEND000113,Titan Group 0113,security,Netherlands,high,Net 30,EMP000130,not_required,False,True
+VEND000114,Canyon Group 0114,recruiting,Netherlands,high,Net 60,EMP000131,pending,True,True
+VEND000115,Rapid Solutions 0115,software,United States,medium,Net 30,EMP000132,not_required,False,True
+VEND000116,Sentinel Legal 0116,cloud,Singapore,low,Net 45,EMP000133,not_required,False,True
+VEND000117,Skyline Security 0117,cloud,Singapore,medium,Net 30,EMP000134,not_required,False,True
+VEND000118,Civic Partners 0118,contractor,Canada,low,Net 30,EMP000135,not_required,False,True
+VEND000119,Unified Networks 0119,software,Singapore,high,Net 60,EMP000136,pending,True,True
+VEND000120,Crown Facilities 0120,legal,Germany,medium,Net 45,EMP000017,not_required,False,True
+VEND000121,Kinetic Security 0121,cloud,Netherlands,medium,Net 30,EMP000018,conditional,True,True
+VEND000122,Prime Technologies 0122,security,United States,medium,Net 15,EMP000019,approved,True,False
+VEND000123,Bright Security 0123,facilities,Netherlands,low,Net 30,EMP000020,not_required,False,True
+VEND000124,Kinetic Digital 0124,office,India,medium,Net 30,EMP000021,not_required,False,True
+VEND000125,Sentinel Technologies 0125,software,India,low,Net 30,EMP000022,conditional,True,True
+VEND000126,Alpine Cloud 0126,software,Singapore,medium,Net 60,EMP000023,approved,True,True
+VEND000127,Stonebridge Solutions 0127,agency,India,medium,Net 30,EMP000024,not_required,False,True
+VEND000128,Kinetic Data 0128,agency,Australia,high,Net 30,EMP000025,not_required,False,True
+VEND000129,Vantage Security 0129,contractor,Singapore,medium,Net 15,EMP000026,not_required,False,True
+VEND000130,Arc Consulting 0130,contractor,Germany,high,Net 45,EMP000027,not_required,False,True
+VEND000131,Ironwood Technologies 0131,cloud,Canada,critical,Net 30,EMP000028,not_required,True,True
+VEND000132,Arc Technologies 0132,cloud,Germany,medium,Net 30,EMP000029,approved,True,True
+VEND000133,Civic Cloud 0133,facilities,India,high,Net 45,EMP000030,not_required,False,True
+VEND000134,Stratus Systems 0134,software,India,medium,Net 30,EMP000031,conditional,True,True
+VEND000135,Kinetic Consulting 0135,office,Australia,low,Due on Receipt,EMP000032,not_required,False,True
+VEND000136,Ironwood Facilities 0136,security,Australia,medium,Net 30,EMP000033,approved,True,True
+VEND000137,Lattice Cloud 0137,cloud,Brazil,high,Net 30,EMP000034,not_required,True,True
+VEND000138,Global Security 0138,contractor,United States,high,Net 15,EMP000035,not_required,False,True
+VEND000139,Greenline Security 0139,contractor,Canada,low,Net 30,EMP000036,not_required,False,True
+VEND000140,Pacific Facilities 0140,security,India,medium,Net 30,EMP000037,approved,True,True
+VEND000141,Greenline Software 0141,cloud,Singapore,medium,Net 30,EMP000038,not_required,True,True
+VEND000142,Titan Facilities 0142,software,Brazil,low,Net 15,EMP000039,approved,True,True
+VEND000143,Global Networks 0143,software,Singapore,medium,Net 30,EMP000040,not_required,True,True
+VEND000144,Unified Software 0144,software,United States,medium,Net 15,EMP000041,not_required,False,True
+VEND000145,Sentinel Security 0145,data,United States,low,Net 30,EMP000042,approved,True,False
+VEND000146,Bright Technologies 0146,contractor,Brazil,medium,Net 30,EMP000043,not_required,False,True
+VEND000147,Bright Solutions 0147,contractor,United States,high,Net 15,EMP000044,not_required,False,True
+VEND000148,Northwind Consulting 0148,agency,Netherlands,high,Net 45,EMP000045,not_required,False,True
+VEND000149,Ironwood Networks 0149,cloud,United Kingdom,medium,Net 30,EMP000046,approved,True,True
+VEND000150,Sentinel Cloud 0150,contractor,Singapore,medium,Net 60,EMP000047,not_required,False,True
+VEND000151,Unified Partners 0151,legal,Canada,high,Net 45,EMP000048,not_required,False,True
+VEND000152,Ironwood Digital 0152,software,Netherlands,high,Net 30,EMP000049,approved,True,True
+VEND000153,Fathom Group 0153,software,Australia,low,Net 60,EMP000050,approved,True,True
+VEND000154,Civic Systems 0154,data,Germany,medium,Net 30,EMP000051,not_required,False,True
+VEND000155,Unified Networks 0155,contractor,Canada,low,Net 30,EMP000052,not_required,False,True
+VEND000156,Prime Systems 0156,software,Germany,medium,Net 30,EMP000053,not_required,True,False
+VEND000157,Crown Software 0157,software,Australia,medium,Net 30,EMP000054,not_required,False,True
+VEND000158,Pacific Systems 0158,cloud,Singapore,critical,Net 30,EMP000055,not_required,True,True
+VEND000159,Bright Partners 0159,facilities,Netherlands,medium,Net 30,EMP000056,not_required,False,True
+VEND000160,Clearwater Partners 0160,contractor,United States,low,Net 30,EMP000057,not_required,False,True
+VEND000161,Alpine Facilities 0161,software,United States,low,Net 30,EMP000058,conditional,True,True
+VEND000162,Ironwood Consulting 0162,agency,Brazil,low,Net 30,EMP000059,not_required,False,True
+VEND000163,Arc Legal 0163,software,United States,high,Due on Receipt,EMP000060,pending,True,True
+VEND000164,Northwind Legal 0164,software,India,medium,Net 60,EMP000061,not_required,False,True
+VEND000165,Vantage Data 0165,contractor,Canada,medium,Net 45,EMP000062,not_required,False,True
+VEND000166,Unified Partners 0166,contractor,United Kingdom,high,Net 30,EMP000063,not_required,False,True
+VEND000167,Rapid Cloud 0167,cloud,Singapore,critical,Net 30,EMP000064,approved,True,True
+VEND000168,Aegis Facilities 0168,software,Canada,low,Net 30,EMP000065,not_required,False,True
+VEND000169,Northwind Labs 0169,office,Brazil,low,Net 60,EMP000066,not_required,False,True
+VEND000170,Orbit Security 0170,agency,Canada,low,Net 30,EMP000067,not_required,False,True
+VEND000171,Metro Security 0171,software,Australia,high,Net 60,EMP000068,pending,True,True
+VEND000172,Prime Legal 0172,agency,Brazil,medium,Net 30,EMP000069,not_required,False,True
+VEND000173,Everest Solutions 0173,security,Netherlands,medium,Net 30,EMP000070,approved,True,True
+VEND000174,Civic Legal 0174,agency,Brazil,medium,Net 45,EMP000071,not_required,False,True
+VEND000175,Skyline Data 0175,security,Canada,medium,Net 15,EMP000072,not_required,True,True
+VEND000176,Bright Digital 0176,software,United Kingdom,low,Net 60,EMP000073,approved,True,True
+VEND000177,Kinetic Facilities 0177,data,Germany,low,Net 15,EMP000074,not_required,False,True
+VEND000178,Crown Partners 0178,contractor,India,medium,Net 30,EMP000075,not_required,False,True
+VEND000179,Prime Data 0179,software,Canada,critical,Net 30,EMP000076,approved,True,True
+VEND000180,Bright Cloud 0180,office,Canada,critical,Net 60,EMP000077,not_required,False,True
+VEND000181,Vantage Labs 0181,data,Netherlands,high,Net 30,EMP000078,not_required,True,True
+VEND000182,Titan Group 0182,data,United States,low,Net 30,EMP000079,approved,True,True
+VEND000183,Lattice Consulting 0183,security,Netherlands,high,Net 45,EMP000080,approved,True,True
+VEND000184,Civic Data 0184,software,United States,high,Net 30,EMP000081,not_required,True,True
+VEND000185,Canyon Consulting 0185,contractor,Canada,high,Net 60,EMP000082,not_required,False,True
+VEND000186,Civic Facilities 0186,cloud,Germany,critical,Net 30,EMP000083,pending,True,False
+VEND000187,Bright Consulting 0187,office,Canada,high,Net 30,EMP000084,not_required,False,True
+VEND000188,Metro Software 0188,data,United Kingdom,high,Net 60,EMP000085,approved,True,True
+VEND000189,Bright Facilities 0189,software,India,medium,Net 15,EMP000086,approved,True,True
+VEND000190,Prime Technologies 0190,cloud,United States,low,Net 30,EMP000087,conditional,True,True
+VEND000191,Skyline Legal 0191,software,United States,high,Net 30,EMP000088,approved,True,True
+VEND000192,Bright Facilities 0192,office,Germany,medium,Net 30,EMP000089,not_required,False,True
+VEND000193,Vantage Partners 0193,security,Brazil,high,Net 15,EMP000090,not_required,False,True
+VEND000194,Northwind Partners 0194,agency,Brazil,medium,Net 45,EMP000091,not_required,False,True
+VEND000195,Civic Technologies 0195,contractor,Germany,high,Net 30,EMP000092,not_required,False,True
+VEND000196,Stratus Legal 0196,contractor,Germany,medium,Net 45,EMP000093,not_required,False,True
+VEND000197,Vantage Digital 0197,contractor,Netherlands,high,Net 30,EMP000094,not_required,False,True
+VEND000198,Rapid Facilities 0198,agency,Germany,medium,Net 30,EMP000095,not_required,False,True
+VEND000199,Stratus Partners 0199,legal,Germany,high,Net 30,EMP000096,not_required,False,True
+VEND000200,Ironwood Cloud 0200,software,Netherlands,high,Net 30,EMP000097,not_required,True,True
+VEND000201,Skyline Labs 0201,agency,United States,medium,Net 60,EMP000098,not_required,False,True
+VEND000202,Lattice Digital 0202,software,India,low,Due on Receipt,EMP000099,approved,True,True
+VEND000203,Fathom Facilities 0203,software,Netherlands,medium,Net 60,EMP000100,not_required,False,True
+VEND000204,Alpine Consulting 0204,cloud,Singapore,medium,Net 45,EMP000101,approved,True,True
+VEND000205,Fathom Legal 0205,software,Australia,medium,Net 30,EMP000102,approved,True,True
+VEND000206,Arc Legal 0206,legal,Brazil,high,Net 30,EMP000103,not_required,False,True
+VEND000207,Unified Security 0207,data,Australia,high,Net 30,EMP000104,approved,True,False
+VEND000208,Core Networks 0208,security,India,low,Net 30,EMP000105,pending,True,True
+VEND000209,Ironwood Security 0209,facilities,Brazil,medium,Net 15,EMP000106,not_required,False,True
+VEND000210,Fathom Networks 0210,contractor,Canada,high,Net 45,EMP000107,not_required,False,True
+VEND000211,Crown Cloud 0211,security,Australia,medium,Net 60,EMP000108,approved,True,True
+VEND000212,Aegis Systems 0212,software,Singapore,medium,Net 30,EMP000109,approved,True,True
+VEND000213,Greenline Labs 0213,legal,United Kingdom,high,Net 60,EMP000110,not_required,False,True
+VEND000214,Metro Group 0214,security,Brazil,low,Net 45,EMP000111,not_required,True,True
+VEND000215,Sentinel Digital 0215,contractor,United Kingdom,high,Net 45,EMP000112,not_required,False,True
+VEND000216,Global Technologies 0216,contractor,Australia,medium,Net 60,EMP000113,not_required,False,True
+VEND000217,Arc Group 0217,facilities,United States,high,Net 30,EMP000114,not_required,False,True
+VEND000218,Skyline Group 0218,software,Brazil,medium,Net 45,EMP000115,not_required,False,True
+VEND000219,Rapid Technologies 0219,facilities,Singapore,medium,Due on Receipt,EMP000116,not_required,False,True
+VEND000220,Arc Partners 0220,software,Germany,low,Net 45,EMP000117,not_required,True,True
+VEND000221,Vantage Facilities 0221,software,Singapore,low,Net 30,EMP000118,approved,True,True
+VEND000222,Stratus Technologies 0222,contractor,Germany,low,Net 15,EMP000119,not_required,False,True
+VEND000223,Bright Data 0223,cloud,Brazil,critical,Net 60,EMP000120,approved,True,False
+VEND000224,Everest Consulting 0224,cloud,United Kingdom,critical,Net 30,EMP000121,approved,True,True
+VEND000225,Titan Digital 0225,contractor,India,high,Net 45,EMP000122,not_required,False,True
+VEND000226,Global Data 0226,contractor,Singapore,high,Net 30,EMP000123,not_required,False,True
+VEND000227,Crown Software 0227,legal,United Kingdom,low,Net 30,EMP000124,not_required,False,True
+VEND000228,Global Consulting 0228,data,Australia,high,Net 30,EMP000125,conditional,True,True
+VEND000229,Greenline Systems 0229,software,United Kingdom,medium,Net 30,EMP000126,pending,True,True
+VEND000230,Skyline Systems 0230,contractor,United Kingdom,high,Net 30,EMP000127,not_required,False,True
+VEND000231,Skyline Consulting 0231,software,Netherlands,low,Net 30,EMP000128,approved,True,True
+VEND000232,Crown Partners 0232,software,Canada,high,Net 30,EMP000129,not_required,True,True
+VEND000233,Kinetic Systems 0233,data,Netherlands,low,Net 15,EMP000130,approved,True,True
+VEND000234,Vantage Partners 0234,legal,United Kingdom,low,Net 45,EMP000131,not_required,False,True
+VEND000235,Titan Systems 0235,security,United States,medium,Net 45,EMP000132,not_required,True,True
+VEND000236,Skyline Group 0236,software,Germany,medium,Net 30,EMP000133,approved,True,True
+VEND000237,Everest Technologies 0237,data,United Kingdom,low,Net 30,EMP000134,approved,True,True
+VEND000238,Core Facilities 0238,data,Germany,low,Net 60,EMP000135,pending,True,True
+VEND000239,Skyline Consulting 0239,data,Germany,medium,Net 30,EMP000136,not_required,True,True
+VEND000240,Metro Facilities 0240,software,Germany,critical,Net 60,EMP000017,approved,True,True
+VEND000241,Global Security 0241,cloud,United Kingdom,medium,Net 30,EMP000018,approved,True,True
+VEND000242,Titan Solutions 0242,security,Canada,low,Net 30,EMP000019,approved,True,True
+VEND000243,Sapphire Technologies 0243,cloud,Australia,high,Net 30,EMP000020,not_required,True,True
+VEND000244,Fathom Software 0244,software,Germany,low,Net 60,EMP000021,not_required,True,True
+VEND000245,Arc Systems 0245,legal,Brazil,low,Net 15,EMP000022,not_required,False,True
+VEND000246,Everest Group 0246,agency,Netherlands,low,Net 45,EMP000023,not_required,False,True
+VEND000247,Bright Solutions 0247,data,Canada,low,Net 30,EMP000024,not_required,False,True
+VEND000248,Pacific Group 0248,software,Singapore,high,Net 30,EMP000025,approved,True,True
+VEND000249,Metro Legal 0249,cloud,United Kingdom,critical,Net 15,EMP000026,approved,True,True
+VEND000250,Lattice Systems 0250,security,United States,low,Net 30,EMP000027,approved,True,True
+VEND000251,Northwind Partners 0251,contractor,Netherlands,medium,Net 45,EMP000028,not_required,False,True
+VEND000252,Prime Consulting 0252,data,Singapore,medium,Net 30,EMP000029,pending,True,True
+VEND000253,Orbit Labs 0253,cloud,Singapore,critical,Net 30,EMP000030,approved,True,True
+VEND000254,Northwind Software 0254,software,United States,medium,Net 30,EMP000031,approved,True,True
+VEND000255,Alpine Group 0255,legal,Germany,critical,Net 30,EMP000032,not_required,False,True
+VEND000256,Orbit Digital 0256,facilities,United Kingdom,low,Net 45,EMP000033,not_required,False,True
+VEND000257,Bright Group 0257,cloud,Netherlands,medium,Due on Receipt,EMP000034,not_required,True,True
+VEND000258,Fathom Cloud 0258,facilities,Singapore,medium,Net 60,EMP000035,not_required,False,True
+VEND000259,Prime Data 0259,agency,Germany,medium,Net 30,EMP000036,not_required,False,True
+VEND000260,Kinetic Security 0260,agency,Germany,low,Net 30,EMP000037,not_required,False,True
+VEND000261,Greenline Partners 0261,software,Netherlands,low,Net 30,EMP000038,not_required,False,True
+VEND000262,Prime Solutions 0262,software,Netherlands,high,Net 45,EMP000039,not_required,False,True
+VEND000263,Canyon Security 0263,contractor,Brazil,low,Net 45,EMP000040,not_required,False,True
+VEND000264,Metro Solutions 0264,software,United States,medium,Net 30,EMP000041,not_required,False,True
+VEND000265,Pacific Networks 0265,agency,Germany,medium,Net 15,EMP000042,not_required,False,True
+VEND000266,Rapid Legal 0266,agency,Germany,medium,Net 30,EMP000043,not_required,False,True
+VEND000267,Northwind Cloud 0267,facilities,Australia,high,Net 60,EMP000044,not_required,False,True
+VEND000268,Unified Cloud 0268,cloud,Australia,high,Net 30,EMP000045,not_required,False,True
+VEND000269,Titan Networks 0269,agency,Netherlands,low,Net 60,EMP000046,not_required,False,True
+VEND000270,Sapphire Solutions 0270,software,United States,medium,Net 30,EMP000047,approved,True,False
+VEND000271,Civic Partners 0271,cloud,Canada,high,Net 30,EMP000048,approved,True,True
+VEND000272,Rapid Security 0272,contractor,Netherlands,low,Net 60,EMP000049,not_required,False,True
+VEND000273,Lattice Software 0273,contractor,Singapore,low,Net 30,EMP000050,not_required,False,True
+VEND000274,Alpine Labs 0274,data,Australia,medium,Net 30,EMP000051,not_required,False,True
+VEND000275,Titan Group 0275,data,Brazil,low,Net 45,EMP000052,approved,True,True
+VEND000276,Bright Data 0276,data,Singapore,high,Net 45,EMP000053,approved,True,True
+VEND000277,Core Security 0277,cloud,Netherlands,critical,Net 30,EMP000054,approved,True,True
+VEND000278,Civic Data 0278,contractor,Brazil,high,Net 30,EMP000055,not_required,False,True
+VEND000279,Fathom Group 0279,software,Netherlands,high,Net 60,EMP000056,not_required,True,True
+VEND000280,Skyline Solutions 0280,software,Netherlands,high,Net 15,EMP000057,approved,True,True
+VEND000281,Clearwater Systems 0281,cloud,India,low,Due on Receipt,EMP000058,approved,True,True
+VEND000282,Orbit Networks 0282,agency,Netherlands,medium,Due on Receipt,EMP000059,not_required,False,True
+VEND000283,Clearwater Systems 0283,data,Netherlands,medium,Net 30,EMP000060,approved,True,True
+VEND000284,Fathom Legal 0284,cloud,India,critical,Net 30,EMP000061,approved,True,True
+VEND000285,Clearwater Consulting 0285,office,Germany,low,Net 30,EMP000062,not_required,False,True
+VEND000286,Greenline Technologies 0286,office,Canada,low,Net 60,EMP000063,not_required,False,False
+VEND000287,Metro Cloud 0287,recruiting,Singapore,critical,Net 30,EMP000064,approved,True,True
+VEND000288,Fathom Security 0288,cloud,Germany,low,Net 30,EMP000065,approved,True,True
+VEND000289,Rapid Technologies 0289,recruiting,United Kingdom,critical,Net 60,EMP000066,approved,True,True
+VEND000290,Everest Digital 0290,software,United States,medium,Net 30,EMP000067,approved,True,True
+VEND000291,Stonebridge Partners 0291,software,Germany,medium,Net 60,EMP000068,approved,True,True
+VEND000292,Skyline Solutions 0292,legal,Singapore,medium,Net 30,EMP000069,not_required,False,True
+VEND000293,Ironwood Legal 0293,contractor,Brazil,critical,Net 45,EMP000070,not_required,False,True
+VEND000294,Global Technologies 0294,data,Singapore,medium,Net 45,EMP000071,approved,True,True
+VEND000295,Unified Security 0295,data,United Kingdom,medium,Net 30,EMP000072,approved,True,True
+VEND000296,Alpine Systems 0296,contractor,Netherlands,low,Net 30,EMP000073,not_required,False,True
+VEND000297,Arc Cloud 0297,facilities,Australia,high,Net 30,EMP000074,not_required,False,True
+VEND000298,Core Technologies 0298,facilities,Canada,low,Net 45,EMP000075,not_required,False,True
+VEND000299,Bright Legal 0299,security,India,medium,Net 30,EMP000076,approved,True,True
+VEND000300,Stratus Systems 0300,software,Canada,low,Net 30,EMP000077,not_required,True,True
+VEND000301,Bright Security 0301,facilities,Germany,high,Net 45,EMP000078,not_required,False,True
+VEND000302,Bright Solutions 0302,legal,Canada,high,Net 30,EMP000079,not_required,False,True
+VEND000303,Stonebridge Technologies 0303,software,Germany,medium,Net 60,EMP000080,approved,True,True
+VEND000304,Aegis Labs 0304,contractor,United Kingdom,high,Net 45,EMP000081,not_required,False,True
+VEND000305,Northwind Solutions 0305,agency,United Kingdom,critical,Net 30,EMP000082,not_required,False,False
+VEND000306,Canyon Cloud 0306,contractor,India,high,Net 30,EMP000083,not_required,False,False
+VEND000307,Clearwater Cloud 0307,cloud,United States,critical,Net 30,EMP000084,not_required,False,True
+VEND000308,Vantage Facilities 0308,software,Germany,high,Net 45,EMP000085,not_required,False,True
+VEND000309,Core Consulting 0309,software,Netherlands,high,Net 30,EMP000086,approved,True,True
+VEND000310,Stratus Consulting 0310,agency,Brazil,critical,Net 30,EMP000087,not_required,False,True
+VEND000311,Clearwater Digital 0311,security,Australia,low,Due on Receipt,EMP000088,approved,True,True
+VEND000312,Everest Systems 0312,recruiting,Australia,medium,Net 30,EMP000089,not_required,False,True
+VEND000313,Civic Systems 0313,software,United Kingdom,low,Net 30,EMP000090,approved,True,True
+VEND000314,Canyon Security 0314,agency,Australia,medium,Net 60,EMP000091,not_required,False,True
+VEND000315,Sentinel Technologies 0315,cloud,United Kingdom,critical,Net 30,EMP000092,not_required,False,True
+VEND000316,Metro Labs 0316,data,Brazil,low,Net 30,EMP000093,not_required,True,True
+VEND000317,Fathom Partners 0317,software,Canada,low,Net 30,EMP000094,approved,True,True
+VEND000318,Stonebridge Systems 0318,software,Netherlands,medium,Net 30,EMP000095,approved,True,True
+VEND000319,Arc Labs 0319,data,India,medium,Net 45,EMP000096,not_required,False,True
+VEND000320,Unified Digital 0320,contractor,Australia,low,Net 15,EMP000097,not_required,False,True
+VEND000321,Lattice Cloud 0321,software,United Kingdom,medium,Net 60,EMP000098,pending,True,True
+VEND000322,Greenline Networks 0322,data,United States,high,Net 30,EMP000099,not_required,True,True
+VEND000323,Pacific Systems 0323,software,United States,medium,Net 30,EMP000100,approved,True,True
+VEND000324,Pacific Software 0324,software,Singapore,low,Net 60,EMP000101,not_required,False,True
+VEND000325,Titan Partners 0325,recruiting,Canada,medium,Net 30,EMP000102,approved,True,True
+VEND000326,Global Partners 0326,software,United Kingdom,low,Due on Receipt,EMP000103,not_required,False,True
+VEND000327,Bright Digital 0327,contractor,Netherlands,medium,Net 30,EMP000104,not_required,False,True
+VEND000328,Prime Data 0328,recruiting,Canada,medium,Net 45,EMP000105,not_required,True,True
+VEND000329,Skyline Software 0329,cloud,Netherlands,medium,Net 45,EMP000106,pending,True,True
+VEND000330,Canyon Networks 0330,security,India,medium,Net 30,EMP000107,approved,True,True
+VEND000331,Clearwater Consulting 0331,software,United Kingdom,medium,Due on Receipt,EMP000108,not_required,False,True
+VEND000332,Metro Solutions 0332,data,Germany,high,Net 30,EMP000109,not_required,True,False
+VEND000333,Vantage Software 0333,cloud,Canada,medium,Net 15,EMP000110,approved,True,True
+VEND000334,Greenline Systems 0334,contractor,United Kingdom,high,Net 60,EMP000111,not_required,False,True
+VEND000335,Metro Security 0335,software,United Kingdom,medium,Net 15,EMP000112,approved,True,True
+VEND000336,Bright Digital 0336,cloud,Singapore,medium,Net 45,EMP000113,approved,True,True
+VEND000337,Bright Group 0337,cloud,United States,medium,Net 60,EMP000114,rejected,True,True
+VEND000338,Ironwood Data 0338,recruiting,Germany,high,Net 45,EMP000115,approved,True,True
+VEND000339,Everest Solutions 0339,software,Canada,medium,Net 60,EMP000116,not_required,True,True
+VEND000340,Sapphire Data 0340,software,Singapore,high,Net 45,EMP000117,not_required,False,False
+VEND000341,Northwind Digital 0341,contractor,Germany,low,Net 60,EMP000118,not_required,False,True
+VEND000342,Vantage Security 0342,facilities,Germany,high,Net 30,EMP000119,not_required,False,True
+VEND000343,Global Consulting 0343,agency,Australia,medium,Net 45,EMP000120,not_required,False,True
+VEND000344,Orbit Systems 0344,agency,Australia,low,Net 45,EMP000121,not_required,False,True
+VEND000345,Greenline Technologies 0345,software,Netherlands,low,Net 60,EMP000122,approved,True,True
+VEND000346,Titan Labs 0346,software,United Kingdom,high,Due on Receipt,EMP000123,conditional,True,True
+VEND000347,Greenline Digital 0347,legal,Canada,low,Net 30,EMP000124,not_required,False,True
+VEND000348,Stonebridge Systems 0348,contractor,United States,low,Net 30,EMP000125,not_required,False,True
+VEND000349,Fathom Group 0349,agency,Singapore,low,Net 30,EMP000126,not_required,False,True
+VEND000350,Vantage Security 0350,cloud,United Kingdom,critical,Net 30,EMP000127,conditional,True,True
+VEND000351,Orbit Technologies 0351,software,Australia,medium,Net 15,EMP000128,approved,True,False
+VEND000352,Stratus Technologies 0352,office,United States,medium,Net 30,EMP000129,not_required,False,True
+VEND000353,Northwind Facilities 0353,data,Australia,low,Net 30,EMP000130,approved,True,True
+VEND000354,Crown Facilities 0354,recruiting,Germany,medium,Net 30,EMP000131,conditional,True,True
+VEND000355,Global Facilities 0355,office,Germany,low,Net 45,EMP000132,not_required,False,True
+VEND000356,Metro Networks 0356,facilities,India,low,Net 45,EMP000133,not_required,False,True
+VEND000357,Skyline Solutions 0357,contractor,Netherlands,low,Net 60,EMP000134,not_required,False,True
+VEND000358,Arc Group 0358,data,Australia,high,Net 45,EMP000135,approved,True,False
+VEND000359,Bright Technologies 0359,software,Singapore,low,Net 15,EMP000136,approved,True,True
+VEND000360,Fathom Digital 0360,legal,Brazil,low,Net 45,EMP000017,not_required,False,True
+VEND000361,Bright Cloud 0361,recruiting,United Kingdom,medium,Net 60,EMP000018,approved,True,True
+VEND000362,Skyline Group 0362,data,United States,high,Net 30,EMP000019,not_required,False,True
+VEND000363,Clearwater Facilities 0363,recruiting,United Kingdom,medium,Net 30,EMP000020,conditional,True,True
+VEND000364,Global Software 0364,contractor,United Kingdom,low,Net 15,EMP000021,not_required,False,True
+VEND000365,Clearwater Data 0365,agency,Netherlands,medium,Net 15,EMP000022,not_required,False,True
+VEND000366,Clearwater Cloud 0366,cloud,Netherlands,low,Net 30,EMP000023,approved,True,True
+VEND000367,Ironwood Solutions 0367,facilities,Germany,high,Net 45,EMP000024,not_required,False,True
+VEND000368,Aegis Networks 0368,cloud,India,critical,Net 60,EMP000025,approved,True,True
+VEND000369,Stratus Partners 0369,office,United Kingdom,high,Net 30,EMP000026,not_required,False,True
+VEND000370,Sapphire Partners 0370,data,United States,medium,Net 45,EMP000027,approved,True,True
+VEND000371,Greenline Data 0371,software,Canada,low,Net 60,EMP000028,not_required,False,True
+VEND000372,Global Networks 0372,cloud,Australia,medium,Net 30,EMP000029,approved,True,True
+VEND000373,Crown Consulting 0373,facilities,United States,medium,Net 30,EMP000030,not_required,False,True
+VEND000374,Bright Consulting 0374,software,Canada,low,Due on Receipt,EMP000031,pending,True,True
+VEND000375,Kinetic Facilities 0375,agency,India,high,Net 45,EMP000032,not_required,False,True
+VEND000376,Unified Group 0376,contractor,United Kingdom,high,Net 30,EMP000033,not_required,False,True
+VEND000377,Everest Cloud 0377,software,Germany,medium,Net 60,EMP000034,approved,True,True
+VEND000378,Vantage Group 0378,facilities,Singapore,low,Net 45,EMP000035,not_required,False,True
+VEND000379,Kinetic Solutions 0379,agency,Singapore,low,Net 45,EMP000036,not_required,False,True
+VEND000380,Orbit Data 0380,cloud,Singapore,critical,Net 45,EMP000037,not_required,True,True
+VEND000381,Everest Labs 0381,data,Brazil,medium,Net 60,EMP000038,approved,True,True
+VEND000382,Stratus Data 0382,contractor,Brazil,high,Net 60,EMP000039,not_required,False,True
+VEND000383,Titan Systems 0383,cloud,Singapore,low,Net 45,EMP000040,pending,True,True
+VEND000384,Lattice Technologies 0384,agency,United States,low,Net 30,EMP000041,not_required,False,True
+VEND000385,Vantage Facilities 0385,security,Singapore,medium,Due on Receipt,EMP000042,approved,True,True
+VEND000386,Unified Legal 0386,software,Netherlands,low,Net 60,EMP000043,approved,True,True
+VEND000387,Everest Technologies 0387,agency,Australia,medium,Net 45,EMP000044,not_required,False,True
+VEND000388,Clearwater Labs 0388,agency,United States,medium,Net 30,EMP000045,not_required,False,True
+VEND000389,Titan Labs 0389,contractor,Germany,low,Due on Receipt,EMP000046,not_required,False,True
+VEND000390,Global Cloud 0390,facilities,United Kingdom,medium,Net 30,EMP000047,not_required,False,True
+VEND000391,Civic Consulting 0391,cloud,Germany,high,Net 60,EMP000048,not_required,False,True
+VEND000392,Civic Networks 0392,data,Brazil,low,Net 60,EMP000049,conditional,True,True
+VEND000393,Kinetic Systems 0393,software,Canada,high,Net 45,EMP000050,approved,True,True
+VEND000394,Skyline Security 0394,contractor,Australia,medium,Net 30,EMP000051,not_required,False,True
+VEND000395,Canyon Labs 0395,office,Netherlands,high,Net 30,EMP000052,not_required,False,True
+VEND000396,Sapphire Networks 0396,software,Brazil,low,Net 45,EMP000053,approved,True,True
+VEND000397,Pacific Labs 0397,security,United Kingdom,medium,Net 60,EMP000054,not_required,False,True
+VEND000398,Global Networks 0398,agency,Australia,low,Net 45,EMP000055,not_required,False,True
+VEND000399,Stonebridge Solutions 0399,software,Australia,high,Net 30,EMP000056,not_required,True,True
+VEND000400,Kinetic Consulting 0400,contractor,United States,medium,Net 30,EMP000057,not_required,False,True
+VEND000401,Core Software 0401,facilities,India,medium,Net 30,EMP000058,not_required,False,True
+VEND000402,Pacific Data 0402,legal,Canada,high,Net 45,EMP000059,not_required,False,True
+VEND000403,Lattice Software 0403,data,India,medium,Net 45,EMP000060,approved,True,True
+VEND000404,Global Systems 0404,data,Germany,medium,Net 30,EMP000061,not_required,True,True
+VEND000405,Northwind Digital 0405,software,Canada,high,Due on Receipt,EMP000062,approved,True,False
+VEND000406,Pacific Consulting 0406,agency,Singapore,low,Net 30,EMP000063,not_required,False,True
+VEND000407,Stratus Security 0407,recruiting,India,medium,Net 45,EMP000064,approved,True,True
+VEND000408,Sapphire Solutions 0408,security,Netherlands,medium,Net 30,EMP000065,approved,True,False
+VEND000409,Titan Software 0409,office,Brazil,low,Net 45,EMP000066,not_required,False,True
+VEND000410,Kinetic Systems 0410,agency,United States,high,Net 30,EMP000067,not_required,False,True
+VEND000411,Stonebridge Software 0411,software,Germany,medium,Due on Receipt,EMP000068,not_required,False,True
+VEND000412,Stonebridge Partners 0412,agency,Brazil,high,Net 30,EMP000069,not_required,False,True
+VEND000413,Ironwood Labs 0413,security,Singapore,high,Net 60,EMP000070,approved,True,True
+VEND000414,Vantage Group 0414,security,Brazil,high,Net 60,EMP000071,not_required,False,True
+VEND000415,Stonebridge Security 0415,facilities,United Kingdom,critical,Net 15,EMP000072,not_required,False,True
+VEND000416,Core Facilities 0416,cloud,United States,critical,Net 30,EMP000073,not_required,False,True
+VEND000417,Alpine Digital 0417,software,India,medium,Net 30,EMP000074,approved,True,False
+VEND000418,Sapphire Digital 0418,security,United States,high,Net 45,EMP000075,approved,True,True
+VEND000419,Arc Facilities 0419,cloud,United Kingdom,critical,Net 30,EMP000076,approved,True,True
+VEND000420,Prime Digital 0420,cloud,United States,critical,Net 60,EMP000077,not_required,True,False

@@ -1,0 +1,221 @@
+customer_id,parent_customer_id,company_name,account_type,segment,industry,region,country,territory_id,signup_date,customer_status,account_owner_employee_id,csm_employee_id,health_score,employee_count_band,annual_revenue_band,strategic_account_flag,parent_customer_status_reason
+CUST000001,CUST000001,Nova Energy 0001,customer,Strategic,Energy,EMEA,France,TERR011,2016-02-09,at_risk,EMP000007,EMP000009,51,1000-4999,$250M-$1B,True,standalone_self_reference
+CUST000002,CUST000002,Helix Capital 0002,customer,Strategic,Telecommunications,APAC,Singapore,TERR016,2019-01-02,active,EMP000008,EMP000010,78,1000-4999,$250M-$1B,True,standalone_self_reference
+CUST000003,CUST000003,Compass Works 0003,customer,Commercial,Media,LATAM,Argentina,TERR018,2016-04-26,active,EMP000009,EMP000011,77,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000004,CUST000004,Cedar Pharma 0004,prospect,Strategic,Professional Services,EMEA,Spain,TERR011,2021-03-31,trial,EMP000010,EMP000012,81,1000-4999,$50M-$250M,True,standalone_self_reference
+CUST000005,CUST000005,Nova Services 0005,prospect,Enterprise,Telecommunications,APAC,Japan,TERR015,2017-07-26,trial,EMP000011,EMP000013,78,5000-19999,$1B-$10B,False,standalone_self_reference
+CUST000006,CUST000006,Crescent Technologies 0006,prospect,Enterprise,Public Sector,APAC,Singapore,TERR015,2023-06-27,trial,EMP000012,EMP000014,67,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000007,CUST000007,Quantum Labs 0007,customer,Commercial,Financial Services,NA,Canada,TERR003,2016-01-30,active,EMP000013,EMP000015,87,100-499,$250M-$1B,False,standalone_self_reference
+CUST000008,CUST000008,Apex Services 0008,prospect,Strategic,Financial Services,NA,Mexico,TERR006,2021-11-26,trial,EMP000014,EMP000016,94,500-999,$50M-$250M,True,standalone_self_reference
+CUST000009,CUST000009,Zenith Logistics 0009,customer,Enterprise,Media,LATAM,Chile,TERR020,2022-10-01,at_risk,EMP000015,EMP000017,52,500-999,$10M-$50M,False,standalone_self_reference
+CUST000010,CUST000010,Summit Energy 0010,customer,Mid-Market,Energy,APAC,Japan,TERR014,2015-04-07,active,EMP000016,EMP000018,67,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000011,CUST000011,Keystone Energy 0011,customer,Strategic,Transportation,LATAM,Brazil,TERR021,2019-10-14,active,EMP000017,EMP000019,61,500-999,$1B-$10B,True,standalone_self_reference
+CUST000012,CUST000012,Granite Labs 0012,customer,Mid-Market,Media,APAC,Japan,TERR014,2017-10-02,active,EMP000018,EMP000020,86,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000013,CUST000013,Compass Bank 0013,customer,Commercial,Technology,EMEA,France,TERR008,2024-05-01,active,EMP000019,EMP000021,95,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000014,CUST000014,Helix Holdings 0014,customer,Enterprise,Financial Services,NA,Mexico,TERR005,2021-05-31,active,EMP000020,EMP000022,79,100-499,$1B-$10B,False,standalone_self_reference
+CUST000015,CUST000015,Trident Telecom 0015,customer,Mid-Market,Healthcare,NA,Canada,TERR004,2019-08-25,active,EMP000021,EMP000023,72,5000-19999,$1B-$10B,False,standalone_self_reference
+CUST000016,CUST000016,Horizon Bank 0016,customer,Enterprise,Education,APAC,Singapore,TERR015,2025-03-30,active,EMP000022,EMP000024,95,500-999,$1B-$10B,False,standalone_self_reference
+CUST000017,CUST000017,Cirrus Analytics 0017,prospect,Commercial,Public Sector,APAC,South Korea,TERR013,2026-02-04,prospect,EMP000023,EMP000025,0,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000018,CUST000018,Redwood Analytics 0018,customer,Enterprise,Professional Services,APAC,Japan,TERR015,2023-03-06,active,EMP000024,EMP000026,83,500-999,$1B-$10B,False,standalone_self_reference
+CUST000019,CUST000019,Terra Foods 0019,customer,Mid-Market,Manufacturing,NA,United States,TERR004,2021-10-02,active,EMP000025,EMP000027,85,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000020,CUST000020,Keystone Works 0020,customer,Mid-Market,Financial Services,APAC,Australia,TERR014,2018-01-05,active,EMP000026,EMP000028,76,100-499,$50M-$250M,False,standalone_self_reference
+CUST000021,CUST000021,Westbridge Robotics 0021,customer,Mid-Market,Retail,APAC,India,TERR014,2022-06-05,active,EMP000027,EMP000029,65,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000022,CUST000022,Helix Robotics 0022,customer,Commercial,Financial Services,NA,Mexico,TERR003,2021-05-15,active,EMP000028,EMP000030,76,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000023,CUST000023,Northstar Works 0023,customer,Enterprise,Manufacturing,NA,Mexico,TERR005,2024-05-06,active,EMP000029,EMP000031,96,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000024,CUST000024,Delta Energy 0024,customer,Mid-Market,Professional Services,NA,United States,TERR004,2022-07-09,at_risk,EMP000030,EMP000032,37,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000025,CUST000025,Trident Logistics 0025,prospect,Enterprise,Financial Services,EMEA,Sweden,TERR010,2020-04-08,prospect,EMP000031,EMP000033,0,100-499,$1B-$10B,False,standalone_self_reference
+CUST000026,CUST000026,Lighthouse Bank 0026,customer,Strategic,Education,NA,Mexico,TERR006,2018-11-01,active,EMP000032,EMP000034,63,500-999,$50M-$250M,True,standalone_self_reference
+CUST000027,CUST000027,Pinnacle Labs 0027,customer,Enterprise,Financial Services,NA,Mexico,TERR005,2017-07-02,active,EMP000033,EMP000035,94,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000028,CUST000028,Redwood Systems 0028,prospect,Mid-Market,Healthcare,APAC,South Korea,TERR014,2022-09-22,prospect,EMP000034,EMP000036,0,500-999,$1B-$10B,False,standalone_self_reference
+CUST000029,CUST000015,Delta Networks 0029,customer,Strategic,Education,NA,United States,TERR006,2025-03-11,active,EMP000035,EMP000037,86,1000-4999,$1B-$10B,True,subsidiary_parent_assigned
+CUST000030,CUST000030,Quantum Networks 0030,customer,Mid-Market,Manufacturing,EMEA,France,TERR009,2024-09-01,active,EMP000036,EMP000038,66,500-999,$250M-$1B,False,standalone_self_reference
+CUST000031,CUST000019,Quantum Analytics 0031,customer,Commercial,Technology,NA,United States,TERR003,2024-05-11,active,EMP000037,EMP000039,75,500-999,$250M-$1B,False,subsidiary_parent_assigned
+CUST000032,CUST000032,Evergreen Logistics 0032,customer,Commercial,Telecommunications,NA,Mexico,TERR003,2026-05-22,active,EMP000038,EMP000040,81,500-999,$50M-$250M,False,standalone_self_reference
+CUST000033,CUST000033,Orion Foods 0033,prospect,Enterprise,Transportation,NA,United States,TERR005,2021-09-01,trial,EMP000039,EMP000041,73,100-499,$10B+,False,standalone_self_reference
+CUST000034,CUST000034,Cedar Telecom 0034,customer,Enterprise,Healthcare,NA,United States,TERR005,2022-09-14,active,EMP000040,EMP000042,76,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000035,CUST000035,Westbridge Networks 0035,prospect,Enterprise,Public Sector,APAC,Australia,TERR015,2015-09-17,prospect,EMP000041,EMP000043,0,100-499,$50M-$250M,False,standalone_self_reference
+CUST000036,CUST000036,Nexus Holdings 0036,customer,Enterprise,Media,EMEA,Spain,TERR010,2023-10-15,active,EMP000042,EMP000044,90,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000037,CUST000037,Zenith Capital 0037,customer,Enterprise,Telecommunications,EMEA,Spain,TERR010,2016-02-11,active,EMP000043,EMP000045,85,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000038,CUST000038,Redwood Industries 0038,former_customer,Strategic,Professional Services,EMEA,Sweden,TERR011,2023-08-18,churned,EMP000044,EMP000046,37,100-499,$250M-$1B,True,standalone_self_reference
+CUST000039,CUST000039,Apex Energy 0039,former_customer,Strategic,Financial Services,NA,Canada,TERR006,2015-12-19,churned,EMP000045,EMP000047,27,5000-19999,$250M-$1B,True,standalone_self_reference
+CUST000040,CUST000040,Cedar Pharma 0040,customer,Mid-Market,Public Sector,NA,Mexico,TERR004,2023-09-28,active,EMP000046,EMP000048,92,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000041,CUST000041,BluePeak Holdings 0041,customer,Enterprise,Technology,APAC,Singapore,TERR015,2018-07-30,active,EMP000047,EMP000049,92,1000-4999,$10M-$50M,False,standalone_self_reference
+CUST000042,CUST000042,Cirrus Media 0042,prospect,Enterprise,Healthcare,EMEA,United Kingdom,TERR010,2022-05-24,prospect,EMP000048,EMP000050,0,500-999,$250M-$1B,False,standalone_self_reference
+CUST000043,CUST000005,Riverview Robotics 0043,customer,Commercial,Technology,NA,United States,TERR003,2020-12-09,active,EMP000049,EMP000051,65,100-499,$50M-$250M,False,subsidiary_parent_assigned
+CUST000044,CUST000044,BluePeak Networks 0044,customer,Mid-Market,Public Sector,APAC,India,TERR014,2022-08-07,active,EMP000050,EMP000052,87,100-499,$1B-$10B,False,standalone_self_reference
+CUST000045,CUST000045,Riverview Bank 0045,customer,Enterprise,Financial Services,EMEA,Spain,TERR010,2024-10-15,active,EMP000051,EMP000053,95,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000046,CUST000046,Delta Robotics 0046,customer,Enterprise,Professional Services,EMEA,United Kingdom,TERR010,2015-10-06,active,EMP000052,EMP000054,61,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000047,CUST000047,Oakridge Bank 0047,customer,Enterprise,Manufacturing,NA,United States,TERR005,2016-05-05,active,EMP000053,EMP000055,80,1000-4999,$10B+,False,standalone_self_reference
+CUST000048,CUST000048,Terra Systems 0048,customer,Enterprise,Professional Services,APAC,Singapore,TERR015,2023-12-12,paused,EMP000054,EMP000056,69,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000049,CUST000018,Evergreen Networks 0049,customer,Enterprise,Transportation,EMEA,United Kingdom,TERR010,2020-01-17,active,EMP000055,EMP000057,87,1000-4999,$1B-$10B,False,subsidiary_parent_assigned
+CUST000050,CUST000015,Keystone Analytics 0050,customer,Mid-Market,Manufacturing,LATAM,Argentina,TERR019,2025-07-19,active,EMP000056,EMP000058,63,100-499,$250M-$1B,False,subsidiary_parent_assigned
+CUST000051,CUST000051,Beacon Capital 0051,customer,Mid-Market,Transportation,APAC,Singapore,TERR014,2022-04-06,active,EMP000057,EMP000059,76,1000-4999,$10B+,False,standalone_self_reference
+CUST000052,CUST000052,Frontier Robotics 0052,prospect,Mid-Market,Education,NA,Mexico,TERR004,2021-12-25,prospect,EMP000058,EMP000060,0,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000053,CUST000053,Nexus Holdings 0053,customer,Mid-Market,Media,EMEA,Spain,TERR009,2025-09-19,active,EMP000059,EMP000061,91,5000-19999,$1B-$10B,False,standalone_self_reference
+CUST000054,CUST000004,Riverview Foods 0054,customer,Strategic,Public Sector,NA,Canada,TERR006,2020-10-18,active,EMP000060,EMP000062,91,100-499,$50M-$250M,True,subsidiary_parent_assigned
+CUST000055,CUST000055,Delta Foods 0055,prospect,Enterprise,Manufacturing,EMEA,Spain,TERR010,2019-03-17,prospect,EMP000061,EMP000063,0,500-999,$10M-$50M,False,standalone_self_reference
+CUST000056,CUST000056,Granite Health 0056,customer,Enterprise,Media,APAC,Australia,TERR015,2016-06-07,at_risk,EMP000062,EMP000064,48,20000+,$250M-$1B,False,standalone_self_reference
+CUST000057,CUST000024,Redwood Energy 0057,customer,Commercial,Education,NA,Canada,TERR003,2018-04-29,active,EMP000063,EMP000065,79,1000-4999,$1B-$10B,False,subsidiary_parent_assigned
+CUST000058,CUST000058,BluePeak Pharma 0058,customer,Enterprise,Transportation,NA,Mexico,TERR005,2023-09-17,active,EMP000064,EMP000066,85,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000059,CUST000059,Apex Pharma 0059,customer,Commercial,Media,NA,Mexico,TERR003,2017-06-22,active,EMP000065,EMP000067,90,20000+,$250M-$1B,False,standalone_self_reference
+CUST000060,CUST000024,Evergreen Robotics 0060,customer,Enterprise,Media,APAC,New Zealand,TERR015,2017-09-03,past_due,EMP000066,EMP000068,50,500-999,$50M-$250M,False,subsidiary_parent_assigned
+CUST000061,CUST000019,Northstar Robotics 0061,customer,Enterprise,Media,NA,Mexico,TERR005,2021-05-05,active,EMP000067,EMP000069,92,1000-4999,$10B+,False,subsidiary_parent_assigned
+CUST000062,CUST000018,Frontier Services 0062,prospect,Enterprise,Telecommunications,EMEA,Sweden,TERR010,2017-05-08,trial,EMP000068,EMP000070,90,1000-4999,$50M-$250M,False,subsidiary_parent_assigned
+CUST000063,CUST000063,Horizon Labs 0063,customer,Mid-Market,Education,NA,United States,TERR004,2017-11-02,active,EMP000069,EMP000071,68,500-999,$1B-$10B,False,standalone_self_reference
+CUST000064,CUST000005,Quantum Analytics 0064,customer,Mid-Market,Healthcare,EMEA,Spain,TERR009,2020-04-20,active,EMP000070,EMP000072,72,5000-19999,$50M-$250M,False,subsidiary_parent_assigned
+CUST000065,CUST000065,Delta Analytics 0065,prospect,Commercial,Transportation,EMEA,France,TERR008,2015-05-22,prospect,EMP000071,EMP000073,0,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000066,CUST000066,Cedar Networks 0066,customer,Commercial,Manufacturing,NA,United States,TERR003,2019-04-06,active,EMP000072,EMP000074,62,20000+,$250M-$1B,False,standalone_self_reference
+CUST000067,CUST000067,Cedar Systems 0067,customer,Commercial,Healthcare,NA,Canada,TERR003,2016-08-21,active,EMP000073,EMP000075,92,100-499,$50M-$250M,False,standalone_self_reference
+CUST000068,CUST000068,Compass Retail 0068,customer,Enterprise,Public Sector,APAC,India,TERR015,2015-07-19,at_risk,EMP000074,EMP000076,36,5000-19999,$10M-$50M,False,standalone_self_reference
+CUST000069,CUST000069,Apex Networks 0069,customer,Mid-Market,Education,APAC,Japan,TERR014,2023-02-20,active,EMP000075,EMP000077,60,20000+,$10B+,False,standalone_self_reference
+CUST000070,CUST000070,Nexus Telecom 0070,customer,Enterprise,Transportation,NA,Mexico,TERR005,2022-10-28,active,EMP000076,EMP000078,87,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000071,CUST000024,Cirrus Services 0071,customer,Mid-Market,Manufacturing,APAC,Australia,TERR014,2023-10-25,active,EMP000077,EMP000079,80,5000-19999,$250M-$1B,False,subsidiary_parent_assigned
+CUST000072,CUST000072,Summit Logistics 0072,customer,Commercial,Technology,EMEA,Germany,TERR008,2025-11-14,active,EMP000078,EMP000080,71,100-499,$10B+,False,standalone_self_reference
+CUST000073,CUST000073,Riverview Capital 0073,prospect,Commercial,Media,LATAM,Colombia,TERR018,2024-07-30,prospect,EMP000079,EMP000081,0,20000+,$250M-$1B,False,standalone_self_reference
+CUST000074,CUST000074,Cobalt Systems 0074,customer,Enterprise,Transportation,APAC,Australia,TERR015,2025-08-23,active,EMP000080,EMP000082,65,500-999,$1B-$10B,False,standalone_self_reference
+CUST000075,CUST000075,Cirrus Robotics 0075,customer,Strategic,Education,NA,United States,TERR006,2016-08-14,active,EMP000081,EMP000083,84,500-999,$1B-$10B,True,standalone_self_reference
+CUST000076,CUST000076,Lighthouse Systems 0076,former_customer,Enterprise,Energy,APAC,Singapore,TERR015,2020-07-24,churned,EMP000082,EMP000084,41,20000+,$250M-$1B,False,standalone_self_reference
+CUST000077,CUST000077,Compass Holdings 0077,customer,Commercial,Education,APAC,South Korea,TERR013,2021-02-17,active,EMP000083,EMP000085,71,20000+,$1B-$10B,False,standalone_self_reference
+CUST000078,CUST000078,Helix Retail 0078,customer,Enterprise,Technology,EMEA,Netherlands,TERR010,2016-04-21,at_risk,EMP000084,EMP000086,41,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000079,CUST000079,Westbridge Robotics 0079,customer,Mid-Market,Retail,NA,Canada,TERR004,2018-05-30,paused,EMP000085,EMP000087,90,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000080,CUST000080,Silverline Analytics 0080,prospect,Enterprise,Energy,EMEA,Sweden,TERR010,2017-09-28,prospect,EMP000086,EMP000088,0,500-999,$10M-$50M,False,standalone_self_reference
+CUST000081,CUST000081,Meridian Media 0081,customer,Enterprise,Public Sector,APAC,Japan,TERR015,2015-09-09,active,EMP000087,EMP000089,73,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000082,CUST000082,Silverline Analytics 0082,customer,Enterprise,Manufacturing,EMEA,Netherlands,TERR010,2020-06-09,active,EMP000088,EMP000090,90,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000083,CUST000017,Nova Services 0083,customer,Enterprise,Financial Services,NA,Mexico,TERR005,2017-03-02,active,EMP000089,EMP000091,76,500-999,$50M-$250M,False,subsidiary_parent_assigned
+CUST000084,CUST000084,Beacon Pharma 0084,former_customer,Enterprise,Technology,NA,Canada,TERR005,2015-01-28,churned,EMP000090,EMP000092,56,5000-19999,$10B+,False,standalone_self_reference
+CUST000085,CUST000085,Atlas Systems 0085,customer,Enterprise,Telecommunications,APAC,Singapore,TERR015,2020-07-30,active,EMP000091,EMP000093,70,20000+,$1B-$10B,False,standalone_self_reference
+CUST000086,CUST000020,Quantum Systems 0086,customer,Enterprise,Telecommunications,APAC,Singapore,TERR015,2024-07-01,active,EMP000092,EMP000094,86,500-999,$250M-$1B,False,subsidiary_parent_assigned
+CUST000087,CUST000087,Terra Services 0087,customer,Strategic,Telecommunications,NA,Mexico,TERR006,2017-06-10,past_due,EMP000093,EMP000095,55,1000-4999,$10M-$50M,True,standalone_self_reference
+CUST000088,CUST000088,Silverline Capital 0088,customer,Mid-Market,Transportation,LATAM,Chile,TERR019,2025-07-08,active,EMP000094,EMP000096,75,5000-19999,$10M-$50M,False,standalone_self_reference
+CUST000089,CUST000089,Zenith Robotics 0089,customer,Enterprise,Education,LATAM,Brazil,TERR020,2018-11-28,active,EMP000095,EMP000097,63,5000-19999,$10B+,False,standalone_self_reference
+CUST000090,CUST000011,Lighthouse Health 0090,customer,Enterprise,Education,EMEA,France,TERR010,2018-10-28,active,EMP000096,EMP000098,82,5000-19999,$1B-$10B,False,subsidiary_parent_assigned
+CUST000091,CUST000091,Silverline Robotics 0091,prospect,Enterprise,Transportation,APAC,South Korea,TERR015,2024-08-29,prospect,EMP000097,EMP000099,0,500-999,$250M-$1B,False,standalone_self_reference
+CUST000092,CUST000092,Northstar Foods 0092,prospect,Mid-Market,Healthcare,EMEA,Sweden,TERR009,2021-05-10,trial,EMP000098,EMP000100,81,1000-4999,$10B+,False,standalone_self_reference
+CUST000093,CUST000093,Harbor Services 0093,customer,Enterprise,Healthcare,APAC,Singapore,TERR015,2025-07-28,active,EMP000099,EMP000101,78,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000094,CUST000094,Zenith Energy 0094,customer,Mid-Market,Professional Services,EMEA,Netherlands,TERR009,2016-03-03,active,EMP000100,EMP000102,62,20000+,$1B-$10B,False,standalone_self_reference
+CUST000095,CUST000095,Evergreen Energy 0095,prospect,Enterprise,Media,NA,Mexico,TERR005,2016-09-03,prospect,EMP000101,EMP000103,0,5000-19999,$1B-$10B,False,standalone_self_reference
+CUST000096,CUST000096,Pinnacle Capital 0096,prospect,Commercial,Healthcare,NA,Mexico,TERR003,2024-08-08,prospect,EMP000102,EMP000104,0,5000-19999,$1B-$10B,False,standalone_self_reference
+CUST000097,CUST000097,Trident Foods 0097,former_customer,Strategic,Transportation,LATAM,Chile,TERR021,2020-10-27,churned,EMP000103,EMP000105,50,1000-4999,$10B+,True,standalone_self_reference
+CUST000098,CUST000098,Quantum Retail 0098,prospect,Mid-Market,Energy,EMEA,Sweden,TERR009,2024-01-20,prospect,EMP000104,EMP000106,0,100-499,$250M-$1B,False,standalone_self_reference
+CUST000099,CUST000099,Zenith Foods 0099,customer,Mid-Market,Financial Services,NA,Canada,TERR004,2017-03-17,active,EMP000105,EMP000107,65,20000+,$1B-$10B,False,standalone_self_reference
+CUST000100,CUST000100,Nova Foods 0100,customer,Strategic,Energy,NA,United States,TERR006,2024-06-03,at_risk,EMP000106,EMP000108,25,500-999,$1B-$10B,True,standalone_self_reference
+CUST000101,CUST000025,Trident Bank 0101,customer,Strategic,Retail,NA,Mexico,TERR006,2026-06-02,active,EMP000107,EMP000109,70,5000-19999,$1B-$10B,True,subsidiary_parent_assigned
+CUST000102,CUST000102,Silverline Robotics 0102,customer,Enterprise,Manufacturing,EMEA,Germany,TERR010,2015-05-28,active,EMP000108,EMP000110,66,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000103,CUST000103,Crescent Retail 0103,customer,Mid-Market,Financial Services,NA,Canada,TERR004,2024-05-14,active,EMP000109,EMP000111,61,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000104,CUST000104,Keystone Foods 0104,customer,Commercial,Retail,APAC,New Zealand,TERR013,2020-07-08,active,EMP000110,EMP000112,71,5000-19999,$10M-$50M,False,standalone_self_reference
+CUST000105,CUST000105,Aurora Energy 0105,customer,Enterprise,Healthcare,NA,Canada,TERR005,2018-08-18,paused,EMP000111,EMP000113,87,20000+,$250M-$1B,False,standalone_self_reference
+CUST000106,CUST000106,Harbor Bank 0106,former_customer,Enterprise,Retail,EMEA,Netherlands,TERR010,2016-12-21,churned,EMP000112,EMP000114,47,100-499,$250M-$1B,False,standalone_self_reference
+CUST000107,CUST000107,Nexus Technologies 0107,customer,Commercial,Retail,APAC,Singapore,TERR013,2018-01-29,active,EMP000113,EMP000115,68,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000108,CUST000108,Vertex Systems 0108,prospect,Enterprise,Media,APAC,Japan,TERR015,2025-02-16,prospect,EMP000114,EMP000116,0,500-999,$50M-$250M,False,standalone_self_reference
+CUST000109,CUST000023,Westbridge Retail 0109,prospect,Enterprise,Public Sector,NA,Canada,TERR005,2020-07-21,trial,EMP000115,EMP000117,88,1000-4999,$250M-$1B,False,subsidiary_parent_assigned
+CUST000110,CUST000110,Harbor Foods 0110,prospect,Commercial,Media,NA,United States,TERR003,2019-02-25,prospect,EMP000116,EMP000118,0,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000111,CUST000111,Nexus Analytics 0111,customer,Enterprise,Education,APAC,Australia,TERR015,2021-12-08,active,EMP000117,EMP000119,80,500-999,$10B+,False,standalone_self_reference
+CUST000112,CUST000112,Helix Analytics 0112,customer,Mid-Market,Telecommunications,NA,Mexico,TERR004,2021-12-28,active,EMP000118,EMP000008,76,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000113,CUST000113,Meridian Analytics 0113,customer,Enterprise,Media,NA,Canada,TERR005,2024-06-17,active,EMP000119,EMP000009,82,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000114,CUST000114,Quantum Capital 0114,customer,Commercial,Healthcare,EMEA,France,TERR008,2026-01-06,active,EMP000006,EMP000010,69,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000115,CUST000115,Evergreen Works 0115,customer,Mid-Market,Professional Services,APAC,New Zealand,TERR014,2022-03-28,active,EMP000007,EMP000011,64,20000+,$250M-$1B,False,standalone_self_reference
+CUST000116,CUST000116,Redwood Retail 0116,customer,Strategic,Financial Services,LATAM,Colombia,TERR021,2018-05-13,active,EMP000008,EMP000012,75,500-999,$50M-$250M,True,standalone_self_reference
+CUST000117,CUST000023,Atlas Energy 0117,former_customer,Strategic,Healthcare,APAC,New Zealand,TERR016,2019-06-05,churned,EMP000009,EMP000013,27,500-999,$1B-$10B,True,subsidiary_parent_assigned
+CUST000118,CUST000118,Atlas Pharma 0118,customer,Mid-Market,Technology,EMEA,Spain,TERR009,2020-03-24,active,EMP000010,EMP000014,72,20000+,$1B-$10B,False,standalone_self_reference
+CUST000119,CUST000020,Orion Works 0119,customer,Commercial,Telecommunications,EMEA,France,TERR008,2019-07-20,active,EMP000011,EMP000015,60,1000-4999,$50M-$250M,False,subsidiary_parent_assigned
+CUST000120,CUST000120,Redwood Telecom 0120,customer,Enterprise,Education,NA,Canada,TERR005,2020-09-25,active,EMP000012,EMP000016,80,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000121,CUST000016,Keystone Capital 0121,prospect,Mid-Market,Retail,APAC,Singapore,TERR014,2015-11-30,trial,EMP000013,EMP000017,94,500-999,$50M-$250M,False,subsidiary_parent_assigned
+CUST000122,CUST000122,Cedar Analytics 0122,customer,Enterprise,Telecommunications,LATAM,Colombia,TERR020,2023-10-11,active,EMP000014,EMP000018,95,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000123,CUST000123,Granite Networks 0123,prospect,Enterprise,Public Sector,APAC,South Korea,TERR015,2022-12-21,prospect,EMP000015,EMP000019,0,100-499,$50M-$250M,False,standalone_self_reference
+CUST000124,CUST000124,Oakridge Robotics 0124,prospect,Mid-Market,Energy,NA,Canada,TERR004,2016-12-30,prospect,EMP000016,EMP000020,0,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000125,CUST000013,Trident Analytics 0125,prospect,Strategic,Education,NA,United States,TERR006,2015-07-19,trial,EMP000017,EMP000021,72,1000-4999,$10B+,True,subsidiary_parent_assigned
+CUST000126,CUST000126,Helix Energy 0126,customer,Commercial,Retail,NA,Canada,TERR003,2015-12-23,past_due,EMP000018,EMP000022,57,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000127,CUST000017,Summit Energy 0127,customer,Strategic,Education,LATAM,Colombia,TERR021,2018-09-01,active,EMP000019,EMP000023,83,5000-19999,$50M-$250M,True,subsidiary_parent_assigned
+CUST000128,CUST000128,Nexus Foods 0128,customer,Strategic,Manufacturing,EMEA,France,TERR011,2018-12-16,active,EMP000020,EMP000024,75,5000-19999,$250M-$1B,True,standalone_self_reference
+CUST000129,CUST000129,Crescent Health 0129,customer,Mid-Market,Financial Services,EMEA,Netherlands,TERR009,2023-12-09,active,EMP000021,EMP000025,87,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000130,CUST000130,Redwood Networks 0130,prospect,Commercial,Manufacturing,APAC,Australia,TERR013,2025-12-14,prospect,EMP000022,EMP000026,0,500-999,$250M-$1B,False,standalone_self_reference
+CUST000131,CUST000131,Keystone Media 0131,customer,Strategic,Professional Services,NA,Canada,TERR006,2017-08-09,active,EMP000023,EMP000027,79,1000-4999,$1B-$10B,True,standalone_self_reference
+CUST000132,CUST000009,Delta Retail 0132,prospect,Strategic,Manufacturing,APAC,New Zealand,TERR016,2019-04-18,prospect,EMP000024,EMP000028,0,1000-4999,$50M-$250M,True,subsidiary_parent_assigned
+CUST000133,CUST000133,Evergreen Logistics 0133,customer,Enterprise,Education,NA,United States,TERR005,2020-09-28,active,EMP000025,EMP000029,62,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000134,CUST000134,Harbor Labs 0134,prospect,Mid-Market,Media,APAC,Australia,TERR014,2019-12-13,trial,EMP000026,EMP000030,70,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000135,CUST000135,Pinnacle Systems 0135,customer,Enterprise,Technology,NA,United States,TERR005,2026-05-01,active,EMP000027,EMP000031,71,500-999,$50M-$250M,False,standalone_self_reference
+CUST000136,CUST000007,Trident Holdings 0136,customer,Commercial,Financial Services,APAC,Japan,TERR013,2018-07-25,active,EMP000028,EMP000032,63,1000-4999,$50M-$250M,False,subsidiary_parent_assigned
+CUST000137,CUST000137,BluePeak Holdings 0137,customer,Enterprise,Education,LATAM,Chile,TERR020,2018-01-03,active,EMP000029,EMP000033,96,100-499,$1B-$10B,False,standalone_self_reference
+CUST000138,CUST000138,Riverview Systems 0138,customer,Strategic,Professional Services,EMEA,United Kingdom,TERR011,2020-07-16,active,EMP000030,EMP000034,71,20000+,$10B+,True,standalone_self_reference
+CUST000139,CUST000139,Terra Systems 0139,customer,Enterprise,Manufacturing,APAC,India,TERR015,2026-05-05,past_due,EMP000031,EMP000035,43,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000140,CUST000019,Horizon Industries 0140,customer,Enterprise,Technology,EMEA,Sweden,TERR010,2018-02-19,active,EMP000032,EMP000036,82,500-999,$50M-$250M,False,subsidiary_parent_assigned
+CUST000141,CUST000001,Compass Media 0141,former_customer,Commercial,Education,EMEA,United Arab Emirates,TERR008,2021-05-24,churned,EMP000033,EMP000037,40,5000-19999,$250M-$1B,False,subsidiary_parent_assigned
+CUST000142,CUST000142,Frontier Retail 0142,customer,Enterprise,Telecommunications,NA,Canada,TERR005,2023-04-01,active,EMP000034,EMP000038,74,100-499,$250M-$1B,False,standalone_self_reference
+CUST000143,CUST000143,Vertex Media 0143,prospect,Enterprise,Technology,NA,United States,TERR005,2016-09-26,prospect,EMP000035,EMP000039,0,100-499,$1B-$10B,False,standalone_self_reference
+CUST000144,CUST000005,Crescent Bank 0144,customer,Enterprise,Energy,NA,United States,TERR005,2022-11-18,at_risk,EMP000036,EMP000040,51,5000-19999,$50M-$250M,False,subsidiary_parent_assigned
+CUST000145,CUST000145,Nova Logistics 0145,customer,Mid-Market,Retail,NA,Mexico,TERR004,2017-05-27,at_risk,EMP000037,EMP000041,32,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000146,CUST000146,Lighthouse Industries 0146,customer,Strategic,Telecommunications,NA,Canada,TERR006,2026-05-10,active,EMP000038,EMP000042,66,1000-4999,$10M-$50M,True,standalone_self_reference
+CUST000147,CUST000147,Frontier Logistics 0147,customer,Commercial,Retail,APAC,Singapore,TERR013,2015-04-22,active,EMP000039,EMP000043,59,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000148,CUST000148,Quantum Bank 0148,former_customer,Mid-Market,Professional Services,NA,United States,TERR004,2015-07-31,churned,EMP000040,EMP000044,51,100-499,$250M-$1B,False,standalone_self_reference
+CUST000149,CUST000149,Lighthouse Bank 0149,former_customer,Enterprise,Manufacturing,APAC,Singapore,TERR015,2017-05-07,churned,EMP000041,EMP000045,32,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000150,CUST000150,Vertex Systems 0150,customer,Enterprise,Energy,NA,United States,TERR005,2020-07-21,active,EMP000042,EMP000046,63,5000-19999,$1B-$10B,False,standalone_self_reference
+CUST000151,CUST000151,Frontier Pharma 0151,customer,Enterprise,Telecommunications,NA,United States,TERR005,2019-11-01,active,EMP000043,EMP000047,76,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000152,CUST000152,Helix Telecom 0152,former_customer,Strategic,Telecommunications,LATAM,Argentina,TERR021,2022-07-04,churned,EMP000044,EMP000048,47,5000-19999,$50M-$250M,True,standalone_self_reference
+CUST000153,CUST000153,BluePeak Networks 0153,former_customer,Enterprise,Telecommunications,APAC,India,TERR015,2016-11-05,churned,EMP000045,EMP000049,37,1000-4999,$10M-$50M,False,standalone_self_reference
+CUST000154,CUST000154,Vertex Technologies 0154,customer,Enterprise,Financial Services,APAC,New Zealand,TERR015,2018-06-12,active,EMP000046,EMP000050,74,5000-19999,$1B-$10B,False,standalone_self_reference
+CUST000155,CUST000155,Evergreen Robotics 0155,prospect,Enterprise,Transportation,APAC,Japan,TERR015,2026-01-12,prospect,EMP000047,EMP000051,0,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000156,CUST000156,Terra Labs 0156,customer,Strategic,Media,NA,Mexico,TERR006,2021-10-14,active,EMP000048,EMP000052,64,500-999,$50M-$250M,True,standalone_self_reference
+CUST000157,CUST000157,Terra Retail 0157,customer,Enterprise,Technology,NA,Canada,TERR005,2015-10-17,active,EMP000049,EMP000053,93,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000158,CUST000158,Helix Bank 0158,customer,Enterprise,Healthcare,EMEA,United Arab Emirates,TERR010,2020-03-02,active,EMP000050,EMP000054,88,100-499,$50M-$250M,False,standalone_self_reference
+CUST000159,CUST000159,Oakridge Labs 0159,customer,Strategic,Public Sector,EMEA,Spain,TERR011,2018-09-19,active,EMP000051,EMP000055,95,20000+,$10B+,True,standalone_self_reference
+CUST000160,CUST000160,Nova Retail 0160,former_customer,Commercial,Media,APAC,Japan,TERR013,2025-03-01,churned,EMP000052,EMP000056,56,20000+,$10M-$50M,False,standalone_self_reference
+CUST000161,CUST000161,Quantum Robotics 0161,customer,Enterprise,Education,EMEA,Netherlands,TERR010,2024-05-26,active,EMP000053,EMP000057,79,20000+,$250M-$1B,False,standalone_self_reference
+CUST000162,CUST000162,Silverline Systems 0162,customer,Enterprise,Media,NA,Canada,TERR005,2017-08-31,past_due,EMP000054,EMP000058,40,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000163,CUST000163,Nova Foods 0163,former_customer,Enterprise,Retail,NA,United States,TERR005,2015-12-13,churned,EMP000055,EMP000059,57,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000164,CUST000164,Horizon Foods 0164,customer,Enterprise,Professional Services,EMEA,United Arab Emirates,TERR010,2023-01-12,active,EMP000056,EMP000060,83,100-499,$250M-$1B,False,standalone_self_reference
+CUST000165,CUST000165,Frontier Analytics 0165,prospect,Mid-Market,Education,EMEA,Sweden,TERR009,2016-05-05,prospect,EMP000057,EMP000061,0,500-999,$50M-$250M,False,standalone_self_reference
+CUST000166,CUST000005,Vertex Systems 0166,customer,Mid-Market,Media,NA,Mexico,TERR004,2019-06-08,active,EMP000058,EMP000062,91,1000-4999,$1B-$10B,False,subsidiary_parent_assigned
+CUST000167,CUST000019,Zenith Technologies 0167,prospect,Strategic,Healthcare,NA,Canada,TERR006,2018-08-22,prospect,EMP000059,EMP000063,0,1000-4999,$10M-$50M,True,subsidiary_parent_assigned
+CUST000168,CUST000168,Cirrus Logistics 0168,customer,Commercial,Manufacturing,NA,Canada,TERR003,2016-08-13,active,EMP000060,EMP000064,66,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000169,CUST000169,Horizon Services 0169,customer,Enterprise,Financial Services,NA,United States,TERR005,2025-12-03,active,EMP000061,EMP000065,83,100-499,$10M-$50M,False,standalone_self_reference
+CUST000170,CUST000170,Nexus Services 0170,customer,Commercial,Technology,APAC,Australia,TERR013,2017-04-28,past_due,EMP000062,EMP000066,31,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000171,CUST000171,Redwood Health 0171,customer,Enterprise,Education,NA,United States,TERR005,2025-01-30,active,EMP000063,EMP000067,66,20000+,$10M-$50M,False,standalone_self_reference
+CUST000172,CUST000024,Delta Media 0172,customer,Commercial,Retail,EMEA,United Kingdom,TERR008,2015-02-05,active,EMP000064,EMP000068,68,5000-19999,$1B-$10B,False,subsidiary_parent_assigned
+CUST000173,CUST000173,Quantum Logistics 0173,prospect,Mid-Market,Energy,EMEA,United Kingdom,TERR009,2016-01-24,prospect,EMP000065,EMP000069,0,5000-19999,$10M-$50M,False,standalone_self_reference
+CUST000174,CUST000174,Aurora Services 0174,customer,Commercial,Retail,NA,Mexico,TERR003,2017-03-24,active,EMP000066,EMP000070,86,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000175,CUST000021,Pinnacle Systems 0175,customer,Enterprise,Manufacturing,NA,United States,TERR005,2022-06-28,active,EMP000067,EMP000071,70,20000+,$10B+,False,subsidiary_parent_assigned
+CUST000176,CUST000018,Cirrus Labs 0176,customer,Mid-Market,Transportation,NA,Canada,TERR004,2026-06-05,active,EMP000068,EMP000072,60,1000-4999,$10M-$50M,False,subsidiary_parent_assigned
+CUST000177,CUST000177,Terra Holdings 0177,former_customer,Commercial,Manufacturing,APAC,Singapore,TERR013,2016-02-10,churned,EMP000069,EMP000073,49,500-999,$50M-$250M,False,standalone_self_reference
+CUST000178,CUST000178,Harbor Pharma 0178,customer,Enterprise,Technology,NA,Mexico,TERR005,2019-11-24,paused,EMP000070,EMP000074,77,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000179,CUST000179,Granite Bank 0179,customer,Commercial,Professional Services,NA,Canada,TERR003,2019-06-11,active,EMP000071,EMP000075,92,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000180,CUST000180,Terra Retail 0180,customer,Mid-Market,Media,NA,United States,TERR004,2023-12-07,active,EMP000072,EMP000076,94,500-999,$250M-$1B,False,standalone_self_reference
+CUST000181,CUST000181,Harbor Telecom 0181,customer,Strategic,Manufacturing,EMEA,Germany,TERR011,2021-12-14,at_risk,EMP000073,EMP000077,32,500-999,$10B+,True,standalone_self_reference
+CUST000182,CUST000182,Helix Technologies 0182,prospect,Strategic,Public Sector,APAC,Japan,TERR016,2015-04-28,prospect,EMP000074,EMP000078,0,1000-4999,$250M-$1B,True,standalone_self_reference
+CUST000183,CUST000183,Summit Technologies 0183,prospect,Mid-Market,Healthcare,APAC,Singapore,TERR014,2016-03-29,prospect,EMP000075,EMP000079,0,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000184,CUST000184,Trident Systems 0184,customer,Mid-Market,Healthcare,APAC,New Zealand,TERR014,2018-10-29,active,EMP000076,EMP000080,59,20000+,$250M-$1B,False,standalone_self_reference
+CUST000185,CUST000006,Aurora Robotics 0185,customer,Mid-Market,Energy,EMEA,Netherlands,TERR009,2016-10-02,active,EMP000077,EMP000081,94,20000+,$50M-$250M,False,subsidiary_parent_assigned
+CUST000186,CUST000186,Nova Analytics 0186,customer,Enterprise,Telecommunications,NA,United States,TERR005,2025-05-28,active,EMP000078,EMP000082,67,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000187,CUST000020,Compass Analytics 0187,customer,Enterprise,Professional Services,LATAM,Argentina,TERR020,2021-04-20,active,EMP000079,EMP000083,84,500-999,$250M-$1B,False,subsidiary_parent_assigned
+CUST000188,CUST000188,Meridian Telecom 0188,customer,Commercial,Technology,NA,United States,TERR003,2022-07-13,active,EMP000080,EMP000084,84,1000-4999,$10M-$50M,False,standalone_self_reference
+CUST000189,CUST000189,Evergreen Energy 0189,customer,Mid-Market,Retail,EMEA,United Kingdom,TERR009,2018-06-02,active,EMP000081,EMP000085,86,500-999,$50M-$250M,False,standalone_self_reference
+CUST000190,CUST000190,Nexus Capital 0190,customer,Commercial,Manufacturing,APAC,Japan,TERR013,2026-04-05,at_risk,EMP000082,EMP000086,55,100-499,$250M-$1B,False,standalone_self_reference
+CUST000191,CUST000191,Zenith Holdings 0191,customer,Commercial,Retail,NA,Mexico,TERR003,2015-02-03,active,EMP000083,EMP000087,67,20000+,$50M-$250M,False,standalone_self_reference
+CUST000192,CUST000192,Nova Logistics 0192,customer,Enterprise,Technology,APAC,Singapore,TERR015,2021-01-05,active,EMP000084,EMP000088,88,20000+,$250M-$1B,False,standalone_self_reference
+CUST000193,CUST000193,Crescent Networks 0193,prospect,Commercial,Public Sector,APAC,India,TERR013,2020-06-26,trial,EMP000085,EMP000089,95,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000194,CUST000194,Evergreen Networks 0194,customer,Mid-Market,Retail,NA,Mexico,TERR004,2022-05-03,past_due,EMP000086,EMP000090,56,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000195,CUST000195,Quantum Pharma 0195,former_customer,Enterprise,Financial Services,NA,United States,TERR005,2016-04-03,churned,EMP000087,EMP000091,37,100-499,$1B-$10B,False,standalone_self_reference
+CUST000196,CUST000196,Cobalt Robotics 0196,prospect,Commercial,Financial Services,EMEA,France,TERR008,2016-03-14,prospect,EMP000088,EMP000092,0,500-999,$250M-$1B,False,standalone_self_reference
+CUST000197,CUST000197,Riverview Energy 0197,customer,Mid-Market,Professional Services,APAC,India,TERR014,2017-04-01,at_risk,EMP000089,EMP000093,33,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000198,CUST000198,Harbor Energy 0198,prospect,Enterprise,Public Sector,NA,United States,TERR005,2019-01-06,trial,EMP000090,EMP000094,95,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000199,CUST000199,Oakridge Robotics 0199,customer,Enterprise,Healthcare,NA,Canada,TERR005,2016-01-18,active,EMP000091,EMP000095,93,500-999,$1B-$10B,False,standalone_self_reference
+CUST000200,CUST000007,Meridian Health 0200,customer,Mid-Market,Retail,NA,Mexico,TERR004,2015-02-21,active,EMP000092,EMP000096,81,100-499,$10M-$50M,False,subsidiary_parent_assigned
+CUST000201,CUST000201,Cobalt Retail 0201,customer,Mid-Market,Professional Services,NA,United States,TERR004,2021-10-29,past_due,EMP000093,EMP000097,30,1000-4999,$50M-$250M,False,standalone_self_reference
+CUST000202,CUST000022,Zenith Pharma 0202,customer,Enterprise,Education,EMEA,Spain,TERR010,2021-06-17,active,EMP000094,EMP000098,93,5000-19999,$10M-$50M,False,subsidiary_parent_assigned
+CUST000203,CUST000203,Horizon Retail 0203,prospect,Commercial,Financial Services,APAC,Australia,TERR013,2026-03-04,trial,EMP000095,EMP000099,85,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000204,CUST000204,Quantum Telecom 0204,customer,Enterprise,Telecommunications,NA,United States,TERR005,2015-06-12,active,EMP000096,EMP000100,67,1000-4999,$10B+,False,standalone_self_reference
+CUST000205,CUST000205,Nova Robotics 0205,customer,Strategic,Telecommunications,LATAM,Chile,TERR021,2020-07-03,active,EMP000097,EMP000101,67,100-499,$50M-$250M,True,standalone_self_reference
+CUST000206,CUST000206,Redwood Labs 0206,customer,Commercial,Technology,EMEA,Germany,TERR008,2016-02-20,active,EMP000098,EMP000102,62,20000+,$1B-$10B,False,standalone_self_reference
+CUST000207,CUST000005,Nova Labs 0207,customer,Enterprise,Technology,APAC,New Zealand,TERR015,2022-02-15,past_due,EMP000099,EMP000103,57,1000-4999,$1B-$10B,False,subsidiary_parent_assigned
+CUST000208,CUST000208,Silverline Telecom 0208,customer,Mid-Market,Energy,EMEA,United Kingdom,TERR009,2017-11-25,active,EMP000100,EMP000104,91,100-499,$250M-$1B,False,standalone_self_reference
+CUST000209,CUST000209,Zenith Networks 0209,customer,Enterprise,Education,APAC,New Zealand,TERR015,2019-09-06,active,EMP000101,EMP000105,75,5000-19999,$250M-$1B,False,standalone_self_reference
+CUST000210,CUST000210,Cirrus Health 0210,customer,Strategic,Healthcare,APAC,Australia,TERR016,2020-01-06,active,EMP000102,EMP000106,79,5000-19999,$50M-$250M,True,standalone_self_reference
+CUST000211,CUST000211,Granite Services 0211,customer,Mid-Market,Energy,NA,United States,TERR004,2024-01-11,active,EMP000103,EMP000107,94,1000-4999,$10M-$50M,False,standalone_self_reference
+CUST000212,CUST000023,Nova Logistics 0212,customer,Mid-Market,Public Sector,EMEA,United Kingdom,TERR009,2025-03-18,at_risk,EMP000104,EMP000108,57,1000-4999,$10B+,False,subsidiary_parent_assigned
+CUST000213,CUST000213,Cobalt Foods 0213,former_customer,Enterprise,Energy,NA,Canada,TERR005,2022-01-30,churned,EMP000105,EMP000109,49,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000214,CUST000214,Zenith Telecom 0214,customer,Commercial,Telecommunications,NA,United States,TERR003,2015-04-23,active,EMP000106,EMP000110,64,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000215,CUST000215,Lighthouse Pharma 0215,customer,Enterprise,Energy,LATAM,Brazil,TERR020,2021-08-25,active,EMP000107,EMP000111,64,1000-4999,$250M-$1B,False,standalone_self_reference
+CUST000216,CUST000216,Oakridge Health 0216,customer,Strategic,Transportation,APAC,India,TERR016,2022-03-14,active,EMP000108,EMP000112,88,20000+,$250M-$1B,True,standalone_self_reference
+CUST000217,CUST000217,Evergreen Analytics 0217,customer,Mid-Market,Manufacturing,EMEA,United Kingdom,TERR009,2021-10-07,active,EMP000109,EMP000113,71,5000-19999,$50M-$250M,False,standalone_self_reference
+CUST000218,CUST000218,Atlas Robotics 0218,customer,Commercial,Education,NA,United States,TERR003,2016-09-10,active,EMP000110,EMP000114,65,1000-4999,$1B-$10B,False,standalone_self_reference
+CUST000219,CUST000219,Aurora Networks 0219,customer,Enterprise,Retail,NA,Canada,TERR005,2021-01-16,active,EMP000111,EMP000115,93,100-499,$10B+,False,standalone_self_reference
+CUST000220,CUST000220,Granite Analytics 0220,prospect,Enterprise,Public Sector,APAC,South Korea,TERR015,2025-01-07,prospect,EMP000112,EMP000116,0,20000+,$250M-$1B,False,standalone_self_reference

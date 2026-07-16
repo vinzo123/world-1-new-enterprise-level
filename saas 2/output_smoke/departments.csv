@@ -1,0 +1,19 @@
+department_id,department_name,department_group,parent_department_id,cost_center_code,budget_owner_employee_id,annual_budget,department_status,parent_department_status_reason,budget_owner_status_reason
+DEP001,Executive,G&A,DEP001,CC-1010,EMP000001,1633680.0,active,root_self_reference,active_budget_owner
+DEP002,Finance,G&A,DEP001,CC-1020,EMP000002,1915607.0,active,parent_assigned,active_budget_owner
+DEP003,People,G&A,DEP001,CC-1030,EMP000003,2309454.0,active,parent_assigned,active_budget_owner
+DEP004,Legal & Compliance,G&A,DEP001,CC-1040,EMP000004,2940385.0,active,parent_assigned,active_budget_owner
+DEP005,Security,Operations,DEP001,CC-1050,EMP000005,3332178.0,active,parent_assigned,active_budget_owner
+DEP006,Sales,GTM,DEP001,CC-1060,EMP000006,3612858.0,active,parent_assigned,active_budget_owner
+DEP007,Marketing,GTM,DEP001,CC-1070,EMP000007,4351187.0,active,parent_assigned,active_budget_owner
+DEP008,Customer Success,GTM,DEP001,CC-1080,EMP000008,4640362.0,active,parent_assigned,active_budget_owner
+DEP009,Support,Operations,DEP001,CC-1090,EMP000009,4902197.0,active,parent_assigned,active_budget_owner
+DEP010,Professional Services,Operations,DEP001,CC-1100,EMP000010,5870863.0,active,parent_assigned,active_budget_owner
+DEP011,Product,Product,DEP001,CC-1110,EMP000011,5968184.0,active,parent_assigned,active_budget_owner
+DEP012,Engineering,Engineering,DEP001,CC-1120,EMP000012,6452962.0,active,parent_assigned,active_budget_owner
+DEP013,Platform Engineering,Engineering,DEP012,CC-1130,EMP000013,6774303.0,active,parent_assigned,active_budget_owner
+DEP014,Site Reliability,Engineering,DEP012,CC-1140,EMP000014,7340336.0,active,parent_assigned,active_budget_owner
+DEP015,Data & AI,Engineering,DEP012,CC-1150,EMP000015,7850545.0,active,parent_assigned,active_budget_owner
+DEP016,IT,Operations,DEP001,CC-1160,EMP000016,7862654.0,active,parent_assigned,active_budget_owner
+DEP017,Procurement,G&A,DEP002,CC-1170,EMP000017,8819620.0,active,parent_assigned,active_budget_owner
+DEP018,Business Operations,Operations,DEP001,CC-1180,EMP000018,9128851.0,active,parent_assigned,active_budget_owner

@@ -1,0 +1,446 @@
+2026-07-16 16:51:37,662 | INFO | Starting Enterprise SaaS Phase 3 validation
+2026-07-16 16:51:37,664 | INFO | Schema: C:\Users\91902\Downloads\optiflow-finetune-main\worls 1 new\saas 2\codes\schema.json
+2026-07-16 16:51:37,664 | INFO | Dataset: C:\Users\91902\Downloads\optiflow-finetune-main\worls 1 new\saas 2\output
+2026-07-16 16:51:37,664 | INFO | Reports: C:\Users\91902\Downloads\optiflow-finetune-main\worls 1 new\saas 2\validation_output
+2026-07-16 16:51:39,668 | INFO | Loaded 30 schema tables and 178,458 rows
+2026-07-16 16:51:39,670 | INFO | Loaded table legal_entities                          8 rows
+2026-07-16 16:51:39,670 | INFO | Loaded table office_locations                       19 rows
+2026-07-16 16:51:39,670 | INFO | Loaded table departments                            18 rows
+2026-07-16 16:51:39,670 | INFO | Loaded table employees                           1,200 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table headcount_requisitions                650 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table sales_territories                      21 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table products                                6 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table subscription_plans                     18 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table customers                           2,500 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table customer_contacts                   7,000 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table sales_opportunities                 5,200 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table opportunity_products                8,218 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table contracts                           1,498 rows
+2026-07-16 16:51:39,672 | INFO | Loaded table subscriptions                       4,200 rows
+2026-07-16 16:51:39,674 | INFO | Loaded table invoices                           15,000 rows
+2026-07-16 16:51:39,674 | INFO | Loaded table invoice_line_items                 17,955 rows
+2026-07-16 16:51:39,676 | INFO | Loaded table payments                           13,800 rows
+2026-07-16 16:51:39,676 | INFO | Loaded table implementation_projects             1,100 rows
+2026-07-16 16:51:39,676 | INFO | Loaded table customer_success_engagements        7,000 rows
+2026-07-16 16:51:39,678 | INFO | Loaded table support_tickets                     9,500 rows
+2026-07-16 16:51:39,678 | INFO | Loaded table product_features                       48 rows
+2026-07-16 16:51:39,678 | INFO | Loaded table usage_events                       75,000 rows
+2026-07-16 16:51:39,678 | INFO | Loaded table churn_events                          550 rows
+2026-07-16 16:51:39,678 | INFO | Loaded table engineering_projects                  480 rows
+2026-07-16 16:51:39,678 | INFO | Loaded table production_incidents                  260 rows
+2026-07-16 16:51:39,678 | INFO | Loaded table vendors                               420 rows
+2026-07-16 16:51:39,678 | INFO | Loaded table vendor_contracts                      525 rows
+2026-07-16 16:51:39,678 | INFO | Loaded table purchase_orders                     1,800 rows
+2026-07-16 16:51:39,680 | INFO | Loaded table vendor_bills                        4,200 rows
+2026-07-16 16:51:39,680 | INFO | Loaded table software_licenses                     264 rows
+2026-07-16 16:51:39,680 | INFO | Running data quality validation
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.table_coverage                                  | checked=30 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.columns.legal_entities                          | checked=7 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.required.legal_entities                         | checked=56 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.types.legal_entities                            | checked=56 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.primary_key.legal_entities                      | checked=8 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.numeric_ranges.legal_entities                   | checked=0 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.legal_entities.entity_status               | checked=8 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.columns.office_locations                        | checked=9 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.required.office_locations                       | checked=171 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.types.office_locations                          | checked=171 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.primary_key.office_locations                    | checked=19 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.numeric_ranges.office_locations                 | checked=19 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.office_locations.region                    | checked=19 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.office_locations.office_type               | checked=19 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.office_locations.office_status             | checked=19 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.columns.departments                             | checked=10 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.required.departments                            | checked=144 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.types.departments                               | checked=180 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.primary_key.departments                         | checked=18 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.numeric_ranges.departments                      | checked=18 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.departments.department_status              | checked=18 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.columns.employees                               | checked=20 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.required.employees                              | checked=21,600 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.types.employees                                 | checked=24,000 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.primary_key.employees                           | checked=1,200 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.numeric_ranges.employees                        | checked=2,400 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.employees.employment_status                | checked=1,200 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.employees.employment_type                  | checked=1,200 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.columns.headcount_requisitions                  | checked=12 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.required.headcount_requisitions                 | checked=7,150 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.types.headcount_requisitions                    | checked=7,800 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.primary_key.headcount_requisitions              | checked=650 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.numeric_ranges.headcount_requisitions           | checked=650 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.headcount_requisitions.requisition_status  | checked=650 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.columns.sales_territories                       | checked=9 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.required.sales_territories                      | checked=168 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.types.sales_territories                         | checked=189 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.primary_key.sales_territories                   | checked=21 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.numeric_ranges.sales_territories                | checked=21 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.sales_territories.region                   | checked=21 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.sales_territories.segment                  | checked=21 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.sales_territories.territory_status         | checked=21 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.columns.products                                | checked=8 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.required.products                               | checked=48 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.types.products                                  | checked=48 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.primary_key.products                            | checked=6 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.numeric_ranges.products                         | checked=0 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.products.lifecycle_status                  | checked=6 failures=0
+2026-07-16 16:52:07,534 | INFO | PASS    | quality.enum.products.deployment_model                  | checked=6 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.enum.products.data_classification               | checked=6 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.columns.subscription_plans                      | checked=12 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.required.subscription_plans                     | checked=216 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.types.subscription_plans                        | checked=216 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.primary_key.subscription_plans                  | checked=18 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.numeric_ranges.subscription_plans               | checked=54 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.enum.subscription_plans.support_tier            | checked=18 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.enum.subscription_plans.plan_status             | checked=18 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.columns.customers                               | checked=18 failures=0
+2026-07-16 16:52:07,547 | INFO | PASS    | quality.required.customers                              | checked=42,500 failures=0
+2026-07-16 16:52:07,549 | INFO | PASS    | quality.types.customers                                 | checked=45,000 failures=0
+2026-07-16 16:52:07,549 | INFO | PASS    | quality.primary_key.customers                           | checked=2,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.customers                        | checked=2,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customers.account_type                     | checked=2,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customers.segment                          | checked=2,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customers.region                           | checked=2,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customers.customer_status                  | checked=2,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.customer_contacts                       | checked=10 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.customer_contacts                      | checked=70,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.customer_contacts                         | checked=70,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.customer_contacts                   | checked=7,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.customer_contacts                | checked=0 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customer_contacts.influence_level          | checked=7,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customer_contacts.contact_status           | checked=7,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customer_contacts.consent_status           | checked=7,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.sales_opportunities                     | checked=18 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.sales_opportunities                    | checked=88,400 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.sales_opportunities                       | checked=93,600 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.sales_opportunities                 | checked=5,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.sales_opportunities              | checked=20,800 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.sales_opportunities.opportunity_type       | checked=5,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.sales_opportunities.source                 | checked=5,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.sales_opportunities.stage                  | checked=5,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.sales_opportunities.forecast_category      | checked=5,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.opportunity_products                    | checked=10 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.opportunity_products                   | checked=82,180 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.opportunity_products                      | checked=82,180 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.opportunity_products                | checked=8,218 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.opportunity_products             | checked=41,090 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.opportunity_products.line_status           | checked=8,218 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.contracts                               | checked=20 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.contracts                              | checked=29,960 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.contracts                                 | checked=29,960 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.contracts                           | checked=1,498 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.contracts                        | checked=5,992 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.contracts.contract_type                    | checked=1,498 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.contracts.contract_status                  | checked=1,498 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.contracts.billing_frequency                | checked=1,498 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.subscriptions                           | checked=18 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.subscriptions                          | checked=67,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.subscriptions                             | checked=75,600 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.subscriptions                       | checked=4,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.subscriptions                    | checked=16,800 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.subscriptions.subscription_status          | checked=4,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.subscriptions.billing_cycle                | checked=4,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.invoices                                | checked=13 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.invoices                               | checked=195,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.invoices                                  | checked=195,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.invoices                            | checked=15,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.invoices                         | checked=60,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.invoices.invoice_status                    | checked=15,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.invoice_line_items                      | checked=12 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.invoice_line_items                     | checked=215,460 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.invoice_line_items                        | checked=215,460 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.invoice_line_items                  | checked=17,955 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.invoice_line_items               | checked=71,820 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.invoice_line_items.line_type               | checked=17,955 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.payments                                | checked=10 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.payments                               | checked=138,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.payments                                  | checked=138,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.payments                            | checked=13,800 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.payments                         | checked=13,800 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.payments.payment_method                    | checked=13,800 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.payments.payment_status                    | checked=13,800 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.implementation_projects                 | checked=13 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.implementation_projects                | checked=14,300 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.implementation_projects                   | checked=14,300 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.implementation_projects             | checked=1,100 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.implementation_projects          | checked=2,200 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.implementation_projects.project_type       | checked=1,100 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.implementation_projects.project_status     | checked=1,100 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.implementation_projects.risk_status        | checked=1,100 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.customer_success_engagements            | checked=12 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.customer_success_engagements           | checked=84,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.customer_success_engagements              | checked=84,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.customer_success_engagements        | checked=7,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.customer_success_engagements     | checked=7,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customer_success_engagements.engagement_type | checked=7,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customer_success_engagements.engagement_status | checked=7,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.customer_success_engagements.outcome       | checked=7,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.support_tickets                         | checked=19 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.support_tickets                        | checked=161,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.support_tickets                           | checked=180,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.support_tickets                     | checked=9,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.support_tickets                  | checked=28,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.support_tickets.severity                   | checked=9,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.support_tickets.priority                   | checked=9,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.support_tickets.ticket_status              | checked=9,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.support_tickets.category                   | checked=9,500 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.product_features                        | checked=9 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.product_features                       | checked=432 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.product_features                          | checked=432 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.product_features                    | checked=48 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.product_features                 | checked=0 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.product_features.lifecycle_status          | checked=48 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.usage_events                            | checked=13 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.usage_events                           | checked=975,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.usage_events                              | checked=975,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.usage_events                        | checked=75,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.usage_events                     | checked=450,000 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.churn_events                            | checked=13 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.churn_events                           | checked=6,600 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.churn_events                              | checked=7,150 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.churn_events                        | checked=550 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.churn_events                     | checked=1,100 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.churn_events.event_type                    | checked=550 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.churn_events.reason                        | checked=550 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.enum.churn_events.save_offer_outcome            | checked=550 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.columns.engineering_projects                    | checked=13 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.required.engineering_projects                   | checked=6,240 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.types.engineering_projects                      | checked=6,240 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.primary_key.engineering_projects                | checked=480 failures=0
+2026-07-16 16:52:07,551 | INFO | PASS    | quality.numeric_ranges.engineering_projects             | checked=480 failures=0
+2026-07-16 16:52:07,565 | INFO | PASS    | quality.enum.engineering_projects.project_type          | checked=480 failures=0
+2026-07-16 16:52:07,565 | INFO | PASS    | quality.enum.engineering_projects.priority              | checked=480 failures=0
+2026-07-16 16:52:07,565 | INFO | PASS    | quality.enum.engineering_projects.project_status        | checked=480 failures=0
+2026-07-16 16:52:07,565 | INFO | PASS    | quality.columns.production_incidents                    | checked=14 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.required.production_incidents                   | checked=3,380 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.types.production_incidents                      | checked=3,640 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.primary_key.production_incidents                | checked=260 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.numeric_ranges.production_incidents             | checked=520 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.production_incidents.severity              | checked=260 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.production_incidents.incident_status       | checked=260 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.production_incidents.root_cause_category   | checked=260 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.columns.vendors                                 | checked=10 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.required.vendors                                | checked=4,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.types.vendors                                   | checked=4,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.primary_key.vendors                             | checked=420 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.numeric_ranges.vendors                          | checked=0 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.vendors.category                           | checked=420 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.vendors.risk_tier                          | checked=420 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.vendors.payment_terms                      | checked=420 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.vendors.security_review_status             | checked=420 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.columns.vendor_contracts                        | checked=14 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.required.vendor_contracts                       | checked=7,350 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.types.vendor_contracts                          | checked=7,350 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.primary_key.vendor_contracts                    | checked=525 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.numeric_ranges.vendor_contracts                 | checked=1,575 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.vendor_contracts.contract_status           | checked=525 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.columns.purchase_orders                         | checked=14 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.required.purchase_orders                        | checked=25,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.types.purchase_orders                           | checked=25,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.primary_key.purchase_orders                     | checked=1,800 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.numeric_ranges.purchase_orders                  | checked=3,600 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.purchase_orders.purchase_order_status      | checked=1,800 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.purchase_orders.spend_category             | checked=1,800 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.columns.vendor_bills                            | checked=14 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.required.vendor_bills                           | checked=58,800 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.types.vendor_bills                              | checked=58,800 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.primary_key.vendor_bills                        | checked=4,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.numeric_ranges.vendor_bills                     | checked=4,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.vendor_bills.bill_status                   | checked=4,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.vendor_bills.approval_status               | checked=4,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.vendor_bills.match_status                  | checked=4,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.vendor_bills.spend_category                | checked=4,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.columns.software_licenses                       | checked=14 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.required.software_licenses                      | checked=3,696 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.types.software_licenses                         | checked=3,696 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.primary_key.software_licenses                   | checked=264 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.numeric_ranges.software_licenses                | checked=1,056 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.software_licenses.license_type             | checked=264 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.enum.software_licenses.license_status           | checked=264 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.status_transition.subscriptions                 | checked=4,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.status_transition.employees                     | checked=1,200 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.status_transition.engineering_projects          | checked=480 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.status_transition.implementation_projects       | checked=1,100 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.status_transition.customer_success_engagements  | checked=7,000 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.status_transition.support_tickets               | checked=9,500 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.status_transition.production_incidents          | checked=260 failures=0
+2026-07-16 16:52:07,567 | INFO | PASS    | quality.status_transition.invoices                      | checked=15,000 failures=0
+2026-07-16 16:52:07,567 | INFO | Running referential integrity validation
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.office_locations.legal_entity_id                     | checked=19 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.departments.parent_department_id                     | checked=18 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.departments.budget_owner_employee_id                 | checked=18 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.employees.legal_entity_id                            | checked=1,200 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.employees.department_id                              | checked=1,200 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.employees.office_id                                  | checked=1,200 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.employees.manager_employee_id                        | checked=1,200 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.headcount_requisitions.department_id                 | checked=650 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.headcount_requisitions.hiring_manager_employee_id    | checked=650 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.headcount_requisitions.office_id                     | checked=650 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.headcount_requisitions.filled_by_employee_id         | checked=650 failures=0
+2026-07-16 16:52:07,895 | INFO | PASS    | fk.sales_territories.parent_territory_id                | checked=21 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.sales_territories.territory_owner_employee_id        | checked=21 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.products.product_owner_employee_id                   | checked=6 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.subscription_plans.product_id                        | checked=18 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.customers.parent_customer_id                         | checked=2,500 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.customers.territory_id                               | checked=2,500 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.customers.account_owner_employee_id                  | checked=2,500 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.customers.csm_employee_id                            | checked=2,500 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.customer_contacts.customer_id                        | checked=7,000 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.sales_opportunities.customer_id                      | checked=5,200 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.sales_opportunities.owner_employee_id                | checked=5,200 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.sales_opportunities.territory_id                     | checked=5,200 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.opportunity_products.opportunity_id                  | checked=8,218 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.opportunity_products.product_id                      | checked=8,218 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.opportunity_products.plan_id                         | checked=8,218 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.contracts.customer_id                                | checked=1,498 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.contracts.opportunity_id                             | checked=1,498 failures=0
+2026-07-16 16:52:07,897 | INFO | PASS    | fk.contracts.legal_entity_id                            | checked=1,498 failures=0
+2026-07-16 16:52:07,899 | INFO | PASS    | fk.contracts.customer_signatory_contact_id              | checked=1,498 failures=0
+2026-07-16 16:52:07,899 | INFO | PASS    | fk.contracts.internal_owner_employee_id                 | checked=1,498 failures=0
+2026-07-16 16:52:07,899 | INFO | PASS    | fk.subscriptions.customer_id                            | checked=4,200 failures=0
+2026-07-16 16:52:07,899 | INFO | PASS    | fk.subscriptions.contract_id                            | checked=4,200 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.subscriptions.product_id                             | checked=4,200 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.subscriptions.plan_id                                | checked=4,200 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.invoices.customer_id                                 | checked=15,000 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.invoices.contract_id                                 | checked=15,000 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.invoices.subscription_id                             | checked=15,000 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.invoice_line_items.invoice_id                        | checked=17,955 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.invoice_line_items.subscription_id                   | checked=17,955 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.invoice_line_items.product_id                        | checked=17,955 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.payments.invoice_id                                  | checked=13,800 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.payments.customer_id                                 | checked=13,800 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.implementation_projects.customer_id                  | checked=1,100 failures=0
+2026-07-16 16:52:07,901 | INFO | PASS    | fk.implementation_projects.contract_id                  | checked=1,100 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.implementation_projects.project_manager_employee_id  | checked=1,100 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.customer_success_engagements.customer_id             | checked=7,000 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.customer_success_engagements.csm_employee_id         | checked=7,000 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.customer_success_engagements.primary_contact_id      | checked=7,000 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.support_tickets.customer_id                          | checked=9,500 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.support_tickets.subscription_id                      | checked=9,500 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.support_tickets.product_id                           | checked=9,500 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.support_tickets.assigned_employee_id                 | checked=9,500 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.product_features.product_id                          | checked=48 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.product_features.feature_owner_employee_id           | checked=48 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.usage_events.customer_id                             | checked=75,000 failures=0
+2026-07-16 16:52:07,903 | INFO | PASS    | fk.usage_events.subscription_id                         | checked=75,000 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.usage_events.product_id                              | checked=75,000 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.usage_events.feature_id                              | checked=75,000 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.churn_events.customer_id                             | checked=550 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.churn_events.subscription_id                         | checked=550 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.churn_events.product_id                              | checked=550 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.engineering_projects.product_id                      | checked=480 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.engineering_projects.owning_department_id            | checked=480 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.engineering_projects.project_owner_employee_id       | checked=480 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.production_incidents.product_id                      | checked=260 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.production_incidents.incident_commander_employee_id  | checked=260 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.production_incidents.remediation_project_id          | checked=260 failures=0
+2026-07-16 16:52:07,905 | INFO | PASS    | fk.vendors.vendor_manager_employee_id                   | checked=420 failures=0
+2026-07-16 16:52:07,907 | INFO | PASS    | fk.vendor_contracts.vendor_id                           | checked=525 failures=0
+2026-07-16 16:52:07,907 | INFO | PASS    | fk.vendor_contracts.legal_entity_id                     | checked=525 failures=0
+2026-07-16 16:52:07,907 | INFO | PASS    | fk.vendor_contracts.owner_employee_id                   | checked=525 failures=0
+2026-07-16 16:52:07,907 | INFO | PASS    | fk.purchase_orders.vendor_id                            | checked=1,800 failures=0
+2026-07-16 16:52:07,907 | INFO | PASS    | fk.purchase_orders.vendor_contract_id                   | checked=1,800 failures=0
+2026-07-16 16:52:07,907 | INFO | PASS    | fk.purchase_orders.department_id                        | checked=1,800 failures=0
+2026-07-16 16:52:07,907 | INFO | PASS    | fk.purchase_orders.requester_employee_id                | checked=1,800 failures=0
+2026-07-16 16:52:07,907 | INFO | PASS    | fk.purchase_orders.approver_employee_id                 | checked=1,800 failures=0
+2026-07-16 16:52:07,907 | INFO | PASS    | fk.vendor_bills.vendor_id                               | checked=4,200 failures=0
+2026-07-16 16:52:07,909 | INFO | PASS    | fk.vendor_bills.purchase_order_id                       | checked=4,200 failures=0
+2026-07-16 16:52:07,909 | INFO | PASS    | fk.vendor_bills.department_id                           | checked=4,200 failures=0
+2026-07-16 16:52:07,909 | INFO | PASS    | fk.vendor_bills.owner_employee_id                       | checked=4,200 failures=0
+2026-07-16 16:52:07,909 | INFO | PASS    | fk.software_licenses.vendor_id                          | checked=264 failures=0
+2026-07-16 16:52:07,909 | INFO | PASS    | fk.software_licenses.vendor_contract_id                 | checked=264 failures=0
+2026-07-16 16:52:07,909 | INFO | PASS    | fk.software_licenses.department_id                      | checked=264 failures=0
+2026-07-16 16:52:07,909 | INFO | PASS    | fk.software_licenses.owner_employee_id                  | checked=264 failures=0
+2026-07-16 16:52:07,909 | INFO | PASS    | hierarchy.departments.acyclic                           | checked=18 failures=0
+2026-07-16 16:52:07,911 | INFO | PASS    | hierarchy.sales_territories.acyclic                     | checked=21 failures=0
+2026-07-16 16:52:07,911 | INFO | PASS    | hierarchy.customers.acyclic                             | checked=2,500 failures=0
+2026-07-16 16:52:07,911 | INFO | PASS    | hierarchy.employees.acyclic                             | checked=1,200 failures=0
+2026-07-16 16:52:07,911 | INFO | Running business and cross-table rules validation
+2026-07-16 16:52:08,845 | INFO | PASS    | business.customer_signup_before_subscription            | checked=4,200 failures=0
+2026-07-16 16:52:08,845 | INFO | PASS    | business.subscription_before_invoice                    | checked=15,000 failures=0
+2026-07-16 16:52:08,845 | INFO | PASS    | business.invoice_before_payment                         | checked=13,800 failures=0
+2026-07-16 16:52:08,845 | INFO | PASS    | business.contract_before_renewal                        | checked=2,050 failures=0
+2026-07-16 16:52:08,845 | INFO | PASS    | business.vendor_contract_before_renewal                 | checked=264 failures=0
+2026-07-16 16:52:08,845 | INFO | SKIPPED | business.employee_hire_before_performance_review        | checked=0 failures=0 | Not applicable: the Phase 2 schema has no performance-review table or review-date column.
+2026-07-16 16:52:08,845 | INFO | PASS    | business.ticket_creation_before_resolution              | checked=9,500 failures=0
+2026-07-16 16:52:08,845 | INFO | FAIL    | business.security_incident_before_remediation           | checked=7 failures=5
+2026-07-16 16:52:08,845 | INFO | FAIL    | business.usage_only_for_active_subscription             | checked=75,000 failures=27,666 | 26,666 additional issue(s) omitted
+2026-07-16 16:52:08,847 | INFO | PASS    | business.invoice_line_reconciliation                    | checked=15,000 failures=0
+2026-07-16 16:52:08,848 | INFO | PASS    | business.payment_not_over_invoice                       | checked=13,800 failures=0
+2026-07-16 16:52:08,848 | INFO | PASS    | cross.subscription_consistency                          | checked=4,200 failures=0
+2026-07-16 16:52:08,848 | INFO | PASS    | cross.invoice_consistency                               | checked=15,000 failures=0
+2026-07-16 16:52:08,848 | INFO | PASS    | cross.payment_consistency                               | checked=13,800 failures=0
+2026-07-16 16:52:08,848 | INFO | PASS    | cross.ticket_consistency                                | checked=9,500 failures=0
+2026-07-16 16:52:08,848 | INFO | PASS    | cross.usage_consistency                                 | checked=75,000 failures=0
+2026-07-16 16:52:08,848 | INFO | PASS    | cross.churn_consistency                                 | checked=550 failures=0
+2026-07-16 16:52:08,848 | INFO | PASS    | business.invoice_header_math                            | checked=15,000 failures=0
+2026-07-16 16:52:08,850 | INFO | PASS    | business.subscription_arr                               | checked=4,200 failures=0
+2026-07-16 16:52:08,850 | INFO | PASS    | cross.procurement_consistency                           | checked=6,000 failures=0
+2026-07-16 16:52:08,850 | INFO | PASS    | business.software_license_seats                         | checked=264 failures=0
+2026-07-16 16:52:08,850 | INFO | PASS    | cross.required_relationships                            | checked=42,000 failures=0
+2026-07-16 16:52:08,850 | INFO | Running timeline validation
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.employees.hire_date_before_termination_date    | checked=79 failures=0
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.headcount_requisitions.open_date_before_target_start_date | checked=650 failures=0
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.subscription_plans.effective_start_date_before_effective_end_date | checked=18 failures=0
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.sales_opportunities.created_date_before_close_date | checked=5,200 failures=0
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.contracts.signature_date_before_start_date     | checked=1,498 failures=0
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.contracts.start_date_before_end_date           | checked=1,498 failures=0
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.subscriptions.start_date_before_billing_start_date | checked=4,200 failures=0
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.subscriptions.start_date_before_end_date       | checked=2,150 failures=0
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.subscriptions.start_date_before_renewal_date   | checked=2,050 failures=0
+2026-07-16 16:52:09,403 | INFO | PASS    | timeline.invoices.invoice_date_before_due_date          | checked=15,000 failures=0
+2026-07-16 16:52:09,405 | INFO | PASS    | timeline.invoice_line_items.service_period_start_before_service_period_end | checked=17,955 failures=0
+2026-07-16 16:52:09,405 | INFO | PASS    | timeline.implementation_projects.kickoff_date_before_target_go_live_date | checked=1,100 failures=0
+2026-07-16 16:52:09,405 | INFO | PASS    | timeline.implementation_projects.kickoff_date_before_actual_go_live_date | checked=797 failures=0
+2026-07-16 16:52:09,405 | INFO | PASS    | timeline.customer_success_engagements.scheduled_date_before_completed_date | checked=5,703 failures=0
+2026-07-16 16:52:09,405 | INFO | PASS    | timeline.engineering_projects.start_date_before_target_release_date | checked=480 failures=0
+2026-07-16 16:52:09,406 | INFO | FAIL    | timeline.engineering_projects.start_date_before_completion_date | checked=162 failures=10
+2026-07-16 16:52:09,406 | INFO | PASS    | timeline.production_incidents.started_date_before_resolved_date | checked=223 failures=0
+2026-07-16 16:52:09,406 | INFO | PASS    | timeline.vendor_contracts.start_date_before_end_date    | checked=525 failures=0
+2026-07-16 16:52:09,406 | INFO | PASS    | timeline.vendor_contracts.start_date_before_next_review_date | checked=525 failures=0
+2026-07-16 16:52:09,407 | INFO | PASS    | timeline.purchase_orders.order_date_before_service_start_date | checked=1,800 failures=0
+2026-07-16 16:52:09,407 | INFO | PASS    | timeline.purchase_orders.service_start_date_before_service_end_date | checked=1,800 failures=0
+2026-07-16 16:52:09,407 | INFO | PASS    | timeline.vendor_bills.bill_date_before_due_date         | checked=4,200 failures=0
+2026-07-16 16:52:09,408 | INFO | PASS    | timeline.opportunity_after_customer_signup              | checked=5,200 failures=0
+2026-07-16 16:52:09,408 | INFO | PASS    | timeline.contract_after_opportunity                     | checked=1,498 failures=0
+2026-07-16 16:52:09,408 | INFO | PASS    | timeline.invoice_line_service_after_invoice             | checked=17,955 failures=0
+2026-07-16 16:52:09,408 | INFO | FAIL    | timeline.usage_after_product_feature_launch             | checked=75,000 failures=10,547 | 9,547 additional issue(s) omitted
+2026-07-16 16:52:09,408 | INFO | FAIL    | timeline.churn_within_subscription                      | checked=550 failures=201
+2026-07-16 16:52:09,408 | INFO | PASS    | timeline.vendor_bill_after_order                        | checked=4,200 failures=0
+2026-07-16 16:52:09,408 | INFO | FAIL    | timeline.requisition_before_employee_hire               | checked=214 failures=202
+2026-07-16 16:52:09,408 | INFO | WARN    | timeline.employee_assignment_after_hire                 | checked=19,263 failures=2,341 | 1,341 additional issue(s) omitted
+2026-07-16 16:52:09,408 | INFO | Generating statistics for every table
+2026-07-16 16:52:12,500 | INFO | Statistics legal_entities                 rows=8 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,501 | INFO | Statistics office_locations               rows=19 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,501 | INFO | Statistics departments                    rows=18 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,501 | INFO | Statistics employees                      rows=1,200 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,501 | INFO | Statistics headcount_requisitions         rows=650 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,501 | INFO | Statistics sales_territories              rows=21 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,501 | INFO | Statistics products                       rows=6 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,501 | INFO | Statistics subscription_plans             rows=18 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics customers                      rows=2,500 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics customer_contacts              rows=7,000 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics sales_opportunities            rows=5,200 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics opportunity_products           rows=8,218 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics contracts                      rows=1,498 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics subscriptions                  rows=4,200 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics invoices                       rows=15,000 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics invoice_line_items             rows=17,955 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics payments                       rows=13,800 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics implementation_projects        rows=1,100 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,502 | INFO | Statistics customer_success_engagements   rows=7,000 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,503 | INFO | Statistics support_tickets                rows=9,500 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,503 | INFO | Statistics product_features               rows=48 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,503 | INFO | Statistics usage_events                   rows=75,000 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,503 | INFO | Statistics churn_events                   rows=550 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,503 | INFO | Statistics engineering_projects           rows=480 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,504 | INFO | Statistics production_incidents           rows=260 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,504 | INFO | Statistics vendors                        rows=420 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,504 | INFO | Statistics vendor_contracts               rows=525 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,504 | INFO | Statistics purchase_orders                rows=1,800 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,504 | INFO | Statistics vendor_bills                   rows=4,200 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,504 | INFO | Statistics software_licenses              rows=264 nulls=0 duplicate_pk_rows=0
+2026-07-16 16:52:12,504 | INFO | Generating validation reports
+2026-07-16 16:52:12,708 | INFO | Wrote markdown     C:\Users\91902\Downloads\optiflow-finetune-main\worls 1 new\saas 2\validation_output\validation_summary.md
+2026-07-16 16:52:12,708 | INFO | Wrote json         C:\Users\91902\Downloads\optiflow-finetune-main\worls 1 new\saas 2\validation_output\validation_summary.json
+2026-07-16 16:52:12,708 | INFO | Wrote report_csv   C:\Users\91902\Downloads\optiflow-finetune-main\worls 1 new\saas 2\validation_output\validation_report.csv
+2026-07-16 16:52:12,708 | INFO | Wrote errors_csv   C:\Users\91902\Downloads\optiflow-finetune-main\worls 1 new\saas 2\validation_output\error_report.csv
+2026-07-16 16:52:12,710 | INFO | Validation complete: PASS=362 FAIL=6 WARN=1 SKIPPED=1

@@ -1,0 +1,71 @@
+requisition_id,department_id,hiring_manager_employee_id,office_id,role_title,job_level,requisition_status,open_date,target_start_date,filled_by_employee_id,budgeted_salary,filled_status_reason
+REQ000001,DEP011,EMP000011,OFF001,Product Manager,IC4,recruiting,2025-01-03,2025-02-13,EMP000001,138599.01,not_filled_system_placeholder
+REQ000002,DEP011,EMP000011,OFF015,Product Manager,IC4,recruiting,2026-03-05,2026-07-28,EMP000001,108603.75,not_filled_system_placeholder
+REQ000003,DEP011,EMP000011,OFF003,Product Manager,IC4,filled,2025-02-02,2025-05-11,EMP000075,76386.51,filled_employee_assigned
+REQ000004,DEP008,EMP000008,OFF008,Customer Success Manager,IC4,cancelled,2025-07-05,2025-09-02,EMP000001,189245.56,not_filled_system_placeholder
+REQ000005,DEP006,EMP000006,OFF009,Account Executive,IC5,frozen,2026-05-29,2026-06-21,EMP000001,122424.58,not_filled_system_placeholder
+REQ000006,DEP008,EMP000008,OFF004,Customer Success Manager,IC3,filled,2026-01-04,2026-05-18,EMP000108,95250.31,filled_employee_assigned
+REQ000007,DEP012,EMP000012,OFF002,Software Engineer,IC3,filled,2025-01-24,2025-03-04,EMP000077,65926.44,filled_employee_assigned
+REQ000008,DEP012,EMP000012,OFF015,Software Engineer,IC4,recruiting,2025-06-26,2025-11-04,EMP000001,159139.9,not_filled_system_placeholder
+REQ000009,DEP011,EMP000011,OFF001,Product Manager,M1,cancelled,2026-02-26,2026-05-27,EMP000001,125590.72,not_filled_system_placeholder
+REQ000010,DEP013,EMP000013,OFF003,Platform Engineer,IC3,approved,2026-01-11,2026-02-18,EMP000001,203176.0,not_filled_system_placeholder
+REQ000011,DEP011,EMP000011,OFF017,Product Manager,IC3,approved,2025-07-27,2025-10-07,EMP000001,199192.57,not_filled_system_placeholder
+REQ000012,DEP012,EMP000012,OFF006,Software Engineer,IC3,filled,2025-11-09,2025-12-28,EMP000062,187839.45,filled_employee_assigned
+REQ000013,DEP018,EMP000018,OFF007,Business Operations Analyst,IC2,filled,2025-07-21,2025-11-06,EMP000117,75130.9,filled_employee_assigned
+REQ000014,DEP002,EMP000002,OFF003,Finance Manager,IC5,recruiting,2026-02-28,2026-06-04,EMP000001,92100.59,not_filled_system_placeholder
+REQ000015,DEP006,EMP000006,OFF017,Account Executive,IC3,filled,2026-01-21,2026-06-15,EMP000012,95844.82,filled_employee_assigned
+REQ000016,DEP012,EMP000012,OFF011,Software Engineer,IC2,recruiting,2026-01-26,2026-05-24,EMP000001,180456.02,not_filled_system_placeholder
+REQ000017,DEP008,EMP000008,OFF005,Customer Success Manager,IC3,filled,2025-09-09,2025-10-31,EMP000031,202676.62,filled_employee_assigned
+REQ000018,DEP007,EMP000007,OFF016,Growth Marketing Manager,IC3,recruiting,2025-01-28,2025-05-15,EMP000001,183882.68,not_filled_system_placeholder
+REQ000019,DEP018,EMP000018,OFF010,Business Operations Analyst,IC2,recruiting,2025-01-13,2025-05-10,EMP000001,133831.8,not_filled_system_placeholder
+REQ000020,DEP003,EMP000003,OFF014,People Operations Manager,IC3,recruiting,2025-08-30,2026-01-27,EMP000001,147774.68,not_filled_system_placeholder
+REQ000021,DEP012,EMP000012,OFF014,Software Engineer,IC3,filled,2026-05-17,2026-08-24,EMP000072,108581.01,filled_employee_assigned
+REQ000022,DEP010,EMP000010,OFF013,Implementation Consultant,IC5,approved,2026-03-02,2026-06-09,EMP000001,85499.57,not_filled_system_placeholder
+REQ000023,DEP012,EMP000012,OFF003,Software Engineer,IC3,filled,2025-11-14,2026-01-18,EMP000095,119476.34,filled_employee_assigned
+REQ000024,DEP009,EMP000009,OFF002,Support Engineer,IC4,approved,2025-03-09,2025-07-05,EMP000001,188082.05,not_filled_system_placeholder
+REQ000025,DEP013,EMP000013,OFF005,Platform Engineer,IC3,recruiting,2025-06-30,2025-09-13,EMP000001,102570.37,not_filled_system_placeholder
+REQ000026,DEP005,EMP000005,OFF001,Security Engineer,M2,recruiting,2026-05-02,2026-07-13,EMP000001,155001.94,not_filled_system_placeholder
+REQ000027,DEP012,EMP000012,OFF017,Software Engineer,IC4,filled,2025-11-19,2025-12-25,EMP000112,97562.49,filled_employee_assigned
+REQ000028,DEP003,EMP000003,OFF012,People Operations Manager,IC3,filled,2025-08-11,2025-12-19,EMP000103,69184.82,filled_employee_assigned
+REQ000029,DEP011,EMP000011,OFF011,Product Manager,IC4,filled,2026-05-06,2026-08-09,EMP000109,68297.48,filled_employee_assigned
+REQ000030,DEP015,EMP000015,OFF005,Data Engineer,M1,filled,2025-02-18,2025-04-01,EMP000010,208260.04,filled_employee_assigned
+REQ000031,DEP007,EMP000007,OFF016,Growth Marketing Manager,IC3,recruiting,2025-11-14,2026-02-05,EMP000001,109884.61,not_filled_system_placeholder
+REQ000032,DEP016,EMP000016,OFF012,IT Systems Engineer,IC2,filled,2025-09-09,2025-10-15,EMP000082,96929.63,filled_employee_assigned
+REQ000033,DEP003,EMP000003,OFF001,People Operations Manager,IC5,approved,2026-01-16,2026-03-27,EMP000001,110154.5,not_filled_system_placeholder
+REQ000034,DEP012,EMP000012,OFF004,Software Engineer,IC3,filled,2025-12-08,2026-04-06,EMP000009,192453.93,filled_employee_assigned
+REQ000035,DEP015,EMP000015,OFF002,Data Engineer,IC2,recruiting,2025-10-24,2026-03-01,EMP000001,94307.12,not_filled_system_placeholder
+REQ000036,DEP002,EMP000002,OFF017,Finance Manager,IC2,approved,2026-01-29,2026-06-03,EMP000001,120766.3,not_filled_system_placeholder
+REQ000037,DEP012,EMP000012,OFF011,Software Engineer,IC4,approved,2025-11-17,2025-12-21,EMP000001,201253.76,not_filled_system_placeholder
+REQ000038,DEP008,EMP000008,OFF002,Customer Success Manager,IC4,recruiting,2026-02-24,2026-07-04,EMP000001,127927.41,not_filled_system_placeholder
+REQ000039,DEP013,EMP000013,OFF016,Platform Engineer,IC3,approved,2025-05-31,2025-10-10,EMP000001,70057.42,not_filled_system_placeholder
+REQ000040,DEP009,EMP000009,OFF009,Support Engineer,IC2,filled,2025-07-31,2025-09-08,EMP000073,167216.05,filled_employee_assigned
+REQ000041,DEP006,EMP000006,OFF003,Account Executive,IC4,recruiting,2026-04-28,2026-07-26,EMP000001,163100.86,not_filled_system_placeholder
+REQ000042,DEP004,EMP000004,OFF005,Corporate Counsel,IC5,recruiting,2026-01-14,2026-05-21,EMP000001,189317.98,not_filled_system_placeholder
+REQ000043,DEP013,EMP000013,OFF003,Platform Engineer,M2,filled,2025-08-31,2026-01-07,EMP000003,141619.55,filled_employee_assigned
+REQ000044,DEP012,EMP000012,OFF014,Software Engineer,IC2,filled,2026-01-15,2026-05-17,EMP000111,141532.32,filled_employee_assigned
+REQ000045,DEP008,EMP000008,OFF010,Customer Success Manager,IC4,filled,2025-10-29,2026-03-24,EMP000065,93928.59,filled_employee_assigned
+REQ000046,DEP014,EMP000014,OFF016,Site Reliability Engineer,IC4,approved,2025-03-29,2025-08-26,EMP000001,80876.28,not_filled_system_placeholder
+REQ000047,DEP011,EMP000011,OFF007,Product Manager,IC5,approved,2025-09-13,2025-12-03,EMP000001,186259.22,not_filled_system_placeholder
+REQ000048,DEP007,EMP000007,OFF002,Growth Marketing Manager,IC4,filled,2025-09-02,2026-01-12,EMP000112,114821.09,filled_employee_assigned
+REQ000049,DEP008,EMP000008,OFF010,Customer Success Manager,IC4,filled,2025-12-06,2026-02-27,EMP000039,160617.28,filled_employee_assigned
+REQ000050,DEP008,EMP000008,OFF011,Customer Success Manager,IC4,recruiting,2025-12-28,2026-04-11,EMP000001,87008.27,not_filled_system_placeholder
+REQ000051,DEP007,EMP000007,OFF001,Growth Marketing Manager,IC3,recruiting,2025-09-29,2025-11-20,EMP000001,65834.48,not_filled_system_placeholder
+REQ000052,DEP007,EMP000007,OFF011,Growth Marketing Manager,IC3,recruiting,2025-08-22,2025-12-02,EMP000001,122870.41,not_filled_system_placeholder
+REQ000053,DEP016,EMP000016,OFF003,IT Systems Engineer,IC4,filled,2026-04-19,2026-08-23,EMP000092,200604.83,filled_employee_assigned
+REQ000054,DEP014,EMP000014,OFF008,Site Reliability Engineer,IC3,cancelled,2025-11-09,2026-02-08,EMP000001,124916.79,not_filled_system_placeholder
+REQ000055,DEP005,EMP000005,OFF013,Security Engineer,IC3,recruiting,2026-06-13,2026-09-07,EMP000001,140245.85,not_filled_system_placeholder
+REQ000056,DEP013,EMP000013,OFF002,Platform Engineer,IC3,recruiting,2026-03-12,2026-05-13,EMP000001,142062.2,not_filled_system_placeholder
+REQ000057,DEP004,EMP000004,OFF002,Corporate Counsel,IC2,approved,2025-04-13,2025-09-03,EMP000001,109801.48,not_filled_system_placeholder
+REQ000058,DEP012,EMP000012,OFF003,Software Engineer,IC3,recruiting,2025-06-25,2025-10-12,EMP000001,180941.56,not_filled_system_placeholder
+REQ000059,DEP002,EMP000002,OFF014,Finance Manager,IC4,filled,2026-02-15,2026-05-15,EMP000096,195289.53,filled_employee_assigned
+REQ000060,DEP013,EMP000013,OFF019,Platform Engineer,IC4,filled,2025-09-18,2025-12-29,EMP000118,90866.6,filled_employee_assigned
+REQ000061,DEP013,EMP000013,OFF019,Platform Engineer,IC4,frozen,2025-09-15,2025-11-30,EMP000001,183479.32,not_filled_system_placeholder
+REQ000062,DEP012,EMP000012,OFF014,Software Engineer,M2,approved,2025-11-12,2026-01-14,EMP000001,69588.97,not_filled_system_placeholder
+REQ000063,DEP012,EMP000012,OFF015,Software Engineer,IC4,filled,2026-01-04,2026-03-06,EMP000095,146396.38,filled_employee_assigned
+REQ000064,DEP006,EMP000006,OFF014,Account Executive,IC4,filled,2025-06-15,2025-09-22,EMP000105,186562.05,filled_employee_assigned
+REQ000065,DEP009,EMP000009,OFF012,Support Engineer,IC5,filled,2025-06-19,2025-09-01,EMP000002,93521.25,filled_employee_assigned
+REQ000066,DEP006,EMP000006,OFF012,Account Executive,IC2,approved,2025-11-01,2026-03-08,EMP000001,103380.44,not_filled_system_placeholder
+REQ000067,DEP013,EMP000013,OFF015,Platform Engineer,IC2,filled,2025-03-21,2025-08-12,EMP000005,129984.09,filled_employee_assigned
+REQ000068,DEP006,EMP000006,OFF016,Account Executive,IC3,filled,2025-09-09,2025-10-15,EMP000011,181803.4,filled_employee_assigned
+REQ000069,DEP009,EMP000009,OFF004,Support Engineer,IC4,recruiting,2025-10-01,2026-01-16,EMP000001,127960.0,not_filled_system_placeholder
+REQ000070,DEP007,EMP000007,OFF015,Growth Marketing Manager,IC5,cancelled,2025-01-12,2025-03-15,EMP000001,191960.59,not_filled_system_placeholder

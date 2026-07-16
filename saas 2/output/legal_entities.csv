@@ -1,0 +1,9 @@
+legal_entity_id,legal_entity_name,country,functional_currency,tax_registration_number,entity_status,incorporation_date
+LE001,"CloudPilot Systems, Inc.",United States,USD,TAX-UN-917919,active,2013-04-18
+LE002,CloudPilot Systems Canada Ltd.,Canada,CAD,TAX-CA-925838,active,2017-02-06
+LE003,CloudPilot Systems UK Ltd.,United Kingdom,GBP,TAX-UN-933757,active,2016-08-22
+LE004,CloudPilot Systems Europe B.V.,Netherlands,EUR,TAX-NE-941676,active,2018-01-15
+LE005,CloudPilot Systems India Pvt. Ltd.,India,INR,TAX-IN-949595,active,2019-06-03
+LE006,CloudPilot Systems Singapore Pte. Ltd.,Singapore,SGD,TAX-SI-957514,active,2020-03-12
+LE007,CloudPilot Systems Australia Pty Ltd.,Australia,AUD,TAX-AU-965433,active,2021-05-24
+LE008,CloudPilot Systems Brazil Ltda.,Brazil,BRL,TAX-BR-973352,active,2022-09-01

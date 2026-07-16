@@ -1,0 +1,49 @@
+feature_id,product_id,feature_owner_employee_id,feature_name,module,launch_date,lifecycle_status,is_revenue_critical,entitlement_tier
+FEAT0001,PROD001,EMP000012,Executive Dashboard,Core,2015-06-30,beta,True,Business
+FEAT0002,PROD001,EMP000013,Policy Automation,Administration,2015-10-28,active,True,Business
+FEAT0003,PROD001,EMP000014,Role-Based Access,Analytics,2016-02-25,active,False,Enterprise
+FEAT0004,PROD001,EMP000015,Workflow Builder,Automation,2016-06-24,deprecated,False,Enterprise
+FEAT0005,PROD001,EMP000011,API Gateway,Core,2016-10-22,active,True,Business
+FEAT0006,PROD001,EMP000012,Data Export,Administration,2017-02-19,active,False,Enterprise
+FEAT0007,PROD001,EMP000013,Custom Alerts,Analytics,2017-06-19,active,False,Enterprise Plus
+FEAT0008,PROD001,EMP000014,Audit Trail,Automation,2017-10-17,active,True,Enterprise Plus
+FEAT0009,PROD002,EMP000015,Forecasting,Core,2018-01-16,active,True,Business
+FEAT0010,PROD002,EMP000011,Anomaly Detection,Administration,2018-05-16,active,True,Business
+FEAT0011,PROD002,EMP000012,Budget Controls,Analytics,2018-09-13,active,False,Enterprise
+FEAT0012,PROD002,EMP000013,Cost Allocation,Automation,2019-01-11,active,False,Enterprise
+FEAT0013,PROD002,EMP000014,Service Map,Core,2019-05-11,active,True,Business
+FEAT0014,PROD002,EMP000015,Distributed Tracing,Administration,2019-09-08,active,False,Enterprise
+FEAT0015,PROD002,EMP000011,Log Analytics,Analytics,2020-01-06,active,False,Enterprise Plus
+FEAT0016,PROD002,EMP000012,SLO Management,Automation,2020-05-05,beta,True,Enterprise Plus
+FEAT0017,PROD003,EMP000013,Threat Detection,Core,2019-08-06,active,True,Business
+FEAT0018,PROD003,EMP000014,Compliance Center,Administration,2019-12-04,active,True,Business
+FEAT0019,PROD003,EMP000015,Secrets Scanner,Analytics,2020-04-02,active,False,Enterprise
+FEAT0020,PROD003,EMP000011,Access Review,Automation,2020-07-31,beta,False,Enterprise
+FEAT0021,PROD003,EMP000012,Pipeline Orchestration,Core,2020-11-28,active,True,Business
+FEAT0022,PROD003,EMP000013,Data Quality,Administration,2021-03-28,active,False,Enterprise
+FEAT0023,PROD003,EMP000014,Lineage Explorer,Analytics,2021-07-26,beta,False,Enterprise Plus
+FEAT0024,PROD003,EMP000015,Schema Registry,Automation,2021-11-23,active,True,Enterprise Plus
+FEAT0025,PROD004,EMP000011,Model Registry,Core,2021-03-16,active,True,Business
+FEAT0026,PROD004,EMP000012,Prompt Management,Administration,2021-07-14,active,True,Business
+FEAT0027,PROD004,EMP000013,Evaluation Studio,Analytics,2021-11-11,active,False,Enterprise
+FEAT0028,PROD004,EMP000014,Guardrails,Automation,2022-03-11,active,False,Enterprise
+FEAT0029,PROD004,EMP000015,Private Connectivity,Core,2022-07-09,active,True,Business
+FEAT0030,PROD004,EMP000011,Enterprise SSO,Administration,2022-11-06,active,False,Enterprise
+FEAT0031,PROD004,EMP000012,SCIM Provisioning,Analytics,2023-03-06,active,False,Enterprise Plus
+FEAT0032,PROD004,EMP000013,Data Residency,Automation,2023-07-04,active,True,Enterprise Plus
+FEAT0033,PROD005,EMP000014,Advanced Reporting,Core,2022-09-20,active,True,Business
+FEAT0034,PROD005,EMP000015,Mobile Approval,Administration,2023-01-18,active,True,Business
+FEAT0035,PROD005,EMP000011,Partner Portal,Analytics,2023-05-18,active,False,Enterprise
+FEAT0036,PROD005,EMP000012,Sandbox Environments,Automation,2023-09-15,beta,False,Enterprise
+FEAT0037,PROD005,EMP000013,Bulk Administration,Core,2024-01-13,active,True,Business
+FEAT0038,PROD005,EMP000014,Usage Metering,Administration,2024-05-12,active,False,Enterprise
+FEAT0039,PROD005,EMP000015,Webhook Manager,Analytics,2024-09-09,beta,False,Enterprise Plus
+FEAT0040,PROD005,EMP000011,Integration Hub,Automation,2025-01-07,active,True,Enterprise Plus
+FEAT0041,PROD006,EMP000012,Capacity Planner,Core,2024-06-11,active,True,Business
+FEAT0042,PROD006,EMP000013,Change Intelligence,Administration,2024-10-09,active,True,Business
+FEAT0043,PROD006,EMP000014,Incident Timeline,Analytics,2025-02-06,active,False,Enterprise
+FEAT0044,PROD006,EMP000015,Runbook Automation,Automation,2025-06-06,active,False,Enterprise
+FEAT0045,PROD006,EMP000011,Risk Scoring,Core,2025-10-04,active,True,Business
+FEAT0046,PROD006,EMP000012,Evidence Collection,Administration,2026-02-01,active,False,Enterprise
+FEAT0047,PROD006,EMP000013,Encryption Manager,Analytics,2026-05-31,active,False,Enterprise Plus
+FEAT0048,PROD006,EMP000014,Session Controls,Automation,2026-05-31,active,True,Enterprise Plus

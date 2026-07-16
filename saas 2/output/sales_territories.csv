@@ -1,0 +1,22 @@
+territory_id,territory_name,parent_territory_id,region,segment,territory_owner_employee_id,annual_arr_quota,territory_status,parent_territory_status_reason
+TERR001,Global,TERR001,Global,Global,EMP000006,82000000.0,active,root_self_reference
+TERR002,NA,TERR001,NA,Global,EMP000008,11797630.53,active,parent_assigned
+TERR003,NA Commercial,TERR002,NA,Commercial,EMP000009,7468177.14,active,parent_assigned
+TERR004,NA Mid-Market,TERR002,NA,Mid-Market,EMP000010,2457199.64,active,parent_assigned
+TERR005,NA Enterprise,TERR002,NA,Enterprise,EMP000011,6232263.19,active,parent_assigned
+TERR006,NA Strategic,TERR002,NA,Strategic,EMP000012,7160169.35,active,parent_assigned
+TERR007,EMEA,TERR001,EMEA,Global,EMP000013,27826970.64,active,parent_assigned
+TERR008,EMEA Commercial,TERR007,EMEA,Commercial,EMP000014,8911757.65,active,parent_assigned
+TERR009,EMEA Mid-Market,TERR007,EMEA,Mid-Market,EMP000015,6319041.81,active,parent_assigned
+TERR010,EMEA Enterprise,TERR007,EMEA,Enterprise,EMP000016,6565115.26,active,parent_assigned
+TERR011,EMEA Strategic,TERR007,EMEA,Strategic,EMP000017,2422792.48,active,parent_assigned
+TERR012,APAC,TERR001,APAC,Global,EMP000018,17410377.57,active,parent_assigned
+TERR013,APAC Commercial,TERR012,APAC,Commercial,EMP000019,6746486.34,active,parent_assigned
+TERR014,APAC Mid-Market,TERR012,APAC,Mid-Market,EMP000020,6663605.72,active,parent_assigned
+TERR015,APAC Enterprise,TERR012,APAC,Enterprise,EMP000021,4574083.3,active,parent_assigned
+TERR016,APAC Strategic,TERR012,APAC,Strategic,EMP000022,2861290.05,active,parent_assigned
+TERR017,LATAM,TERR001,LATAM,Global,EMP000023,15772122.7,active,parent_assigned
+TERR018,LATAM Commercial,TERR017,LATAM,Commercial,EMP000024,7673857.44,active,parent_assigned
+TERR019,LATAM Mid-Market,TERR017,LATAM,Mid-Market,EMP000025,7612068.49,active,parent_assigned
+TERR020,LATAM Enterprise,TERR017,LATAM,Enterprise,EMP000026,5857599.5,active,parent_assigned
+TERR021,LATAM Strategic,TERR017,LATAM,Strategic,EMP000027,7330368.25,active,parent_assigned

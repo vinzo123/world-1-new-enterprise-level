@@ -1,0 +1,19 @@
+plan_id,product_id,plan_name,plan_version,monthly_platform_fee,price_per_seat_monthly,included_seats,support_tier,is_self_serve,effective_start_date,effective_end_date,plan_status
+PLAN001,PROD001,CloudPilot Control Business,2026.1,2350.0,42.3,25,standard,False,2026-01-01,2099-12-31,active
+PLAN002,PROD001,CloudPilot Control Enterprise,2026.1,8460.0,54.52,100,premium,False,2026-01-01,2099-12-31,active
+PLAN003,PROD001,CloudPilot Control Enterprise Plus,2026.1,20680.0,67.68,250,strategic,False,2026-01-01,2099-12-31,active
+PLAN004,PROD002,CloudPilot FinOps Business,2026.1,2575.0,46.35,25,standard,False,2026-01-01,2099-12-31,active
+PLAN005,PROD002,CloudPilot FinOps Enterprise,2026.1,9270.0,59.74,100,premium,False,2026-01-01,2099-12-31,active
+PLAN006,PROD002,CloudPilot FinOps Enterprise Plus,2026.1,22660.0,74.16,250,strategic,False,2026-01-01,2099-12-31,active
+PLAN007,PROD003,CloudPilot Observability Business,2026.1,2800.0,50.4,25,standard,False,2026-01-01,2099-12-31,active
+PLAN008,PROD003,CloudPilot Observability Enterprise,2026.1,10080.0,64.96,100,premium,False,2026-01-01,2099-12-31,active
+PLAN009,PROD003,CloudPilot Observability Enterprise Plus,2026.1,24640.0,80.64,250,strategic,False,2026-01-01,2099-12-31,active
+PLAN010,PROD004,CloudPilot Security Business,2026.1,3025.0,54.45,25,standard,False,2026-01-01,2099-12-31,active
+PLAN011,PROD004,CloudPilot Security Enterprise,2026.1,10890.0,70.18,100,premium,False,2026-01-01,2099-12-31,active
+PLAN012,PROD004,CloudPilot Security Enterprise Plus,2026.1,26620.0,87.12,250,strategic,False,2026-01-01,2099-12-31,active
+PLAN013,PROD005,CloudPilot DataOps Business,2026.1,3250.0,58.5,25,standard,False,2026-01-01,2099-12-31,active
+PLAN014,PROD005,CloudPilot DataOps Enterprise,2026.1,11700.0,75.4,100,premium,False,2026-01-01,2099-12-31,active
+PLAN015,PROD005,CloudPilot DataOps Enterprise Plus,2026.1,28600.0,93.6,250,strategic,False,2026-01-01,2099-12-31,active
+PLAN016,PROD006,CloudPilot AI Studio Business,2026.1,3475.0,62.55,25,standard,False,2026-01-01,2099-12-31,active
+PLAN017,PROD006,CloudPilot AI Studio Enterprise,2026.1,12510.0,80.62,100,premium,False,2026-01-01,2099-12-31,active
+PLAN018,PROD006,CloudPilot AI Studio Enterprise Plus,2026.1,30580.0,100.08,250,strategic,False,2026-01-01,2099-12-31,active

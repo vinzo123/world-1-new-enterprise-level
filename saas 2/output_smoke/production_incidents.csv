@@ -1,0 +1,46 @@
+incident_id,product_id,incident_commander_employee_id,remediation_project_id,incident_title,severity,incident_status,started_date,resolved_date,affected_customer_count,downtime_minutes,root_cause_category,resolution_status_reason,remediation_status_reason
+INC000001,PROD003,EMP000015,ENG000063,CloudPilot Observability authentication errors,SEV2,investigating,2023-08-29,2099-12-31,557,211,unknown,open_date_sentinel_unresolved,systemic_remediation_project_assigned
+INC000002,PROD005,EMP000016,ENG000001,CloudPilot DataOps regional service disruption,SEV4,postmortem_complete,2025-11-28,2025-12-03,9,1,infrastructure,resolved_actual_date,no_remediation_first_project_placeholder
+INC000003,PROD005,EMP000017,ENG000001,CloudPilot DataOps regional service disruption,SEV3,resolved,2024-07-03,2024-07-03,227,32,code,resolved_actual_date,no_remediation_first_project_placeholder
+INC000004,PROD004,EMP000018,ENG000001,CloudPilot Security delayed event processing,SEV4,postmortem_complete,2024-12-06,2024-12-06,16,27,security,resolved_actual_date,no_remediation_first_project_placeholder
+INC000005,PROD004,EMP000019,ENG000002,CloudPilot Security control-plane instability,SEV3,postmortem_complete,2026-02-02,2026-02-06,84,16,code,resolved_actual_date,systemic_remediation_project_assigned
+INC000006,PROD004,EMP000020,ENG000001,CloudPilot Security latency degradation,SEV3,resolved,2025-12-26,2025-12-30,153,23,unknown,resolved_actual_date,no_remediation_first_project_placeholder
+INC000007,PROD004,EMP000021,ENG000001,CloudPilot Security control-plane instability,SEV4,postmortem_complete,2023-06-15,2023-06-19,24,3,code,resolved_actual_date,no_remediation_first_project_placeholder
+INC000008,PROD004,EMP000022,ENG000070,CloudPilot Security control-plane instability,SEV1,postmortem_complete,2025-09-20,2025-09-21,2033,101,infrastructure,resolved_actual_date,systemic_remediation_project_assigned
+INC000009,PROD006,EMP000023,ENG000033,CloudPilot AI Studio latency degradation,SEV3,postmortem_complete,2025-07-22,2025-07-22,241,18,dependency,resolved_actual_date,systemic_remediation_project_assigned
+INC000010,PROD005,EMP000024,ENG000010,CloudPilot DataOps control-plane instability,SEV4,resolved,2023-03-10,2023-03-12,22,25,code,resolved_actual_date,systemic_remediation_project_assigned
+INC000011,PROD004,EMP000025,ENG000048,CloudPilot Security latency degradation,SEV1,investigating,2025-12-13,2099-12-31,1517,156,capacity,open_date_sentinel_unresolved,systemic_remediation_project_assigned
+INC000012,PROD003,EMP000026,ENG000066,CloudPilot Observability regional service disruption,SEV4,resolved,2024-07-10,2024-07-14,15,34,infrastructure,resolved_actual_date,systemic_remediation_project_assigned
+INC000013,PROD001,EMP000027,ENG000001,CloudPilot Control delayed event processing,SEV3,postmortem_complete,2025-04-10,2025-04-12,222,14,capacity,resolved_actual_date,no_remediation_first_project_placeholder
+INC000014,PROD005,EMP000028,ENG000001,CloudPilot DataOps regional service disruption,SEV3,monitoring,2025-03-25,2099-12-31,115,30,configuration,open_date_sentinel_unresolved,no_remediation_first_project_placeholder
+INC000015,PROD005,EMP000029,ENG000069,CloudPilot DataOps regional service disruption,SEV4,resolved,2025-01-04,2025-01-08,27,14,capacity,resolved_actual_date,systemic_remediation_project_assigned
+INC000016,PROD006,EMP000030,ENG000003,CloudPilot AI Studio API error rate increase,SEV3,resolved,2023-03-16,2023-03-17,132,16,dependency,resolved_actual_date,systemic_remediation_project_assigned
+INC000017,PROD002,EMP000031,ENG000035,CloudPilot FinOps authentication errors,SEV2,resolved,2023-04-11,2023-04-13,480,113,configuration,resolved_actual_date,systemic_remediation_project_assigned
+INC000018,PROD003,EMP000032,ENG000001,CloudPilot Observability delayed event processing,SEV3,resolved,2024-12-07,2024-12-10,242,29,code,resolved_actual_date,no_remediation_first_project_placeholder
+INC000019,PROD003,EMP000033,ENG000013,CloudPilot Observability latency degradation,SEV4,identified,2025-10-29,2099-12-31,6,24,human_error,open_date_sentinel_unresolved,systemic_remediation_project_assigned
+INC000020,PROD006,EMP000034,ENG000016,CloudPilot AI Studio latency degradation,SEV4,resolved,2025-10-19,2025-10-21,6,23,code,resolved_actual_date,systemic_remediation_project_assigned
+INC000021,PROD004,EMP000035,ENG000015,CloudPilot Security authentication errors,SEV2,postmortem_complete,2023-11-28,2023-11-29,404,203,human_error,resolved_actual_date,systemic_remediation_project_assigned
+INC000022,PROD004,EMP000036,ENG000001,CloudPilot Security latency degradation,SEV4,postmortem_complete,2024-11-28,2024-11-28,15,8,infrastructure,resolved_actual_date,no_remediation_first_project_placeholder
+INC000023,PROD003,EMP000037,ENG000068,CloudPilot Observability authentication errors,SEV4,postmortem_complete,2024-01-25,2024-01-29,9,8,security,resolved_actual_date,systemic_remediation_project_assigned
+INC000024,PROD004,EMP000038,ENG000001,CloudPilot Security API error rate increase,SEV2,postmortem_complete,2026-03-29,2026-03-30,489,61,configuration,resolved_actual_date,no_remediation_first_project_placeholder
+INC000025,PROD002,EMP000039,ENG000001,CloudPilot FinOps regional service disruption,SEV2,postmortem_complete,2025-10-28,2025-11-01,342,44,dependency,resolved_actual_date,no_remediation_first_project_placeholder
+INC000026,PROD002,EMP000040,ENG000028,CloudPilot FinOps API error rate increase,SEV3,postmortem_complete,2025-03-19,2025-03-21,111,1,infrastructure,resolved_actual_date,systemic_remediation_project_assigned
+INC000027,PROD002,EMP000041,ENG000001,CloudPilot FinOps regional service disruption,SEV3,postmortem_complete,2026-01-29,2026-01-30,95,22,code,resolved_actual_date,no_remediation_first_project_placeholder
+INC000028,PROD001,EMP000042,ENG000001,CloudPilot Control authentication errors,SEV4,resolved,2024-02-23,2024-02-23,37,32,code,resolved_actual_date,systemic_remediation_project_assigned
+INC000029,PROD001,EMP000043,ENG000057,CloudPilot Control delayed event processing,SEV3,postmortem_complete,2023-07-11,2023-07-14,53,32,human_error,resolved_actual_date,systemic_remediation_project_assigned
+INC000030,PROD001,EMP000044,ENG000036,CloudPilot Control latency degradation,SEV4,postmortem_complete,2023-11-11,2023-11-13,25,20,human_error,resolved_actual_date,systemic_remediation_project_assigned
+INC000031,PROD001,EMP000045,ENG000001,CloudPilot Control delayed event processing,SEV2,resolved,2024-12-16,2024-12-18,188,157,infrastructure,resolved_actual_date,no_remediation_first_project_placeholder
+INC000032,PROD003,EMP000046,ENG000019,CloudPilot Observability regional service disruption,SEV4,postmortem_complete,2023-10-11,2023-10-14,5,9,code,resolved_actual_date,systemic_remediation_project_assigned
+INC000033,PROD003,EMP000047,ENG000061,CloudPilot Observability authentication errors,SEV3,resolved,2024-02-01,2024-02-04,122,9,dependency,resolved_actual_date,systemic_remediation_project_assigned
+INC000034,PROD002,EMP000048,ENG000004,CloudPilot FinOps delayed event processing,SEV3,monitoring,2023-07-12,2099-12-31,134,2,configuration,open_date_sentinel_unresolved,systemic_remediation_project_assigned
+INC000035,PROD004,EMP000049,ENG000001,CloudPilot Security API error rate increase,SEV4,identified,2024-01-04,2099-12-31,7,31,infrastructure,open_date_sentinel_unresolved,no_remediation_first_project_placeholder
+INC000036,PROD005,EMP000050,ENG000015,CloudPilot DataOps delayed event processing,SEV2,resolved,2023-10-25,2023-10-27,778,51,code,resolved_actual_date,systemic_remediation_project_assigned
+INC000037,PROD002,EMP000051,ENG000070,CloudPilot FinOps authentication errors,SEV2,monitoring,2024-05-21,2099-12-31,470,213,code,open_date_sentinel_unresolved,systemic_remediation_project_assigned
+INC000038,PROD004,EMP000052,ENG000045,CloudPilot Security control-plane instability,SEV2,resolved,2024-10-17,2024-10-19,208,223,capacity,resolved_actual_date,systemic_remediation_project_assigned
+INC000039,PROD001,EMP000053,ENG000036,CloudPilot Control API error rate increase,SEV4,resolved,2026-05-01,2026-05-03,29,20,dependency,resolved_actual_date,systemic_remediation_project_assigned
+INC000040,PROD005,EMP000054,ENG000068,CloudPilot DataOps control-plane instability,SEV4,postmortem_complete,2025-04-23,2025-04-28,40,14,dependency,resolved_actual_date,systemic_remediation_project_assigned
+INC000041,PROD006,EMP000055,ENG000001,CloudPilot AI Studio regional service disruption,SEV2,resolved,2023-05-15,2023-05-15,140,220,dependency,resolved_actual_date,no_remediation_first_project_placeholder
+INC000042,PROD004,EMP000056,ENG000048,CloudPilot Security authentication errors,SEV3,resolved,2024-07-22,2024-07-25,126,17,dependency,resolved_actual_date,systemic_remediation_project_assigned
+INC000043,PROD006,EMP000057,ENG000067,CloudPilot AI Studio authentication errors,SEV3,postmortem_complete,2025-03-10,2025-03-15,244,1,code,resolved_actual_date,systemic_remediation_project_assigned
+INC000044,PROD005,EMP000058,ENG000013,CloudPilot DataOps authentication errors,SEV4,resolved,2024-07-16,2024-07-17,27,12,code,resolved_actual_date,systemic_remediation_project_assigned
+INC000045,PROD001,EMP000059,ENG000001,CloudPilot Control control-plane instability,SEV3,resolved,2024-07-15,2024-07-15,56,15,configuration,resolved_actual_date,no_remediation_first_project_placeholder

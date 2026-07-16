@@ -1,0 +1,421 @@
+engagement_id,customer_id,csm_employee_id,primary_contact_id,engagement_type,scheduled_date,completed_date,engagement_status,outcome,next_action,health_score_after,completion_status_reason
+CSE000001,CUST000001,EMP000009,CONT000001,success_plan,2023-04-22,2023-04-22,completed,risk_identified,Engage executive sponsor,50,completed_actual_date
+CSE000002,CUST000002,EMP000010,CONT000442,renewal_planning,2019-05-08,2019-05-08,completed,expansion_identified,Schedule technical workshop,80,completed_actual_date
+CSE000003,CUST000003,EMP000011,CONT000223,qbr,2021-06-17,2021-06-17,completed,neutral,Engage executive sponsor,78,completed_actual_date
+CSE000004,CUST000004,EMP000012,CONT000444,renewal_planning,2025-02-17,2025-02-17,completed,positive,Review adoption goals,86,completed_actual_date
+CSE000005,CUST000005,EMP000013,CONT000225,qbr,2025-01-29,2025-01-29,completed,positive,Share success plan,72,completed_actual_date
+CSE000006,CUST000006,EMP000014,CONT000006,success_plan,2024-03-31,2024-03-31,completed,positive,Schedule technical workshop,68,completed_actual_date
+CSE000007,CUST000007,EMP000015,CONT000227,risk_review,2017-06-11,2017-06-11,completed,risk_identified,Engage executive sponsor,87,completed_actual_date
+CSE000008,CUST000008,EMP000016,CONT000228,executive_review,2025-01-06,2025-01-06,completed,risk_identified,Share success plan,89,completed_actual_date
+CSE000009,CUST000009,EMP000017,CONT000449,qbr,2023-04-08,2023-04-08,completed,neutral,Engage executive sponsor,45,completed_actual_date
+CSE000010,CUST000010,EMP000018,CONT000230,executive_review,2021-01-14,2021-01-14,completed,positive,Engage executive sponsor,74,completed_actual_date
+CSE000011,CUST000011,EMP000019,CONT000451,renewal_planning,2021-01-03,2021-01-03,completed,risk_identified,Prepare renewal proposal,53,completed_actual_date
+CSE000012,CUST000012,EMP000020,CONT000232,executive_review,2020-08-06,2020-08-06,completed,expansion_identified,Share success plan,79,completed_actual_date
+CSE000013,CUST000013,EMP000021,CONT000453,success_plan,2026-03-22,2026-03-22,completed,positive,Schedule technical workshop,95,completed_actual_date
+CSE000014,CUST000014,EMP000022,CONT000454,qbr,2022-02-07,2022-02-07,completed,neutral,Share success plan,81,completed_actual_date
+CSE000015,CUST000015,EMP000023,CONT000015,renewal_planning,2024-10-06,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000016,CUST000016,EMP000024,CONT000456,risk_review,2026-05-31,2026-05-31,completed,positive,Review adoption goals,100,completed_actual_date
+CSE000017,CUST000017,EMP000025,CONT000017,adoption_review,2026-04-26,2026-04-26,completed,neutral,Prepare renewal proposal,0,completed_actual_date
+CSE000018,CUST000018,EMP000026,CONT000018,executive_review,2023-05-22,2023-05-22,completed,positive,Review adoption goals,75,completed_actual_date
+CSE000019,CUST000019,EMP000027,CONT000019,risk_review,2024-01-25,2024-01-25,completed,neutral,Schedule technical workshop,88,completed_actual_date
+CSE000020,CUST000020,EMP000028,CONT000460,onboarding_checkin,2026-04-23,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000021,CUST000021,EMP000029,CONT000461,qbr,2023-01-25,2023-01-25,completed,neutral,Schedule technical workshop,64,completed_actual_date
+CSE000022,CUST000022,EMP000030,CONT000462,qbr,2021-07-21,2021-07-21,completed,positive,Prepare renewal proposal,78,completed_actual_date
+CSE000023,CUST000023,EMP000031,CONT000463,onboarding_checkin,2026-02-28,2026-02-28,completed,positive,Engage executive sponsor,100,completed_actual_date
+CSE000024,CUST000024,EMP000032,CONT000244,executive_review,2022-11-14,2022-11-14,completed,risk_identified,Review adoption goals,37,completed_actual_date
+CSE000025,CUST000025,EMP000033,CONT000245,adoption_review,2020-10-20,2020-10-20,completed,neutral,Prepare renewal proposal,0,completed_actual_date
+CSE000026,CUST000026,EMP000034,CONT000026,adoption_review,2020-03-01,2020-03-01,completed,positive,Schedule technical workshop,57,completed_actual_date
+CSE000027,CUST000027,EMP000035,CONT000247,success_plan,2018-09-04,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000028,CUST000028,EMP000036,CONT000248,risk_review,2025-11-21,2025-11-21,completed,positive,Prepare renewal proposal,0,completed_actual_date
+CSE000029,CUST000029,EMP000037,CONT000249,onboarding_checkin,2025-03-25,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000030,CUST000030,EMP000038,CONT000250,onboarding_checkin,2025-03-26,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000031,CUST000031,EMP000039,CONT000251,onboarding_checkin,2026-09-02,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000032,CUST000032,EMP000040,CONT000032,qbr,2026-06-09,2026-06-09,completed,neutral,Share success plan,77,completed_actual_date
+CSE000033,CUST000033,EMP000041,CONT000473,renewal_planning,2024-07-29,2024-07-29,completed,neutral,Engage executive sponsor,80,completed_actual_date
+CSE000034,CUST000034,EMP000042,CONT000254,qbr,2026-05-31,2026-05-31,completed,neutral,Share success plan,69,completed_actual_date
+CSE000035,CUST000035,EMP000043,CONT000035,adoption_review,2026-03-14,2026-03-14,completed,neutral,Engage executive sponsor,0,completed_actual_date
+CSE000036,CUST000036,EMP000044,CONT000476,qbr,2026-01-02,2026-01-02,completed,risk_identified,Prepare renewal proposal,95,completed_actual_date
+CSE000037,CUST000037,EMP000045,CONT000257,risk_review,2024-12-15,2024-12-15,completed,positive,Review adoption goals,78,completed_actual_date
+CSE000038,CUST000038,EMP000046,CONT000258,executive_review,2023-09-23,2023-09-23,completed,risk_identified,Review adoption goals,33,completed_actual_date
+CSE000039,CUST000039,EMP000047,CONT000479,onboarding_checkin,2026-06-18,2026-06-18,completed,positive,Share success plan,27,completed_actual_date
+CSE000040,CUST000040,EMP000048,CONT000480,renewal_planning,2024-11-28,2024-11-28,completed,positive,Share success plan,100,completed_actual_date
+CSE000041,CUST000041,EMP000049,CONT000041,executive_review,2021-01-13,2021-01-13,completed,positive,Prepare renewal proposal,85,completed_actual_date
+CSE000042,CUST000042,EMP000050,CONT000262,risk_review,2022-09-02,2022-09-02,completed,neutral,Review adoption goals,0,completed_actual_date
+CSE000043,CUST000043,EMP000051,CONT000483,executive_review,2025-11-11,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000044,CUST000044,EMP000052,CONT000484,adoption_review,2025-02-13,2025-02-13,completed,positive,Share success plan,83,completed_actual_date
+CSE000045,CUST000045,EMP000053,CONT000045,onboarding_checkin,2025-11-05,2025-11-05,completed,neutral,Schedule technical workshop,100,completed_actual_date
+CSE000046,CUST000046,EMP000054,CONT000046,executive_review,2024-08-20,2024-08-20,completed,risk_identified,Share success plan,66,completed_actual_date
+CSE000047,CUST000047,EMP000055,CONT000047,success_plan,2023-08-31,2023-08-31,completed,expansion_identified,Schedule technical workshop,74,completed_actual_date
+CSE000048,CUST000048,EMP000056,CONT000048,qbr,2025-08-24,2025-08-24,completed,risk_identified,Review adoption goals,61,completed_actual_date
+CSE000049,CUST000049,EMP000057,CONT000269,qbr,2024-01-06,2024-01-06,completed,neutral,Share success plan,88,completed_actual_date
+CSE000050,CUST000050,EMP000058,CONT000050,executive_review,2025-10-15,2025-10-15,completed,neutral,Prepare renewal proposal,72,completed_actual_date
+CSE000051,CUST000051,EMP000059,CONT000051,onboarding_checkin,2024-09-12,2024-09-12,completed,neutral,Review adoption goals,83,completed_actual_date
+CSE000052,CUST000052,EMP000060,CONT000052,executive_review,2023-05-31,2023-05-31,completed,risk_identified,Review adoption goals,0,completed_actual_date
+CSE000053,CUST000053,EMP000061,CONT000273,adoption_review,2026-09-14,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000054,CUST000054,EMP000062,CONT000054,adoption_review,2024-10-02,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000055,CUST000055,EMP000063,CONT000495,executive_review,2022-10-06,2022-10-06,completed,positive,Schedule technical workshop,0,completed_actual_date
+CSE000056,CUST000056,EMP000064,CONT000056,onboarding_checkin,2020-05-22,2020-05-22,completed,positive,Schedule technical workshop,44,completed_actual_date
+CSE000057,CUST000057,EMP000065,CONT000277,onboarding_checkin,2025-12-20,2025-12-20,completed,positive,Review adoption goals,86,completed_actual_date
+CSE000058,CUST000058,EMP000066,CONT000498,onboarding_checkin,2025-04-30,2025-04-30,completed,positive,Schedule technical workshop,77,completed_actual_date
+CSE000059,CUST000059,EMP000067,CONT000059,qbr,2023-05-14,2023-05-14,completed,positive,Share success plan,99,completed_actual_date
+CSE000060,CUST000060,EMP000068,CONT000500,onboarding_checkin,2025-09-17,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000061,CUST000061,EMP000069,CONT000501,renewal_planning,2021-09-30,2021-09-30,completed,expansion_identified,Share success plan,96,completed_actual_date
+CSE000062,CUST000062,EMP000070,CONT000062,onboarding_checkin,2019-11-08,2019-11-08,completed,positive,Engage executive sponsor,100,completed_actual_date
+CSE000063,CUST000063,EMP000071,CONT000283,adoption_review,2018-02-15,2018-02-15,completed,neutral,Review adoption goals,67,completed_actual_date
+CSE000064,CUST000064,EMP000072,CONT000504,executive_review,2023-03-15,2023-03-15,completed,neutral,Review adoption goals,76,completed_actual_date
+CSE000065,CUST000065,EMP000073,CONT000505,risk_review,2019-08-20,2019-08-20,completed,neutral,Review adoption goals,0,completed_actual_date
+CSE000066,CUST000066,EMP000074,CONT000506,qbr,2022-08-30,2022-08-30,completed,positive,Schedule technical workshop,63,completed_actual_date
+CSE000067,CUST000067,EMP000075,CONT000287,risk_review,2025-08-08,2025-08-08,completed,positive,Engage executive sponsor,88,completed_actual_date
+CSE000068,CUST000068,EMP000076,CONT000068,executive_review,2025-02-04,2025-02-04,completed,positive,Engage executive sponsor,39,completed_actual_date
+CSE000069,CUST000069,EMP000077,CONT000509,qbr,2026-06-11,2026-06-11,completed,positive,Engage executive sponsor,66,completed_actual_date
+CSE000070,CUST000070,EMP000078,CONT000290,executive_review,2023-07-13,2023-07-13,completed,neutral,Schedule technical workshop,88,completed_actual_date
+CSE000071,CUST000071,EMP000079,CONT000511,success_plan,2026-04-09,2026-04-09,completed,positive,Schedule technical workshop,80,completed_actual_date
+CSE000072,CUST000072,EMP000080,CONT000072,executive_review,2026-05-03,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000073,CUST000073,EMP000081,CONT000293,renewal_planning,2026-07-07,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000074,CUST000074,EMP000082,CONT000294,risk_review,2026-08-17,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000075,CUST000075,EMP000083,CONT000515,success_plan,2020-11-15,2020-11-15,completed,positive,Share success plan,77,completed_actual_date
+CSE000076,CUST000076,EMP000084,CONT000296,risk_review,2022-02-14,2022-02-14,completed,positive,Share success plan,47,completed_actual_date
+CSE000077,CUST000077,EMP000085,CONT000517,renewal_planning,2024-09-27,2024-09-27,completed,positive,Schedule technical workshop,67,completed_actual_date
+CSE000078,CUST000078,EMP000086,CONT000298,risk_review,2026-03-04,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000079,CUST000079,EMP000087,CONT000079,adoption_review,2023-07-13,2023-07-13,completed,positive,Engage executive sponsor,99,completed_actual_date
+CSE000080,CUST000080,EMP000088,CONT000300,onboarding_checkin,2024-02-10,2024-02-10,completed,expansion_identified,Engage executive sponsor,0,completed_actual_date
+CSE000081,CUST000081,EMP000089,CONT000301,success_plan,2020-02-27,2020-02-27,completed,neutral,Prepare renewal proposal,65,completed_actual_date
+CSE000082,CUST000082,EMP000090,CONT000302,onboarding_checkin,2024-09-24,2024-09-24,completed,positive,Prepare renewal proposal,99,completed_actual_date
+CSE000083,CUST000083,EMP000091,CONT000083,onboarding_checkin,2025-01-29,2025-01-29,completed,expansion_identified,Schedule technical workshop,70,completed_actual_date
+CSE000084,CUST000084,EMP000092,CONT000084,renewal_planning,2017-04-29,2017-04-29,completed,risk_identified,Prepare renewal proposal,66,completed_actual_date
+CSE000085,CUST000085,EMP000093,CONT000305,risk_review,2025-05-31,2025-05-31,completed,positive,Prepare renewal proposal,76,completed_actual_date
+CSE000086,CUST000086,EMP000094,CONT000086,onboarding_checkin,2025-12-11,2025-12-11,completed,positive,Prepare renewal proposal,84,completed_actual_date
+CSE000087,CUST000087,EMP000095,CONT000307,renewal_planning,2024-08-08,2024-08-08,completed,risk_identified,Review adoption goals,61,completed_actual_date
+CSE000088,CUST000088,EMP000096,CONT000308,success_plan,2026-08-13,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000089,CUST000089,EMP000097,CONT000309,success_plan,2026-03-05,2026-03-05,completed,risk_identified,Prepare renewal proposal,58,completed_actual_date
+CSE000090,CUST000090,EMP000098,CONT000310,renewal_planning,2020-03-10,2020-03-10,completed,positive,Prepare renewal proposal,86,completed_actual_date
+CSE000091,CUST000091,EMP000099,CONT000091,executive_review,2025-01-20,2025-01-20,completed,risk_identified,Share success plan,0,completed_actual_date
+CSE000092,CUST000092,EMP000100,CONT000092,onboarding_checkin,2025-03-04,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000093,CUST000093,EMP000101,CONT000313,risk_review,2026-04-22,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000094,CUST000094,EMP000102,CONT000314,risk_review,2025-06-03,2025-06-03,completed,neutral,Schedule technical workshop,71,completed_actual_date
+CSE000095,CUST000095,EMP000103,CONT000095,risk_review,2024-01-28,2024-01-28,completed,positive,Share success plan,0,completed_actual_date
+CSE000096,CUST000096,EMP000104,CONT000316,renewal_planning,2024-10-23,2024-10-23,completed,risk_identified,Prepare renewal proposal,0,completed_actual_date
+CSE000097,CUST000097,EMP000105,CONT000097,risk_review,2026-01-17,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000098,CUST000098,EMP000106,CONT000318,qbr,2025-07-20,2025-07-20,completed,positive,Review adoption goals,0,completed_actual_date
+CSE000099,CUST000099,EMP000107,CONT000319,renewal_planning,2024-05-22,2024-05-22,completed,positive,Engage executive sponsor,70,completed_actual_date
+CSE000100,CUST000100,EMP000108,CONT000100,executive_review,2025-03-04,2025-03-04,completed,expansion_identified,Schedule technical workshop,29,completed_actual_date
+CSE000101,CUST000101,EMP000109,CONT000321,onboarding_checkin,2026-08-31,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000102,CUST000102,EMP000110,CONT000102,success_plan,2017-04-29,2017-04-29,completed,expansion_identified,Prepare renewal proposal,75,completed_actual_date
+CSE000103,CUST000103,EMP000111,CONT000103,onboarding_checkin,2025-10-01,2025-10-01,completed,expansion_identified,Share success plan,63,completed_actual_date
+CSE000104,CUST000104,EMP000112,CONT000104,adoption_review,2025-08-06,2025-08-06,completed,positive,Engage executive sponsor,70,completed_actual_date
+CSE000105,CUST000105,EMP000113,CONT000105,risk_review,2020-06-13,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000106,CUST000106,EMP000114,CONT000326,risk_review,2026-02-06,2026-02-06,completed,positive,Prepare renewal proposal,54,completed_actual_date
+CSE000107,CUST000107,EMP000115,CONT000107,onboarding_checkin,2026-07-27,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000108,CUST000108,EMP000116,CONT000328,adoption_review,2026-03-17,2026-03-17,completed,neutral,Schedule technical workshop,0,completed_actual_date
+CSE000109,CUST000109,EMP000117,CONT000329,qbr,2022-10-04,2022-10-04,completed,neutral,Review adoption goals,90,completed_actual_date
+CSE000110,CUST000110,EMP000118,CONT000110,adoption_review,2023-11-10,2023-11-10,completed,neutral,Prepare renewal proposal,0,completed_actual_date
+CSE000111,CUST000111,EMP000119,CONT000111,onboarding_checkin,2025-09-14,2025-09-14,completed,risk_identified,Prepare renewal proposal,83,completed_actual_date
+CSE000112,CUST000112,EMP000008,CONT000332,risk_review,2025-05-24,2025-05-24,completed,risk_identified,Review adoption goals,85,completed_actual_date
+CSE000113,CUST000113,EMP000009,CONT000333,success_plan,2026-06-02,2026-06-02,completed,positive,Schedule technical workshop,78,completed_actual_date
+CSE000114,CUST000114,EMP000010,CONT000334,risk_review,2026-08-21,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000115,CUST000115,EMP000011,CONT000335,qbr,2022-08-05,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000116,CUST000116,EMP000012,CONT000336,adoption_review,2020-03-12,2020-03-12,completed,positive,Engage executive sponsor,67,completed_actual_date
+CSE000117,CUST000117,EMP000013,CONT000117,executive_review,2019-09-12,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000118,CUST000118,EMP000014,CONT000118,risk_review,2023-07-05,2023-07-05,completed,positive,Schedule technical workshop,66,completed_actual_date
+CSE000119,CUST000119,EMP000015,CONT000339,executive_review,2021-04-03,2021-04-03,completed,positive,Share success plan,58,completed_actual_date
+CSE000120,CUST000120,EMP000016,CONT000340,risk_review,2022-03-11,2022-03-11,completed,positive,Review adoption goals,79,completed_actual_date
+CSE000121,CUST000121,EMP000017,CONT000121,qbr,2020-07-21,2020-07-21,completed,risk_identified,Prepare renewal proposal,88,completed_actual_date
+CSE000122,CUST000122,EMP000018,CONT000342,risk_review,2026-02-11,2026-02-11,completed,positive,Prepare renewal proposal,88,completed_actual_date
+CSE000123,CUST000123,EMP000019,CONT000123,onboarding_checkin,2023-02-12,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000124,CUST000124,EMP000020,CONT000124,onboarding_checkin,2025-05-08,2025-05-08,completed,positive,Prepare renewal proposal,0,completed_actual_date
+CSE000125,CUST000125,EMP000021,CONT000125,risk_review,2020-09-16,2020-09-16,completed,risk_identified,Review adoption goals,78,completed_actual_date
+CSE000126,CUST000126,EMP000022,CONT000346,renewal_planning,2021-07-01,2021-07-01,completed,escalation_required,Engage executive sponsor,65,completed_actual_date
+CSE000127,CUST000127,EMP000023,CONT000127,qbr,2018-10-08,2018-10-08,completed,neutral,Engage executive sponsor,89,completed_actual_date
+CSE000128,CUST000128,EMP000024,CONT000348,renewal_planning,2023-12-23,2023-12-23,completed,positive,Engage executive sponsor,83,completed_actual_date
+CSE000129,CUST000129,EMP000025,CONT000129,executive_review,2025-09-16,2025-09-16,completed,neutral,Engage executive sponsor,87,completed_actual_date
+CSE000130,CUST000130,EMP000026,CONT000350,onboarding_checkin,2026-05-25,2026-05-25,completed,positive,Schedule technical workshop,0,completed_actual_date
+CSE000131,CUST000131,EMP000027,CONT000351,qbr,2021-04-07,2021-04-07,completed,neutral,Engage executive sponsor,73,completed_actual_date
+CSE000132,CUST000132,EMP000028,CONT000352,onboarding_checkin,2025-11-22,2025-11-22,completed,positive,Schedule technical workshop,0,completed_actual_date
+CSE000133,CUST000133,EMP000029,CONT000133,onboarding_checkin,2026-08-18,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000134,CUST000134,EMP000030,CONT000134,renewal_planning,2024-11-10,2024-11-10,completed,escalation_required,Engage executive sponsor,66,completed_actual_date
+CSE000135,CUST000135,EMP000031,CONT000135,adoption_review,2026-06-25,2026-06-25,completed,risk_identified,Schedule technical workshop,77,completed_actual_date
+CSE000136,CUST000136,EMP000032,CONT000136,adoption_review,2021-01-15,2021-01-15,completed,positive,Engage executive sponsor,70,completed_actual_date
+CSE000137,CUST000137,EMP000033,CONT000357,renewal_planning,2018-02-08,2018-02-08,completed,positive,Engage executive sponsor,100,completed_actual_date
+CSE000138,CUST000138,EMP000034,CONT000358,onboarding_checkin,2021-04-25,2021-04-25,completed,positive,Engage executive sponsor,78,completed_actual_date
+CSE000139,CUST000139,EMP000035,CONT000139,onboarding_checkin,2026-05-09,2026-05-09,completed,escalation_required,Prepare renewal proposal,42,completed_actual_date
+CSE000140,CUST000140,EMP000036,CONT000140,success_plan,2021-05-24,2021-05-24,completed,positive,Review adoption goals,92,completed_actual_date
+CSE000141,CUST000141,EMP000037,CONT000141,executive_review,2024-10-09,2024-10-09,completed,escalation_required,Prepare renewal proposal,47,completed_actual_date
+CSE000142,CUST000142,EMP000038,CONT000362,renewal_planning,2025-10-03,2025-10-03,completed,escalation_required,Prepare renewal proposal,84,completed_actual_date
+CSE000143,CUST000143,EMP000039,CONT000143,executive_review,2023-04-25,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000144,CUST000144,EMP000040,CONT000364,success_plan,2026-05-27,2026-05-27,completed,positive,Share success plan,55,completed_actual_date
+CSE000145,CUST000145,EMP000041,CONT000365,success_plan,2021-02-15,2021-02-15,completed,expansion_identified,Review adoption goals,29,completed_actual_date
+CSE000146,CUST000146,EMP000042,CONT000146,qbr,2026-06-26,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000147,CUST000147,EMP000043,CONT000367,qbr,2025-08-06,2025-08-06,completed,risk_identified,Engage executive sponsor,63,completed_actual_date
+CSE000148,CUST000148,EMP000044,CONT000368,success_plan,2023-05-14,2023-05-14,completed,expansion_identified,Review adoption goals,58,completed_actual_date
+CSE000149,CUST000149,EMP000045,CONT000149,onboarding_checkin,2018-12-24,2018-12-24,completed,positive,Share success plan,33,completed_actual_date
+CSE000150,CUST000150,EMP000046,CONT000150,qbr,2025-10-07,2025-10-07,completed,positive,Review adoption goals,56,completed_actual_date
+CSE000151,CUST000151,EMP000047,CONT000151,qbr,2021-04-20,2021-04-20,completed,neutral,Prepare renewal proposal,68,completed_actual_date
+CSE000152,CUST000152,EMP000048,CONT000152,onboarding_checkin,2024-03-27,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000153,CUST000153,EMP000049,CONT000373,executive_review,2024-02-19,2024-02-19,completed,expansion_identified,Review adoption goals,31,completed_actual_date
+CSE000154,CUST000154,EMP000050,CONT000374,risk_review,2019-10-19,2019-10-19,completed,neutral,Review adoption goals,79,completed_actual_date
+CSE000155,CUST000155,EMP000051,CONT000155,renewal_planning,2026-02-12,2026-02-12,completed,neutral,Engage executive sponsor,0,completed_actual_date
+CSE000156,CUST000156,EMP000052,CONT000156,risk_review,2023-12-17,2023-12-17,completed,escalation_required,Review adoption goals,69,completed_actual_date
+CSE000157,CUST000157,EMP000053,CONT000377,adoption_review,2024-06-22,2024-06-22,completed,positive,Share success plan,88,completed_actual_date
+CSE000158,CUST000158,EMP000054,CONT000378,qbr,2024-02-24,2024-02-24,completed,risk_identified,Schedule technical workshop,90,completed_actual_date
+CSE000159,CUST000159,EMP000055,CONT000379,adoption_review,2024-09-24,2024-09-24,completed,neutral,Schedule technical workshop,100,completed_actual_date
+CSE000160,CUST000160,EMP000056,CONT000380,executive_review,2026-09-04,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000161,CUST000161,EMP000057,CONT000161,executive_review,2026-09-15,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000162,CUST000162,EMP000058,CONT000382,renewal_planning,2021-12-26,2021-12-26,completed,positive,Schedule technical workshop,37,completed_actual_date
+CSE000163,CUST000163,EMP000059,CONT000383,executive_review,2026-01-26,2026-01-26,completed,positive,Share success plan,53,completed_actual_date
+CSE000164,CUST000164,EMP000060,CONT000384,qbr,2025-10-05,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000165,CUST000165,EMP000061,CONT000385,executive_review,2025-05-24,2025-05-24,completed,positive,Schedule technical workshop,0,completed_actual_date
+CSE000166,CUST000166,EMP000062,CONT000166,renewal_planning,2020-11-17,2020-11-17,completed,positive,Share success plan,95,completed_actual_date
+CSE000167,CUST000167,EMP000063,CONT000167,executive_review,2019-02-09,2019-02-09,completed,neutral,Prepare renewal proposal,0,completed_actual_date
+CSE000168,CUST000168,EMP000064,CONT000168,risk_review,2024-06-29,2024-06-29,completed,neutral,Engage executive sponsor,64,completed_actual_date
+CSE000169,CUST000169,EMP000065,CONT000389,onboarding_checkin,2026-08-17,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000170,CUST000170,EMP000066,CONT000170,executive_review,2023-05-30,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000171,CUST000171,EMP000067,CONT000391,qbr,2026-02-24,2026-02-24,completed,risk_identified,Review adoption goals,58,completed_actual_date
+CSE000172,CUST000172,EMP000068,CONT000392,renewal_planning,2026-01-16,2026-01-16,completed,positive,Review adoption goals,72,completed_actual_date
+CSE000173,CUST000173,EMP000069,CONT000173,executive_review,2017-12-21,2017-12-21,completed,neutral,Schedule technical workshop,0,completed_actual_date
+CSE000174,CUST000174,EMP000070,CONT000174,adoption_review,2025-09-29,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000175,CUST000175,EMP000071,CONT000395,risk_review,2024-08-30,2024-08-30,completed,positive,Review adoption goals,68,completed_actual_date
+CSE000176,CUST000176,EMP000072,CONT000176,executive_review,2026-09-13,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000177,CUST000177,EMP000073,CONT000177,onboarding_checkin,2022-11-10,2022-11-10,completed,positive,Share success plan,51,completed_actual_date
+CSE000178,CUST000178,EMP000074,CONT000178,success_plan,2020-07-15,2020-07-15,completed,positive,Review adoption goals,71,completed_actual_date
+CSE000179,CUST000179,EMP000075,CONT000179,qbr,2022-03-23,2022-03-23,completed,positive,Share success plan,84,completed_actual_date
+CSE000180,CUST000180,EMP000076,CONT000400,onboarding_checkin,2024-06-20,2024-06-20,completed,neutral,Schedule technical workshop,100,completed_actual_date
+CSE000181,CUST000181,EMP000077,CONT000401,adoption_review,2023-05-28,2023-05-28,completed,neutral,Schedule technical workshop,28,completed_actual_date
+CSE000182,CUST000182,EMP000078,CONT000402,qbr,2018-08-13,2018-08-13,completed,positive,Share success plan,0,completed_actual_date
+CSE000183,CUST000183,EMP000079,CONT000183,executive_review,2021-04-14,2021-04-14,completed,risk_identified,Prepare renewal proposal,0,completed_actual_date
+CSE000184,CUST000184,EMP000080,CONT000184,onboarding_checkin,2023-06-05,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000185,CUST000185,EMP000081,CONT000185,onboarding_checkin,2017-10-21,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000186,CUST000186,EMP000082,CONT000406,success_plan,2025-11-02,2025-11-02,completed,expansion_identified,Engage executive sponsor,60,completed_actual_date
+CSE000187,CUST000187,EMP000083,CONT000407,qbr,2024-10-29,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000188,CUST000188,EMP000084,CONT000408,renewal_planning,2025-04-20,2025-04-20,completed,neutral,Share success plan,82,completed_actual_date
+CSE000189,CUST000189,EMP000085,CONT000189,risk_review,2022-02-05,2022-02-05,completed,positive,Schedule technical workshop,90,completed_actual_date
+CSE000190,CUST000190,EMP000086,CONT000190,qbr,2026-05-09,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000191,CUST000191,EMP000087,CONT000191,adoption_review,2025-09-05,2025-09-05,completed,positive,Engage executive sponsor,74,completed_actual_date
+CSE000192,CUST000192,EMP000088,CONT000192,qbr,2025-02-14,2025-02-14,completed,positive,Prepare renewal proposal,94,completed_actual_date
+CSE000193,CUST000193,EMP000089,CONT000413,executive_review,2026-03-04,2026-03-04,completed,expansion_identified,Review adoption goals,100,completed_actual_date
+CSE000194,CUST000194,EMP000090,CONT000194,adoption_review,2023-08-30,2023-08-30,completed,neutral,Share success plan,48,completed_actual_date
+CSE000195,CUST000195,EMP000091,CONT000195,renewal_planning,2026-09-01,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000196,CUST000196,EMP000092,CONT000416,renewal_planning,2017-07-28,2017-07-28,completed,neutral,Engage executive sponsor,0,completed_actual_date
+CSE000197,CUST000197,EMP000093,CONT000417,adoption_review,2024-06-22,2024-06-22,completed,positive,Share success plan,29,completed_actual_date
+CSE000198,CUST000198,EMP000094,CONT000418,renewal_planning,2020-12-13,2020-12-13,completed,positive,Prepare renewal proposal,95,completed_actual_date
+CSE000199,CUST000199,EMP000095,CONT000419,risk_review,2019-02-15,2019-02-15,completed,neutral,Schedule technical workshop,100,completed_actual_date
+CSE000200,CUST000200,EMP000096,CONT000420,onboarding_checkin,2016-05-28,2016-05-28,completed,positive,Prepare renewal proposal,90,completed_actual_date
+CSE000201,CUST000201,EMP000097,CONT000421,executive_review,2025-12-14,2025-12-14,completed,positive,Schedule technical workshop,27,completed_actual_date
+CSE000202,CUST000202,EMP000098,CONT000422,success_plan,2025-08-08,2025-08-08,completed,expansion_identified,Engage executive sponsor,100,completed_actual_date
+CSE000203,CUST000203,EMP000099,CONT000423,success_plan,2026-06-20,2026-06-20,completed,escalation_required,Schedule technical workshop,85,completed_actual_date
+CSE000204,CUST000204,EMP000100,CONT000204,success_plan,2019-05-26,2019-05-26,completed,expansion_identified,Schedule technical workshop,74,completed_actual_date
+CSE000205,CUST000205,EMP000101,CONT000425,risk_review,2024-09-15,2024-09-15,completed,positive,Review adoption goals,65,completed_actual_date
+CSE000206,CUST000206,EMP000102,CONT000426,adoption_review,2021-10-08,2021-10-08,completed,expansion_identified,Engage executive sponsor,55,completed_actual_date
+CSE000207,CUST000207,EMP000103,CONT000427,success_plan,2025-10-02,2025-10-02,completed,positive,Review adoption goals,56,completed_actual_date
+CSE000208,CUST000208,EMP000104,CONT000428,renewal_planning,2021-08-26,2021-08-26,completed,positive,Prepare renewal proposal,90,completed_actual_date
+CSE000209,CUST000209,EMP000105,CONT000429,success_plan,2019-09-29,2019-09-29,completed,positive,Share success plan,78,completed_actual_date
+CSE000210,CUST000210,EMP000106,CONT000210,renewal_planning,2021-05-23,2021-05-23,completed,positive,Review adoption goals,86,completed_actual_date
+CSE000211,CUST000211,EMP000107,CONT000211,success_plan,2025-01-02,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000212,CUST000212,EMP000108,CONT000432,success_plan,2026-07-02,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000213,CUST000213,EMP000109,CONT000213,onboarding_checkin,2022-12-17,2022-12-17,completed,positive,Review adoption goals,59,completed_actual_date
+CSE000214,CUST000214,EMP000110,CONT000214,adoption_review,2019-04-19,2019-04-19,completed,positive,Schedule technical workshop,67,completed_actual_date
+CSE000215,CUST000215,EMP000111,CONT000435,qbr,2024-01-13,2024-01-13,completed,positive,Share success plan,63,completed_actual_date
+CSE000216,CUST000216,EMP000112,CONT000216,risk_review,2024-05-08,2024-05-08,completed,positive,Review adoption goals,93,completed_actual_date
+CSE000217,CUST000217,EMP000113,CONT000437,executive_review,2022-01-25,2022-01-25,completed,escalation_required,Share success plan,77,completed_actual_date
+CSE000218,CUST000218,EMP000114,CONT000438,renewal_planning,2019-08-22,2019-08-22,completed,positive,Share success plan,58,completed_actual_date
+CSE000219,CUST000219,EMP000115,CONT000439,risk_review,2024-06-07,2024-06-07,completed,risk_identified,Schedule technical workshop,95,completed_actual_date
+CSE000220,CUST000220,EMP000116,CONT000220,risk_review,2026-07-27,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000221,CUST000202,EMP000098,CONT000422,adoption_review,2021-12-19,2021-12-19,completed,positive,Review adoption goals,94,completed_actual_date
+CSE000222,CUST000140,EMP000036,CONT000140,onboarding_checkin,2025-07-23,2025-07-23,completed,risk_identified,Prepare renewal proposal,76,completed_actual_date
+CSE000223,CUST000104,EMP000112,CONT000104,executive_review,2025-08-23,2025-08-23,completed,positive,Share success plan,80,completed_actual_date
+CSE000224,CUST000114,EMP000010,CONT000114,risk_review,2026-06-17,2026-06-17,completed,neutral,Engage executive sponsor,62,completed_actual_date
+CSE000225,CUST000072,EMP000080,CONT000072,risk_review,2026-02-06,2026-02-06,completed,positive,Review adoption goals,63,completed_actual_date
+CSE000226,CUST000027,EMP000035,CONT000467,executive_review,2021-10-14,2021-10-14,completed,neutral,Schedule technical workshop,97,completed_actual_date
+CSE000227,CUST000103,EMP000111,CONT000103,adoption_review,2026-09-26,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000228,CUST000215,EMP000111,CONT000215,qbr,2021-11-11,2021-11-11,completed,positive,Schedule technical workshop,57,completed_actual_date
+CSE000229,CUST000092,EMP000100,CONT000312,renewal_planning,2023-03-30,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000230,CUST000145,EMP000041,CONT000145,adoption_review,2018-02-26,2018-02-26,completed,expansion_identified,Prepare renewal proposal,39,completed_actual_date
+CSE000231,CUST000091,EMP000099,CONT000091,renewal_planning,2025-05-17,2025-05-17,completed,neutral,Schedule technical workshop,0,completed_actual_date
+CSE000232,CUST000189,EMP000085,CONT000409,onboarding_checkin,2019-07-06,2019-07-06,completed,neutral,Engage executive sponsor,89,completed_actual_date
+CSE000233,CUST000159,EMP000055,CONT000159,adoption_review,2020-09-20,2020-09-20,completed,neutral,Review adoption goals,93,completed_actual_date
+CSE000234,CUST000185,EMP000081,CONT000185,renewal_planning,2018-08-20,2018-08-20,completed,risk_identified,Schedule technical workshop,99,completed_actual_date
+CSE000235,CUST000173,EMP000069,CONT000393,success_plan,2022-07-17,2022-07-17,completed,positive,Share success plan,0,completed_actual_date
+CSE000236,CUST000136,EMP000032,CONT000356,success_plan,2020-12-12,2020-12-12,completed,neutral,Engage executive sponsor,68,completed_actual_date
+CSE000237,CUST000189,EMP000085,CONT000189,risk_review,2024-12-02,2024-12-02,completed,neutral,Prepare renewal proposal,87,completed_actual_date
+CSE000238,CUST000031,EMP000039,CONT000251,risk_review,2025-12-19,2025-12-19,completed,risk_identified,Schedule technical workshop,69,completed_actual_date
+CSE000239,CUST000177,EMP000073,CONT000177,success_plan,2017-10-02,2017-10-02,completed,expansion_identified,Review adoption goals,57,completed_actual_date
+CSE000240,CUST000184,EMP000080,CONT000184,onboarding_checkin,2023-07-04,2023-07-04,completed,neutral,Schedule technical workshop,69,completed_actual_date
+CSE000241,CUST000048,EMP000056,CONT000268,success_plan,2025-12-05,2025-12-05,completed,positive,Share success plan,78,completed_actual_date
+CSE000242,CUST000146,EMP000042,CONT000366,risk_review,2026-09-21,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000243,CUST000198,EMP000094,CONT000418,risk_review,2024-02-22,2024-02-22,completed,positive,Engage executive sponsor,90,completed_actual_date
+CSE000244,CUST000063,EMP000071,CONT000063,onboarding_checkin,2018-07-21,2018-07-21,completed,positive,Engage executive sponsor,74,completed_actual_date
+CSE000245,CUST000139,EMP000035,CONT000359,executive_review,2026-06-03,2026-06-03,completed,escalation_required,Review adoption goals,38,completed_actual_date
+CSE000246,CUST000130,EMP000026,CONT000130,adoption_review,2026-08-03,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000247,CUST000161,EMP000057,CONT000161,renewal_planning,2026-05-22,2026-05-22,completed,neutral,Schedule technical workshop,89,completed_actual_date
+CSE000248,CUST000087,EMP000095,CONT000307,renewal_planning,2021-07-14,2021-07-14,completed,risk_identified,Prepare renewal proposal,63,completed_actual_date
+CSE000249,CUST000093,EMP000101,CONT000093,success_plan,2026-02-18,2026-02-18,completed,positive,Schedule technical workshop,71,completed_actual_date
+CSE000250,CUST000170,EMP000066,CONT000390,success_plan,2026-04-02,2026-04-02,completed,escalation_required,Schedule technical workshop,26,completed_actual_date
+CSE000251,CUST000197,EMP000093,CONT000417,executive_review,2024-06-30,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000252,CUST000157,EMP000053,CONT000157,risk_review,2018-03-25,2018-03-25,completed,positive,Review adoption goals,100,completed_actual_date
+CSE000253,CUST000054,EMP000062,CONT000054,executive_review,2023-03-31,2023-03-31,completed,neutral,Schedule technical workshop,94,completed_actual_date
+CSE000254,CUST000145,EMP000041,CONT000365,renewal_planning,2018-04-18,2018-04-18,completed,neutral,Prepare renewal proposal,38,completed_actual_date
+CSE000255,CUST000200,EMP000096,CONT000200,risk_review,2021-03-15,2021-03-15,completed,positive,Engage executive sponsor,73,completed_actual_date
+CSE000256,CUST000149,EMP000045,CONT000149,success_plan,2025-12-10,2025-12-10,completed,positive,Schedule technical workshop,35,completed_actual_date
+CSE000257,CUST000150,EMP000046,CONT000150,executive_review,2024-07-13,2024-07-13,completed,neutral,Prepare renewal proposal,69,completed_actual_date
+CSE000258,CUST000052,EMP000060,CONT000492,adoption_review,2023-05-15,2023-05-15,completed,expansion_identified,Prepare renewal proposal,0,completed_actual_date
+CSE000259,CUST000090,EMP000098,CONT000310,adoption_review,2022-07-27,2022-07-27,completed,neutral,Schedule technical workshop,78,completed_actual_date
+CSE000260,CUST000198,EMP000094,CONT000418,risk_review,2024-02-28,2024-02-28,completed,expansion_identified,Review adoption goals,96,completed_actual_date
+CSE000261,CUST000004,EMP000012,CONT000444,success_plan,2022-11-20,2022-11-20,completed,neutral,Prepare renewal proposal,85,completed_actual_date
+CSE000262,CUST000044,EMP000052,CONT000484,onboarding_checkin,2024-01-04,2024-01-04,completed,positive,Engage executive sponsor,93,completed_actual_date
+CSE000263,CUST000099,EMP000107,CONT000319,success_plan,2026-09-27,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000264,CUST000033,EMP000041,CONT000033,onboarding_checkin,2024-04-09,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000265,CUST000043,EMP000051,CONT000043,success_plan,2025-08-12,2025-08-12,completed,positive,Share success plan,71,completed_actual_date
+CSE000266,CUST000099,EMP000107,CONT000099,adoption_review,2018-01-27,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000267,CUST000021,EMP000029,CONT000461,executive_review,2024-01-24,2024-01-24,completed,positive,Prepare renewal proposal,58,completed_actual_date
+CSE000268,CUST000110,EMP000118,CONT000330,executive_review,2022-06-13,2022-06-13,completed,positive,Share success plan,0,completed_actual_date
+CSE000269,CUST000091,EMP000099,CONT000091,renewal_planning,2025-06-12,2025-06-12,completed,neutral,Engage executive sponsor,0,completed_actual_date
+CSE000270,CUST000188,EMP000084,CONT000188,onboarding_checkin,2023-03-28,2023-03-28,completed,positive,Schedule technical workshop,87,completed_actual_date
+CSE000271,CUST000185,EMP000081,CONT000185,renewal_planning,2023-05-27,2023-05-27,completed,neutral,Engage executive sponsor,97,completed_actual_date
+CSE000272,CUST000106,EMP000114,CONT000106,executive_review,2020-10-09,2020-10-09,completed,positive,Prepare renewal proposal,55,completed_actual_date
+CSE000273,CUST000146,EMP000042,CONT000146,risk_review,2026-09-22,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000274,CUST000193,EMP000089,CONT000193,renewal_planning,2024-11-23,2024-11-23,completed,positive,Review adoption goals,88,completed_actual_date
+CSE000275,CUST000029,EMP000037,CONT000249,adoption_review,2025-08-11,2025-08-11,completed,neutral,Engage executive sponsor,86,completed_actual_date
+CSE000276,CUST000217,EMP000113,CONT000217,renewal_planning,2026-01-26,2026-01-26,completed,risk_identified,Review adoption goals,72,completed_actual_date
+CSE000277,CUST000005,EMP000013,CONT000225,success_plan,2018-02-08,2018-02-08,completed,expansion_identified,Review adoption goals,73,completed_actual_date
+CSE000278,CUST000143,EMP000039,CONT000143,adoption_review,2025-04-29,2025-04-29,completed,risk_identified,Engage executive sponsor,0,completed_actual_date
+CSE000279,CUST000209,EMP000105,CONT000209,renewal_planning,2024-01-14,2024-01-14,completed,neutral,Engage executive sponsor,83,completed_actual_date
+CSE000280,CUST000060,EMP000068,CONT000280,adoption_review,2022-01-19,2022-01-19,completed,positive,Share success plan,54,completed_actual_date
+CSE000281,CUST000213,EMP000109,CONT000213,qbr,2025-11-05,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000282,CUST000070,EMP000078,CONT000070,onboarding_checkin,2025-11-19,2025-11-19,completed,positive,Share success plan,82,completed_actual_date
+CSE000283,CUST000189,EMP000085,CONT000189,executive_review,2019-09-10,2019-09-10,completed,positive,Engage executive sponsor,95,completed_actual_date
+CSE000284,CUST000215,EMP000111,CONT000435,risk_review,2023-01-17,2023-01-17,completed,neutral,Prepare renewal proposal,60,completed_actual_date
+CSE000285,CUST000054,EMP000062,CONT000054,success_plan,2024-11-27,2024-11-27,completed,escalation_required,Engage executive sponsor,85,completed_actual_date
+CSE000286,CUST000188,EMP000084,CONT000188,success_plan,2025-10-09,2025-10-09,completed,positive,Review adoption goals,91,completed_actual_date
+CSE000287,CUST000032,EMP000040,CONT000032,risk_review,2026-07-11,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000288,CUST000084,EMP000092,CONT000304,onboarding_checkin,2019-02-27,2019-02-27,completed,neutral,Share success plan,60,completed_actual_date
+CSE000289,CUST000075,EMP000083,CONT000075,risk_review,2024-11-09,2024-11-09,completed,positive,Schedule technical workshop,84,completed_actual_date
+CSE000290,CUST000212,EMP000108,CONT000432,renewal_planning,2026-01-06,2026-01-06,completed,positive,Schedule technical workshop,57,completed_actual_date
+CSE000291,CUST000177,EMP000073,CONT000397,renewal_planning,2016-04-19,2016-04-19,completed,positive,Engage executive sponsor,52,completed_actual_date
+CSE000292,CUST000205,EMP000101,CONT000425,renewal_planning,2026-02-25,2026-02-25,completed,positive,Share success plan,67,completed_actual_date
+CSE000293,CUST000036,EMP000044,CONT000036,adoption_review,2025-09-04,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000294,CUST000112,EMP000008,CONT000332,renewal_planning,2022-06-20,2022-06-20,completed,positive,Schedule technical workshop,83,completed_actual_date
+CSE000295,CUST000200,EMP000096,CONT000200,executive_review,2017-10-09,2017-10-09,completed,positive,Share success plan,90,completed_actual_date
+CSE000296,CUST000027,EMP000035,CONT000247,risk_review,2017-09-22,2017-09-22,completed,neutral,Schedule technical workshop,91,completed_actual_date
+CSE000297,CUST000146,EMP000042,CONT000146,executive_review,2026-08-28,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000298,CUST000138,EMP000034,CONT000358,adoption_review,2021-02-15,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000299,CUST000198,EMP000094,CONT000418,qbr,2024-10-30,2024-10-30,completed,neutral,Engage executive sponsor,96,completed_actual_date
+CSE000300,CUST000195,EMP000091,CONT000415,renewal_planning,2021-07-23,2021-07-23,completed,neutral,Share success plan,44,completed_actual_date
+CSE000301,CUST000106,EMP000114,CONT000106,renewal_planning,2021-03-20,2021-03-20,completed,positive,Review adoption goals,46,completed_actual_date
+CSE000302,CUST000059,EMP000067,CONT000279,success_plan,2021-06-13,2021-06-13,completed,positive,Schedule technical workshop,91,completed_actual_date
+CSE000303,CUST000140,EMP000036,CONT000360,executive_review,2021-11-28,2021-11-28,completed,risk_identified,Engage executive sponsor,78,completed_actual_date
+CSE000304,CUST000108,EMP000116,CONT000108,renewal_planning,2025-04-14,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000305,CUST000175,EMP000071,CONT000175,qbr,2022-12-27,2022-12-27,completed,neutral,Engage executive sponsor,71,completed_actual_date
+CSE000306,CUST000013,EMP000021,CONT000013,success_plan,2026-04-01,2026-04-01,completed,positive,Review adoption goals,100,completed_actual_date
+CSE000307,CUST000047,EMP000055,CONT000487,qbr,2020-08-31,2020-08-31,completed,positive,Prepare renewal proposal,89,completed_actual_date
+CSE000308,CUST000210,EMP000106,CONT000430,qbr,2025-09-29,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000309,CUST000080,EMP000088,CONT000300,qbr,2025-04-28,2025-04-28,completed,expansion_identified,Share success plan,0,completed_actual_date
+CSE000310,CUST000001,EMP000009,CONT000221,renewal_planning,2020-08-23,2020-08-23,completed,positive,Engage executive sponsor,45,completed_actual_date
+CSE000311,CUST000196,EMP000092,CONT000416,risk_review,2023-05-19,2023-05-19,completed,neutral,Engage executive sponsor,0,completed_actual_date
+CSE000312,CUST000199,EMP000095,CONT000419,risk_review,2019-10-12,2019-10-12,completed,neutral,Share success plan,100,completed_actual_date
+CSE000313,CUST000214,EMP000110,CONT000214,onboarding_checkin,2019-10-30,2019-10-30,completed,neutral,Prepare renewal proposal,60,completed_actual_date
+CSE000314,CUST000214,EMP000110,CONT000214,qbr,2019-12-11,2019-12-11,completed,neutral,Prepare renewal proposal,72,completed_actual_date
+CSE000315,CUST000136,EMP000032,CONT000136,renewal_planning,2025-06-06,2025-06-06,completed,expansion_identified,Share success plan,69,completed_actual_date
+CSE000316,CUST000017,EMP000025,CONT000017,success_plan,2026-03-12,2026-03-12,completed,neutral,Engage executive sponsor,0,completed_actual_date
+CSE000317,CUST000070,EMP000078,CONT000510,success_plan,2025-02-18,2025-02-18,completed,positive,Share success plan,93,completed_actual_date
+CSE000318,CUST000135,EMP000031,CONT000355,qbr,2026-07-27,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000319,CUST000219,EMP000115,CONT000219,success_plan,2021-03-06,2021-03-06,completed,positive,Prepare renewal proposal,97,completed_actual_date
+CSE000320,CUST000083,EMP000091,CONT000083,success_plan,2023-08-06,2023-08-06,completed,neutral,Prepare renewal proposal,86,completed_actual_date
+CSE000321,CUST000059,EMP000067,CONT000279,success_plan,2025-02-24,2025-02-24,completed,risk_identified,Engage executive sponsor,96,completed_actual_date
+CSE000322,CUST000017,EMP000025,CONT000457,onboarding_checkin,2026-03-01,2026-03-01,completed,escalation_required,Review adoption goals,0,completed_actual_date
+CSE000323,CUST000131,EMP000027,CONT000351,renewal_planning,2024-10-12,2024-10-12,completed,positive,Review adoption goals,73,completed_actual_date
+CSE000324,CUST000183,EMP000079,CONT000403,onboarding_checkin,2024-08-21,2024-08-21,completed,positive,Prepare renewal proposal,0,completed_actual_date
+CSE000325,CUST000131,EMP000027,CONT000131,adoption_review,2025-11-09,2025-11-09,completed,expansion_identified,Prepare renewal proposal,74,completed_actual_date
+CSE000326,CUST000200,EMP000096,CONT000420,success_plan,2021-07-24,2021-07-24,completed,positive,Engage executive sponsor,90,completed_actual_date
+CSE000327,CUST000219,EMP000115,CONT000219,adoption_review,2025-09-06,2025-09-06,completed,neutral,Schedule technical workshop,100,completed_actual_date
+CSE000328,CUST000122,EMP000018,CONT000342,onboarding_checkin,2026-06-17,2026-06-17,completed,neutral,Engage executive sponsor,100,completed_actual_date
+CSE000329,CUST000061,EMP000069,CONT000281,renewal_planning,2025-11-23,2025-11-23,completed,positive,Engage executive sponsor,97,completed_actual_date
+CSE000330,CUST000045,EMP000053,CONT000045,onboarding_checkin,2026-05-19,2026-05-19,completed,risk_identified,Engage executive sponsor,87,completed_actual_date
+CSE000331,CUST000025,EMP000033,CONT000465,success_plan,2020-09-03,2020-09-03,completed,positive,Review adoption goals,0,completed_actual_date
+CSE000332,CUST000083,EMP000091,CONT000083,success_plan,2025-05-25,2025-05-25,completed,positive,Schedule technical workshop,69,completed_actual_date
+CSE000333,CUST000189,EMP000085,CONT000409,adoption_review,2026-06-24,2026-06-24,completed,positive,Prepare renewal proposal,90,completed_actual_date
+CSE000334,CUST000080,EMP000088,CONT000300,renewal_planning,2020-02-18,2020-02-18,completed,neutral,Prepare renewal proposal,0,completed_actual_date
+CSE000335,CUST000159,EMP000055,CONT000159,adoption_review,2021-05-08,2021-05-08,completed,neutral,Prepare renewal proposal,98,completed_actual_date
+CSE000336,CUST000063,EMP000071,CONT000063,adoption_review,2021-08-24,2021-08-24,completed,neutral,Share success plan,78,completed_actual_date
+CSE000337,CUST000182,EMP000078,CONT000182,onboarding_checkin,2015-09-02,2015-09-02,completed,positive,Engage executive sponsor,0,completed_actual_date
+CSE000338,CUST000006,EMP000014,CONT000226,risk_review,2025-09-07,2025-09-07,completed,neutral,Engage executive sponsor,67,completed_actual_date
+CSE000339,CUST000179,EMP000075,CONT000179,executive_review,2021-01-22,2021-01-22,completed,positive,Prepare renewal proposal,86,completed_actual_date
+CSE000340,CUST000216,EMP000112,CONT000436,qbr,2022-06-25,2022-06-25,completed,neutral,Schedule technical workshop,84,completed_actual_date
+CSE000341,CUST000196,EMP000092,CONT000196,executive_review,2022-10-30,2022-10-30,completed,positive,Share success plan,0,completed_actual_date
+CSE000342,CUST000117,EMP000013,CONT000117,onboarding_checkin,2025-07-24,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000343,CUST000139,EMP000035,CONT000139,renewal_planning,2026-06-06,2026-06-06,completed,neutral,Engage executive sponsor,39,completed_actual_date
+CSE000344,CUST000132,EMP000028,CONT000132,risk_review,2020-10-25,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000345,CUST000172,EMP000068,CONT000392,risk_review,2026-08-07,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000346,CUST000040,EMP000048,CONT000480,onboarding_checkin,2026-01-07,2026-01-07,completed,neutral,Share success plan,95,completed_actual_date
+CSE000347,CUST000081,EMP000089,CONT000081,risk_review,2025-12-02,2025-12-02,completed,positive,Prepare renewal proposal,78,completed_actual_date
+CSE000348,CUST000175,EMP000071,CONT000395,executive_review,2023-07-14,2023-07-14,completed,risk_identified,Share success plan,67,completed_actual_date
+CSE000349,CUST000203,EMP000099,CONT000203,executive_review,2026-08-15,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000350,CUST000034,EMP000042,CONT000034,success_plan,2025-03-06,2025-03-06,completed,neutral,Prepare renewal proposal,83,completed_actual_date
+CSE000351,CUST000150,EMP000046,CONT000150,success_plan,2025-12-10,2025-12-10,completed,escalation_required,Prepare renewal proposal,67,completed_actual_date
+CSE000352,CUST000049,EMP000057,CONT000489,adoption_review,2023-07-09,2023-07-09,completed,positive,Review adoption goals,81,completed_actual_date
+CSE000353,CUST000144,EMP000040,CONT000144,onboarding_checkin,2024-07-01,2024-07-01,completed,neutral,Share success plan,61,completed_actual_date
+CSE000354,CUST000103,EMP000111,CONT000323,onboarding_checkin,2024-11-02,2024-11-02,completed,positive,Review adoption goals,61,completed_actual_date
+CSE000355,CUST000016,EMP000024,CONT000236,adoption_review,2025-09-20,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000356,CUST000164,EMP000060,CONT000384,qbr,2024-09-18,2024-09-18,completed,positive,Review adoption goals,91,completed_actual_date
+CSE000357,CUST000121,EMP000017,CONT000341,onboarding_checkin,2021-05-04,2021-05-04,completed,positive,Share success plan,97,completed_actual_date
+CSE000358,CUST000132,EMP000028,CONT000132,renewal_planning,2024-01-03,2024-01-03,completed,positive,Prepare renewal proposal,0,completed_actual_date
+CSE000359,CUST000076,EMP000084,CONT000516,qbr,2026-05-11,2026-05-11,completed,positive,Review adoption goals,44,completed_actual_date
+CSE000360,CUST000186,EMP000082,CONT000186,onboarding_checkin,2025-12-10,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000361,CUST000184,EMP000080,CONT000184,risk_review,2025-02-28,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000362,CUST000186,EMP000082,CONT000406,onboarding_checkin,2025-11-18,2025-11-18,completed,positive,Prepare renewal proposal,64,completed_actual_date
+CSE000363,CUST000006,EMP000014,CONT000006,renewal_planning,2025-08-26,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000364,CUST000179,EMP000075,CONT000399,renewal_planning,2020-12-13,2020-12-13,completed,positive,Prepare renewal proposal,90,completed_actual_date
+CSE000365,CUST000073,EMP000081,CONT000293,onboarding_checkin,2026-02-02,2026-02-02,completed,positive,Engage executive sponsor,0,completed_actual_date
+CSE000366,CUST000049,EMP000057,CONT000269,onboarding_checkin,2021-06-09,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000367,CUST000047,EMP000055,CONT000047,executive_review,2020-05-05,2020-05-05,completed,expansion_identified,Prepare renewal proposal,80,completed_actual_date
+CSE000368,CUST000086,EMP000094,CONT000306,executive_review,2024-07-05,2024-07-05,completed,expansion_identified,Prepare renewal proposal,96,completed_actual_date
+CSE000369,CUST000094,EMP000102,CONT000094,risk_review,2025-07-22,2025-07-22,completed,neutral,Share success plan,71,completed_actual_date
+CSE000370,CUST000020,EMP000028,CONT000460,adoption_review,2025-02-17,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000371,CUST000089,EMP000097,CONT000089,success_plan,2018-12-04,2018-12-04,completed,positive,Share success plan,56,completed_actual_date
+CSE000372,CUST000176,EMP000072,CONT000396,onboarding_checkin,2026-09-15,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000373,CUST000143,EMP000039,CONT000363,renewal_planning,2025-03-20,2025-03-20,completed,neutral,Review adoption goals,0,completed_actual_date
+CSE000374,CUST000085,EMP000093,CONT000085,executive_review,2022-08-15,2022-08-15,completed,positive,Prepare renewal proposal,69,completed_actual_date
+CSE000375,CUST000200,EMP000096,CONT000200,risk_review,2021-03-31,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000376,CUST000178,EMP000074,CONT000398,success_plan,2026-03-31,2026-03-31,completed,risk_identified,Review adoption goals,76,completed_actual_date
+CSE000377,CUST000089,EMP000097,CONT000089,executive_review,2022-12-24,2022-12-24,completed,positive,Engage executive sponsor,58,completed_actual_date
+CSE000378,CUST000029,EMP000037,CONT000249,risk_review,2025-11-08,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000379,CUST000179,EMP000075,CONT000399,risk_review,2022-12-11,2022-12-11,completed,neutral,Schedule technical workshop,99,completed_actual_date
+CSE000380,CUST000097,EMP000105,CONT000317,onboarding_checkin,2026-09-25,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000381,CUST000048,EMP000056,CONT000488,executive_review,2025-04-12,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000382,CUST000101,EMP000109,CONT000321,qbr,2026-06-13,2026-06-13,completed,positive,Review adoption goals,68,completed_actual_date
+CSE000383,CUST000194,EMP000090,CONT000194,qbr,2025-12-02,2025-12-02,completed,positive,Share success plan,60,completed_actual_date
+CSE000384,CUST000103,EMP000111,CONT000323,executive_review,2024-09-24,2024-09-24,completed,neutral,Share success plan,55,completed_actual_date
+CSE000385,CUST000076,EMP000084,CONT000516,success_plan,2020-09-26,2020-09-26,completed,positive,Schedule technical workshop,35,completed_actual_date
+CSE000386,CUST000214,EMP000110,CONT000434,risk_review,2023-08-02,2023-08-02,completed,neutral,Share success plan,68,completed_actual_date
+CSE000387,CUST000171,EMP000067,CONT000171,success_plan,2025-03-30,2025-03-30,completed,positive,Share success plan,72,completed_actual_date
+CSE000388,CUST000171,EMP000067,CONT000171,qbr,2025-08-12,2025-08-12,completed,neutral,Prepare renewal proposal,75,completed_actual_date
+CSE000389,CUST000203,EMP000099,CONT000203,adoption_review,2026-03-28,2026-03-28,completed,positive,Engage executive sponsor,89,completed_actual_date
+CSE000390,CUST000118,EMP000014,CONT000338,renewal_planning,2024-09-12,2024-09-12,completed,expansion_identified,Engage executive sponsor,76,completed_actual_date
+CSE000391,CUST000172,EMP000068,CONT000392,adoption_review,2015-09-01,2015-09-01,completed,positive,Review adoption goals,69,completed_actual_date
+CSE000392,CUST000170,EMP000066,CONT000390,executive_review,2018-01-30,2018-01-30,completed,risk_identified,Review adoption goals,24,completed_actual_date
+CSE000393,CUST000014,EMP000022,CONT000234,adoption_review,2024-04-08,2024-04-08,completed,neutral,Share success plan,77,completed_actual_date
+CSE000394,CUST000019,EMP000027,CONT000459,risk_review,2022-04-09,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000395,CUST000216,EMP000112,CONT000216,success_plan,2026-03-18,2026-03-18,completed,escalation_required,Schedule technical workshop,95,completed_actual_date
+CSE000396,CUST000207,EMP000103,CONT000427,renewal_planning,2023-06-07,2023-06-07,completed,neutral,Schedule technical workshop,63,completed_actual_date
+CSE000397,CUST000156,EMP000052,CONT000156,renewal_planning,2023-09-14,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000398,CUST000031,EMP000039,CONT000471,qbr,2024-11-07,2024-11-07,completed,positive,Prepare renewal proposal,83,completed_actual_date
+CSE000399,CUST000058,EMP000066,CONT000058,executive_review,2026-06-03,2026-06-03,completed,expansion_identified,Engage executive sponsor,86,completed_actual_date
+CSE000400,CUST000155,EMP000051,CONT000155,qbr,2026-06-24,2026-06-24,completed,positive,Engage executive sponsor,0,completed_actual_date
+CSE000401,CUST000135,EMP000031,CONT000355,risk_review,2026-08-26,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000402,CUST000036,EMP000044,CONT000476,executive_review,2026-02-15,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000403,CUST000075,EMP000083,CONT000515,qbr,2021-10-27,2021-10-27,completed,positive,Prepare renewal proposal,77,completed_actual_date
+CSE000404,CUST000101,EMP000109,CONT000321,adoption_review,2026-06-22,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000405,CUST000140,EMP000036,CONT000140,success_plan,2019-01-05,2019-01-05,completed,expansion_identified,Engage executive sponsor,81,completed_actual_date
+CSE000406,CUST000052,EMP000060,CONT000492,onboarding_checkin,2024-12-07,2024-12-07,completed,positive,Review adoption goals,0,completed_actual_date
+CSE000407,CUST000021,EMP000029,CONT000021,onboarding_checkin,2023-01-05,2023-01-05,completed,positive,Share success plan,69,completed_actual_date
+CSE000408,CUST000179,EMP000075,CONT000399,risk_review,2021-06-14,2021-06-14,completed,expansion_identified,Engage executive sponsor,91,completed_actual_date
+CSE000409,CUST000181,EMP000077,CONT000181,success_plan,2026-07-24,2099-12-31,scheduled,not_applicable,Conduct scheduled engagement,0,open_date_sentinel_not_completed
+CSE000410,CUST000120,EMP000016,CONT000120,adoption_review,2025-12-29,2025-12-29,completed,positive,Prepare renewal proposal,83,completed_actual_date
+CSE000411,CUST000111,EMP000119,CONT000111,executive_review,2023-12-24,2023-12-24,completed,positive,Engage executive sponsor,89,completed_actual_date
+CSE000412,CUST000052,EMP000060,CONT000492,executive_review,2023-02-18,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000413,CUST000012,EMP000020,CONT000012,risk_review,2023-04-01,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000414,CUST000114,EMP000010,CONT000114,renewal_planning,2026-06-10,2026-06-10,completed,risk_identified,Prepare renewal proposal,76,completed_actual_date
+CSE000415,CUST000180,EMP000076,CONT000400,qbr,2026-03-21,2026-03-21,completed,risk_identified,Prepare renewal proposal,87,completed_actual_date
+CSE000416,CUST000043,EMP000051,CONT000043,success_plan,2021-12-26,2099-12-31,no_show,not_applicable,not_applicable,0,open_date_sentinel_not_completed
+CSE000417,CUST000037,EMP000045,CONT000037,risk_review,2020-03-10,2020-03-10,completed,positive,Share success plan,78,completed_actual_date
+CSE000418,CUST000044,EMP000052,CONT000484,qbr,2023-12-25,2023-12-25,completed,risk_identified,Engage executive sponsor,87,completed_actual_date
+CSE000419,CUST000092,EMP000100,CONT000092,success_plan,2022-01-12,2022-01-12,completed,neutral,Engage executive sponsor,73,completed_actual_date
+CSE000420,CUST000094,EMP000102,CONT000094,renewal_planning,2018-04-04,2099-12-31,cancelled,not_applicable,not_applicable,0,open_date_sentinel_not_completed
